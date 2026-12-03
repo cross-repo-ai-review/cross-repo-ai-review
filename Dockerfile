@@ -17,7 +17,7 @@ RUN pnpm build
 # The newest CPython, for the sidecar that parses .py files (decision 0001, Parser adapters). It is the
 # official Alpine image, on the same libc (musl) as the runtime stage, pinned by digest like the other bases,
 # and cut down to what `ast` needs: no pip or setuptools, no tests, no GUI, no documentation.
-FROM python:3.14-alpine@sha256:5862d971d1f0ae26b258cefa4e893556b1d3aba81bd2ff30888704ad378bab67 AS python
+FROM python:3.15-alpine@sha256:0f9552bb28711333da16915ec146f5e6bb44a7fdac9ced15dc17c2e0206346dd AS python
 # mypy, for the type-checks of Python consumers (decision 0010), in a directory of its own so the
 # sidecar's standard library stays as it is. Wheels only, pinned by version and hash, no
 # dependency resolution; it runs from there with `python -I -S -B` and the hub's own configuration.

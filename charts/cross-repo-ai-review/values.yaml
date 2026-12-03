@@ -1,17 +1,16 @@
 # Cross-Repo AI Review. Read docs/admin/kubernetes.md before you install.
 #
-# The images are public at ghcr.io/cross-repo-ai-review/cross-repo-ai-review (and -ui). Set
-# image.repository to that, or to your own copy of it, or build the image from the Dockerfile of
-# this repository and push it where your cluster can pull it.
+# The defaults are the published images, pinned by digest (ghcr.io/cross-repo-ai-review/...). To use
+# your own copy of them, or an image built from the Dockerfile of this repository, change
+# image.repository and clear image.digest or set your own.
 # The hub and the worker are the same image (the worker runs `node dist/worker.js`).
 
 image:
-  # Required. For example ghcr.io/cross-repo-ai-review/cross-repo-ai-review
-  repository: ''
+  repository: ghcr.io/cross-repo-ai-review/cross-repo-ai-review
   # Defaults to the chart's appVersion. Prefer a digest in production.
   tag: ''
-  # sha256:... Takes the place of the tag when set.
-  digest: ''
+  # Takes the place of the tag when set.
+  digest: sha256:a08f8f7d124e1418ee8af5d3a9f9653603cee815ddd1f85eef0c14cbf7d2901f
   pullPolicy: IfNotPresent
 imagePullSecrets: []
 
@@ -63,14 +62,14 @@ worker:
   affinity: {}
   podAnnotations: {}
 
-# The admin UI: static files behind nginx, which sends /api and /auth to the hub. Off by default
-# because its image is built from the UI repository. With it off, the hub serves the API only.
+# The admin UI: static files behind nginx, which sends /api and /auth to the hub. Off by default.
+# With it off, the hub serves the API only.
 ui:
   enabled: false
   image:
-    repository: ''
+    repository: ghcr.io/cross-repo-ai-review/cross-repo-ai-review-ui
     tag: ''
-    digest: ''
+    digest: sha256:d6f8fcaf4506cbf6c666ab0031edb787846a515dadd55bc28442d214ec84cab0
     pullPolicy: IfNotPresent
   replicas: 1
   resources:

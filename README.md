@@ -48,11 +48,10 @@ Your pull request passes lint, unit tests and review, because nothing inside its
 
 You need Docker with Compose and `git`. No GitHub account is needed for the first steps: public repos can be read without one.
 
-**1. Get the code and the admin UI.** The UI is its own repository and is expected next to this one.
+**1. Get the code.**
 
 ```bash
 git clone https://github.com/cross-repo-ai-review/cross-repo-ai-review.git
-git clone https://github.com/cross-repo-ai-review/cross-repo-ai-review-ui.git
 cd cross-repo-ai-review
 ```
 
@@ -63,7 +62,7 @@ cp .env.example .env
 echo "SECRETS_ENCRYPTION_KEY=$(openssl rand -base64 32)" >> .env
 ```
 
-**3. Start everything.** The first run builds the images, which takes a few minutes.
+**3. Start everything.** The first run builds the hub and worker image from source, which takes a few minutes, and pulls the admin UI image.
 
 ```bash
 docker compose --profile ui up -d --build

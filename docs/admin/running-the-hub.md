@@ -23,7 +23,7 @@ starts the hub, the worker, MongoDB and Redis, and each restarts by itself after
 docker compose --profile ui up -d --build
 ```
 
-The UI is on `http://localhost:8081` (`UI_HOST_PORT` changes the port). It is built from the UI repository, expected in `../cross-repo-ai-review-ui` (`UI_CONTEXT` says where else), and it sends `/api` and `/auth` to the hub, so people use the UI's address for everything. The hub accepts signed-in changes only from `PUBLIC_URL`, which Compose sets to the UI's address, so if you put the UI behind your own address, set `PUBLIC_URL` to that. To start only a worker that is down:
+The UI is on `http://localhost:8081` (`UI_HOST_PORT` changes the port). It is the published UI image, pinned by digest in `compose.yaml` (to build it from the UI repository instead, see the comment above the `ui` service), and it sends `/api` and `/auth` to the hub, so people use the UI's address for everything. The hub accepts signed-in changes only from `PUBLIC_URL`, which Compose sets to the UI's address, so if you put the UI behind your own address, set `PUBLIC_URL` to that. To start only a worker that is down:
 
 ```
 docker compose up -d worker

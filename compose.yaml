@@ -53,13 +53,12 @@ services:
     restart: unless-stopped
 
   # The admin UI: the static app behind nginx, which sends /api and /auth to the hub so the browser sees
-  # one address. Off by default (`docker compose --profile ui up -d --build`) because it is built from
-  # the UI repository, expected next to this one; set UI_CONTEXT if it is somewhere else, or to a git
-  # address. Replace `build` with an `image:` pinned by digest once the UI image is published.
+  # one address. Off by default (`docker compose --profile ui up -d`). The published image, pinned by
+  # digest (Dependabot keeps it current). To build it from the UI repository instead, check that out
+  # next to this one and replace `image` with `build: {context: ../cross-repo-ai-review-ui}`.
   ui:
     profiles: [ui]
-    build:
-      context: ${UI_CONTEXT:-../cross-repo-ai-review-ui}
+    image: ghcr.io/cross-repo-ai-review/cross-repo-ai-review-ui@sha256:d6f8fcaf4506cbf6c666ab0031edb787846a515dadd55bc28442d214ec84cab0
     environment:
       HUB_UPSTREAM: http://hub:3000
     ports:

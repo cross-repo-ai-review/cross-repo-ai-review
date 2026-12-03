@@ -12,7 +12,7 @@
 
 ## Definition of done
 
-See [CLAUDE.md, section 5](../CLAUDE.md#5-definition-of-done).
+See [CLAUDE.md, section 5](https://github.com/cross-repo-ai-review/cross-repo-ai-review/blob/main/CLAUDE.md#5-definition-of-done).
 
 - [ ] I opened or commented on an issue first for anything bigger than a small fix.
 - [ ] It does what the issue says and nothing more.

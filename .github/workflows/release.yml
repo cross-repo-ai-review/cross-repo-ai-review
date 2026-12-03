@@ -47,6 +47,12 @@ jobs:
         run: |
           notes="docs/releases/${TAG#v}.md"
           if [ -f "$notes" ]; then
+            # Relative links work in the repository but not on the Releases page (they resolve
+            # against the release URL), so the notes must use absolute ones.
+            if grep -nE '\]\((\.\./|\./)' "$notes"; then
+              echo "::error::$notes has relative links. Use absolute https://github.com/... links."
+              exit 1
+            fi
             flags=(--title "$TAG" --notes-file "$notes" --verify-tag)
           else
             flags=(--title "$TAG" --generate-notes --verify-tag)

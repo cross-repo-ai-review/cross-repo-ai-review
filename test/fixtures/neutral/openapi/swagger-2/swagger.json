@@ -1,0 +1,43 @@
+{
+  "swagger": "2.0",
+  "info": { "title": "Orders", "version": "2.0.0" },
+  "host": "orders.internal.example.com",
+  "basePath": "/api",
+  "schemes": ["https"],
+  "consumes": ["application/json"],
+  "produces": ["application/json"],
+  "paths": {
+    "/orders": {
+      "post": {
+        "operationId": "createOrder",
+        "parameters": [
+          {
+            "name": "body",
+            "in": "body",
+            "required": true,
+            "schema": { "$ref": "#/definitions/Order" }
+          }
+        ],
+        "responses": {
+          "201": { "description": "created", "schema": { "$ref": "#/definitions/Order" } }
+        }
+      }
+    },
+    "/orders/{id}": {
+      "get": {
+        "parameters": [{ "name": "id", "in": "path", "required": true, "type": "integer" }],
+        "responses": { "200": { "description": "ok", "schema": { "$ref": "#/definitions/Order" } } }
+      }
+    }
+  },
+  "definitions": {
+    "Order": {
+      "type": "object",
+      "required": ["items"],
+      "properties": {
+        "id": { "type": "integer" },
+        "items": { "type": "array", "items": { "type": "string" } }
+      }
+    }
+  }
+}

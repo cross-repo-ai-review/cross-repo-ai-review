@@ -1,0 +1,162 @@
+{
+  "consumes": [
+    {
+      "confidence": "high",
+      "dialect": "js-clients",
+      "evidence": "http-call",
+      "kind": "http-endpoint",
+      "packagePath": ".",
+      "producedBy": "http-client@1.10.0",
+      "reference": {
+        "name": "DELETE",
+        "specifier": "/api/customers/{id}"
+      },
+      "usages": [
+        {
+          "details": {
+            "client": "angular"
+          },
+          "location": {
+            "line": 13,
+            "path": "src/customers.service.ts"
+          },
+          "snippet": "this.http.delete(`/api/customers/${id}`)"
+        }
+      ]
+    },
+    {
+      "confidence": "high",
+      "dialect": "js-clients",
+      "evidence": "http-call",
+      "kind": "http-endpoint",
+      "packagePath": ".",
+      "producedBy": "http-client@1.10.0",
+      "reference": {
+        "name": "PUT",
+        "specifier": "/api/customers/{id}"
+      },
+      "usages": [
+        {
+          "details": {
+            "client": "angular",
+            "sendsFields": {
+              "name": [
+                9
+              ]
+            }
+          },
+          "location": {
+            "line": 9,
+            "path": "src/customers.service.ts"
+          },
+          "snippet": "this.http.put(`/api/customers/${id}`, { name })"
+        }
+      ]
+    },
+    {
+      "confidence": "high",
+      "dialect": "js-clients",
+      "evidence": "http-call",
+      "kind": "http-endpoint",
+      "packagePath": ".",
+      "producedBy": "http-client@1.10.0",
+      "reference": {
+        "name": "GET",
+        "specifier": "/api/orders"
+      },
+      "usages": [
+        {
+          "details": {
+            "client": "angular"
+          },
+          "location": {
+            "line": 9,
+            "path": "src/orders.service.ts"
+          },
+          "snippet": "this.http.get<Order[]>('/api/orders')"
+        }
+      ]
+    },
+    {
+      "confidence": "high",
+      "dialect": "js-clients",
+      "evidence": "http-call",
+      "kind": "http-endpoint",
+      "packagePath": ".",
+      "producedBy": "http-client@1.10.0",
+      "reference": {
+        "name": "POST",
+        "specifier": "/api/orders"
+      },
+      "usages": [
+        {
+          "details": {
+            "client": "angular",
+            "sendsFields": {
+              "customerId": [
+                17
+              ],
+              "lines": [
+                17
+              ]
+            }
+          },
+          "location": {
+            "line": 17,
+            "path": "src/orders.service.ts"
+          },
+          "snippet": "this.http.post<Order>('/api/orders', { customerId: order.customerId, lines: order.lines })"
+        }
+      ]
+    },
+    {
+      "confidence": "high",
+      "dialect": "js-clients",
+      "evidence": "http-call",
+      "kind": "http-endpoint",
+      "packagePath": ".",
+      "producedBy": "http-client@1.10.0",
+      "reference": {
+        "name": "DELETE",
+        "specifier": "/api/orders/{id}"
+      },
+      "usages": [
+        {
+          "details": {
+            "client": "angular"
+          },
+          "location": {
+            "line": 21,
+            "path": "src/orders.service.ts"
+          },
+          "snippet": "this.http.request('DELETE', `/api/orders/${id}`)"
+        }
+      ]
+    },
+    {
+      "confidence": "high",
+      "dialect": "js-clients",
+      "evidence": "http-call",
+      "kind": "http-endpoint",
+      "packagePath": ".",
+      "producedBy": "http-client@1.10.0",
+      "reference": {
+        "name": "GET",
+        "specifier": "/api/orders/{id}"
+      },
+      "usages": [
+        {
+          "details": {
+            "client": "angular"
+          },
+          "location": {
+            "line": 13,
+            "path": "src/orders.service.ts"
+          },
+          "snippet": "this.http.get<Order>(`/api/orders/${id}`)"
+        }
+      ]
+    }
+  ],
+  "exposes": []
+}

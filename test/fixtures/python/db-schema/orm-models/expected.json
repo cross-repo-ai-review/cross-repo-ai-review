@@ -1,0 +1,509 @@
+{
+  "exposes": [
+    {
+      "kind": "db-column",
+      "name": "accounts.age",
+      "location": {
+        "path": "app/models.py",
+        "line": 17
+      },
+      "signature": {
+        "table": "accounts",
+        "type": "int",
+        "nullable": true,
+        "hasDefault": false
+      },
+      "confidence": "high",
+      "dialect": "orm-models",
+      "contractId": "conformance:db-column:accounts.age",
+      "signatureHash": "sha256:2a41727ff5d7f19c92529912e175b489ff29de396c9a384b7b6597bdfe2c6f77",
+      "packagePath": ".",
+      "producedBy": "db-schema@1.1.0"
+    },
+    {
+      "kind": "db-column",
+      "name": "accounts.email",
+      "location": {
+        "path": "app/models.py",
+        "line": 15
+      },
+      "signature": {
+        "table": "accounts",
+        "type": "string(255)",
+        "nullable": false,
+        "hasDefault": false,
+        "unique": true
+      },
+      "confidence": "high",
+      "dialect": "orm-models",
+      "contractId": "conformance:db-column:accounts.email",
+      "signatureHash": "sha256:5bb02413fab98472389e8b3588e488eceae14025b5ec9e2a12e9a4467b58700d",
+      "packagePath": ".",
+      "producedBy": "db-schema@1.1.0"
+    },
+    {
+      "kind": "db-column",
+      "name": "accounts.id",
+      "location": {
+        "path": "app/models.py",
+        "line": 14
+      },
+      "signature": {
+        "table": "accounts",
+        "type": "int",
+        "nullable": false,
+        "hasDefault": false,
+        "primaryKey": true
+      },
+      "confidence": "high",
+      "dialect": "orm-models",
+      "contractId": "conformance:db-column:accounts.id",
+      "signatureHash": "sha256:6db80504bd3c7f341bc947bc7b1700dd0e589689908f1f4469efc65635a3ba4d",
+      "packagePath": ".",
+      "producedBy": "db-schema@1.1.0"
+    },
+    {
+      "kind": "db-column",
+      "name": "accounts.nickname",
+      "location": {
+        "path": "app/models.py",
+        "line": 16
+      },
+      "signature": {
+        "table": "accounts",
+        "type": "string(50)",
+        "nullable": true,
+        "hasDefault": false
+      },
+      "confidence": "high",
+      "dialect": "orm-models",
+      "contractId": "conformance:db-column:accounts.nickname",
+      "signatureHash": "sha256:97e3e92f36ac2e600e9474e9e241ea9cc1889e5b3fd9fbf95b2a2997009e1233",
+      "packagePath": ".",
+      "producedBy": "db-schema@1.1.0"
+    },
+    {
+      "kind": "db-column",
+      "name": "accounts.owner_id",
+      "location": {
+        "path": "app/models.py",
+        "line": 18
+      },
+      "signature": {
+        "table": "accounts",
+        "type": "int",
+        "nullable": false,
+        "hasDefault": true,
+        "references": "accounts.id"
+      },
+      "confidence": "high",
+      "dialect": "orm-models",
+      "contractId": "conformance:db-column:accounts.owner_id",
+      "signatureHash": "sha256:959c34e7ec199127edddecb2f4013acf21b9f915699c7dc3ad989f3cbc577ec6",
+      "packagePath": ".",
+      "producedBy": "db-schema@1.1.0"
+    },
+    {
+      "kind": "db-column",
+      "name": "audit.id",
+      "location": {
+        "path": "app/models.py",
+        "line": 27
+      },
+      "signature": {
+        "table": "audit",
+        "type": "integer",
+        "nullable": false,
+        "hasDefault": false,
+        "primaryKey": true
+      },
+      "confidence": "high",
+      "dialect": "orm-models",
+      "contractId": "conformance:db-column:audit.id",
+      "signatureHash": "sha256:b7f245cd2ac0d1a8be17b39625b7ecb4e001ca66bef78c677233cfd833abf38b",
+      "packagePath": ".",
+      "producedBy": "db-schema@1.1.0"
+    },
+    {
+      "kind": "db-column",
+      "name": "audit.who",
+      "location": {
+        "path": "app/models.py",
+        "line": 27
+      },
+      "signature": {
+        "table": "audit",
+        "type": "string",
+        "nullable": true,
+        "hasDefault": false
+      },
+      "confidence": "high",
+      "dialect": "orm-models",
+      "contractId": "conformance:db-column:audit.who",
+      "signatureHash": "sha256:6c5d10b13e04f819ace1b2d822faab01b68a0538faf84de965a11a5715193788",
+      "packagePath": ".",
+      "producedBy": "db-schema@1.1.0"
+    },
+    {
+      "kind": "db-column",
+      "name": "invoices.code",
+      "location": {
+        "path": "alembic/versions/a1_init.py",
+        "line": 12
+      },
+      "signature": {
+        "table": "invoices",
+        "type": "string",
+        "nullable": true,
+        "hasDefault": false
+      },
+      "confidence": "high",
+      "dialect": "orm-models",
+      "contractId": "conformance:db-column:invoices.code",
+      "signatureHash": "sha256:d6663d9fd1aa5076377875feaaffad649d5cc45d13628bbc505fd9a359059922",
+      "packagePath": ".",
+      "producedBy": "db-schema@1.1.0"
+    },
+    {
+      "kind": "db-column",
+      "name": "invoices.id",
+      "location": {
+        "path": "alembic/versions/a1_init.py",
+        "line": 11
+      },
+      "signature": {
+        "table": "invoices",
+        "type": "integer",
+        "nullable": false,
+        "hasDefault": false,
+        "primaryKey": true
+      },
+      "confidence": "high",
+      "dialect": "orm-models",
+      "contractId": "conformance:db-column:invoices.id",
+      "signatureHash": "sha256:9ab9a699595b99060235c4bc0912c6816a18612c815dac9c9ad55c3e758adf5c",
+      "packagePath": ".",
+      "producedBy": "db-schema@1.1.0"
+    },
+    {
+      "kind": "db-column",
+      "name": "invoices.total",
+      "location": {
+        "path": "alembic/versions/b2_alter.py",
+        "line": 9
+      },
+      "signature": {
+        "table": "invoices",
+        "type": "numeric",
+        "nullable": false,
+        "hasDefault": true
+      },
+      "confidence": "high",
+      "dialect": "orm-models",
+      "contractId": "conformance:db-column:invoices.total",
+      "signatureHash": "sha256:983a491e32c68061ccef596eae318e92176ade6ef5e08ec05b836b91f8be874f",
+      "packagePath": ".",
+      "producedBy": "db-schema@1.1.0"
+    },
+    {
+      "kind": "db-column",
+      "name": "legacy.id",
+      "location": {
+        "path": "app/models.py",
+        "line": 23
+      },
+      "signature": {
+        "table": "legacy",
+        "type": "integer",
+        "nullable": false,
+        "hasDefault": false,
+        "primaryKey": true
+      },
+      "confidence": "high",
+      "dialect": "orm-models",
+      "contractId": "conformance:db-column:legacy.id",
+      "signatureHash": "sha256:00b3a87ed48ee3971d48abc41168116a171a807242ae3f56fda81e7afb0664dd",
+      "packagePath": ".",
+      "producedBy": "db-schema@1.1.0"
+    },
+    {
+      "kind": "db-column",
+      "name": "legacy.label_text",
+      "location": {
+        "path": "app/models.py",
+        "line": 24
+      },
+      "signature": {
+        "table": "legacy",
+        "type": "string(10)",
+        "nullable": false,
+        "hasDefault": false
+      },
+      "confidence": "high",
+      "dialect": "orm-models",
+      "contractId": "conformance:db-column:legacy.label_text",
+      "signatureHash": "sha256:5acc1981061e751050ad4c33d264f9193ac846bdb4e83925d832244af1a9bf11",
+      "packagePath": ".",
+      "producedBy": "db-schema@1.1.0"
+    },
+    {
+      "kind": "db-column",
+      "name": "shop_author.bio",
+      "location": {
+        "path": "shop/models.py",
+        "line": 6
+      },
+      "signature": {
+        "table": "shop_author",
+        "type": "textfield",
+        "nullable": true,
+        "hasDefault": false
+      },
+      "confidence": "high",
+      "dialect": "orm-models",
+      "contractId": "conformance:db-column:shop_author.bio",
+      "signatureHash": "sha256:5bc5daa0c5a044d86561b0920ae3712344c78dbc7a9c6b1d5218a81c8ffaa672",
+      "packagePath": ".",
+      "producedBy": "db-schema@1.1.0"
+    },
+    {
+      "kind": "db-column",
+      "name": "shop_author.created",
+      "location": {
+        "path": "shop/models.py",
+        "line": 7
+      },
+      "signature": {
+        "table": "shop_author",
+        "type": "datetimefield",
+        "nullable": false,
+        "hasDefault": true
+      },
+      "confidence": "high",
+      "dialect": "orm-models",
+      "contractId": "conformance:db-column:shop_author.created",
+      "signatureHash": "sha256:25a24e35ed294ad711e55715530fbe81eb41f36fc22366e55edf84d5d1c1a07a",
+      "packagePath": ".",
+      "producedBy": "db-schema@1.1.0"
+    },
+    {
+      "kind": "db-column",
+      "name": "shop_author.id",
+      "location": {
+        "path": "shop/models.py",
+        "line": 4
+      },
+      "signature": {
+        "table": "shop_author",
+        "type": "bigautofield",
+        "nullable": false,
+        "hasDefault": true,
+        "primaryKey": true
+      },
+      "confidence": "high",
+      "dialect": "orm-models",
+      "contractId": "conformance:db-column:shop_author.id",
+      "signatureHash": "sha256:eda9aeb18606cbfedb2d52db10384c325fc7ceab59d6825cc4255f7d571a8e78",
+      "packagePath": ".",
+      "producedBy": "db-schema@1.1.0"
+    },
+    {
+      "kind": "db-column",
+      "name": "shop_author.name",
+      "location": {
+        "path": "shop/models.py",
+        "line": 5
+      },
+      "signature": {
+        "table": "shop_author",
+        "type": "charfield(100)",
+        "nullable": false,
+        "hasDefault": false
+      },
+      "confidence": "high",
+      "dialect": "orm-models",
+      "contractId": "conformance:db-column:shop_author.name",
+      "signatureHash": "sha256:9e418f6702d3f5fdc54ab9976af68cfe0eee2c450bee53d20b58dd8f3306deaf",
+      "packagePath": ".",
+      "producedBy": "db-schema@1.1.0"
+    },
+    {
+      "kind": "db-column",
+      "name": "shop_books.author_id",
+      "location": {
+        "path": "shop/models.py",
+        "line": 13
+      },
+      "signature": {
+        "table": "shop_books",
+        "type": "foreignkey",
+        "nullable": false,
+        "hasDefault": false,
+        "references": "shop_author.id"
+      },
+      "confidence": "high",
+      "dialect": "orm-models",
+      "contractId": "conformance:db-column:shop_books.author_id",
+      "signatureHash": "sha256:bdd51d5b1f0600bb1a7ddb3832e793fa2dae9260d96d00b7094d19d8da987a41",
+      "packagePath": ".",
+      "producedBy": "db-schema@1.1.0"
+    },
+    {
+      "kind": "db-column",
+      "name": "shop_books.isbn",
+      "location": {
+        "path": "shop/models.py",
+        "line": 11
+      },
+      "signature": {
+        "table": "shop_books",
+        "type": "charfield(13)",
+        "nullable": false,
+        "hasDefault": false,
+        "primaryKey": true
+      },
+      "confidence": "high",
+      "dialect": "orm-models",
+      "contractId": "conformance:db-column:shop_books.isbn",
+      "signatureHash": "sha256:86cb8cf09b8d90824fe1a6eda2cc991dd3b53a258703ef23310a30b150044c32",
+      "packagePath": ".",
+      "producedBy": "db-schema@1.1.0"
+    },
+    {
+      "kind": "db-column",
+      "name": "shop_books.title",
+      "location": {
+        "path": "shop/models.py",
+        "line": 12
+      },
+      "signature": {
+        "table": "shop_books",
+        "type": "charfield(200)",
+        "nullable": false,
+        "hasDefault": false,
+        "unique": true
+      },
+      "confidence": "high",
+      "dialect": "orm-models",
+      "contractId": "conformance:db-column:shop_books.title",
+      "signatureHash": "sha256:8effa8f7ded9f8a0cba157feb60120a9043e7863dca5610606ecd77342bceea7",
+      "packagePath": ".",
+      "producedBy": "db-schema@1.1.0"
+    },
+    {
+      "kind": "db-table",
+      "name": "accounts",
+      "location": {
+        "path": "app/models.py",
+        "line": 11
+      },
+      "signature": {
+        "primaryKey": [
+          "id"
+        ]
+      },
+      "confidence": "high",
+      "dialect": "orm-models",
+      "contractId": "conformance:db-table:accounts",
+      "signatureHash": "sha256:f8ba870de94daf9c3b987d27b4fad1ea09a15db60e07af2654b9978ecc83d909",
+      "packagePath": ".",
+      "producedBy": "db-schema@1.1.0"
+    },
+    {
+      "kind": "db-table",
+      "name": "audit",
+      "location": {
+        "path": "app/models.py",
+        "line": 27
+      },
+      "signature": {
+        "primaryKey": [
+          "id"
+        ]
+      },
+      "confidence": "high",
+      "dialect": "orm-models",
+      "contractId": "conformance:db-table:audit",
+      "signatureHash": "sha256:6be5766292b351832dbf66f6d135d8cd1b3504210173ef442b53450b98f45232",
+      "packagePath": ".",
+      "producedBy": "db-schema@1.1.0"
+    },
+    {
+      "kind": "db-table",
+      "name": "invoices",
+      "location": {
+        "path": "alembic/versions/a1_init.py",
+        "line": 9
+      },
+      "signature": {
+        "primaryKey": [
+          "id"
+        ]
+      },
+      "confidence": "high",
+      "dialect": "orm-models",
+      "contractId": "conformance:db-table:invoices",
+      "signatureHash": "sha256:2f61656999edad70211c4a9faaaf278b61ce1ba282eb3f796aaca18bc08a85fa",
+      "packagePath": ".",
+      "producedBy": "db-schema@1.1.0"
+    },
+    {
+      "kind": "db-table",
+      "name": "legacy",
+      "location": {
+        "path": "app/models.py",
+        "line": 21
+      },
+      "signature": {
+        "primaryKey": [
+          "id"
+        ]
+      },
+      "confidence": "high",
+      "dialect": "orm-models",
+      "contractId": "conformance:db-table:legacy",
+      "signatureHash": "sha256:3b8c33eead6dd9b47776b2b4db56c9b6d35a6ecd25153acae46b6cf4577a8551",
+      "packagePath": ".",
+      "producedBy": "db-schema@1.1.0"
+    },
+    {
+      "kind": "db-table",
+      "name": "shop_author",
+      "location": {
+        "path": "shop/models.py",
+        "line": 4
+      },
+      "signature": {
+        "primaryKey": [
+          "id"
+        ]
+      },
+      "confidence": "high",
+      "dialect": "orm-models",
+      "contractId": "conformance:db-table:shop_author",
+      "signatureHash": "sha256:da4e14ece31b7877147317d5da98dfa5b7d726b5c96a2daf22364c7a1ca8a4fe",
+      "packagePath": ".",
+      "producedBy": "db-schema@1.1.0"
+    },
+    {
+      "kind": "db-table",
+      "name": "shop_books",
+      "location": {
+        "path": "shop/models.py",
+        "line": 10
+      },
+      "signature": {
+        "primaryKey": [
+          "isbn"
+        ]
+      },
+      "confidence": "high",
+      "dialect": "orm-models",
+      "contractId": "conformance:db-table:shop_books",
+      "signatureHash": "sha256:f049fc8209c6a5f39cf1abc0ebfbe79eee517e32f7c9597b751a504fb8ff63e3",
+      "packagePath": ".",
+      "producedBy": "db-schema@1.1.0"
+    }
+  ],
+  "consumes": []
+}

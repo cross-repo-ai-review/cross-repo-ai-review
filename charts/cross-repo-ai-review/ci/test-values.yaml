@@ -1,0 +1,23 @@
+# What `helm lint` and `helm template` are run with in the tests: every part on.
+image:
+  repository: registry.example.com/platform/cross-repo-ai-review
+  digest: sha256:0000000000000000000000000000000000000000000000000000000000000000
+publicUrl: https://review.example.com
+existingSecret: crr-secrets
+hub:
+  replicas: 2
+ui:
+  enabled: true
+  image:
+    repository: registry.example.com/platform/cross-repo-ai-review-ui
+    tag: 0.1.0-alpha.1
+ingress:
+  enabled: true
+  className: nginx
+  host: review.example.com
+  tls:
+    enabled: true
+    secretName: review-tls
+config:
+  extra:
+    SCAN_CONCURRENCY: 4

@@ -1,0 +1,12 @@
+diff --git a/iam/app.py b/iam/app.py
+--- a/iam/app.py
++++ b/iam/app.py
+@@ -4,7 +4,7 @@
+ 
+ 
+ def present(user):
+-    return {"id": user["id"], "fullName": user["name"], "roles": user["roles"]}
++    return {"id": user["id"], "displayName": user["name"], "roles": user["roles"]}
+ 
+ 
+ @app.get("/users/<int:user_id>")

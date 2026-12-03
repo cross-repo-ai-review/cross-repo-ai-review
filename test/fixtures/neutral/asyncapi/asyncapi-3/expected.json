@@ -1,0 +1,73 @@
+{
+  "consumes": [
+    {
+      "confidence": "high",
+      "dialect": "asyncapi-3",
+      "evidence": "event-subscription",
+      "kind": "event",
+      "packagePath": ".",
+      "producedBy": "asyncapi@1.1.0",
+      "reference": {
+        "name": "orders.received",
+        "specifier": "amqp"
+      },
+      "usages": [
+        {
+          "location": {
+            "line": 40,
+            "path": "asyncapi.yaml"
+          }
+        }
+      ]
+    }
+  ],
+  "exposes": [
+    {
+      "confidence": "high",
+      "contractId": "conformance:event:amqp%3AnoAddress",
+      "dialect": "asyncapi-3",
+      "exposedVia": "event:amqp",
+      "kind": "event",
+      "location": {
+        "line": 44,
+        "path": "asyncapi.yaml"
+      },
+      "name": "amqp:noAddress",
+      "packagePath": ".",
+      "producedBy": "asyncapi@1.1.0",
+      "signature": {
+        "family": "amqp",
+        "payload": {
+          "fields": [
+            "at"
+          ]
+        }
+      },
+      "signatureHash": "sha256:5103ae46c6a1b51efff5e29dee6add894eca5a701e123aef52b4aaf513a039fc"
+    },
+    {
+      "confidence": "high",
+      "contractId": "conformance:event:amqp%3Auser.signedup",
+      "dialect": "asyncapi-3",
+      "exposedVia": "event:amqp",
+      "kind": "event",
+      "location": {
+        "line": 36,
+        "path": "asyncapi.yaml"
+      },
+      "name": "amqp:user.signedup",
+      "packagePath": ".",
+      "producedBy": "asyncapi@1.1.0",
+      "signature": {
+        "family": "amqp",
+        "payload": {
+          "fields": [
+            "email",
+            "userId"
+          ]
+        }
+      },
+      "signatureHash": "sha256:9ef9667cf7b661265a880fafc6a5c9d66810dc50120480718df62be958e14378"
+    }
+  ]
+}

@@ -1,0 +1,154 @@
+# Single-machine trial and local development stack.
+#   docker compose up -d --build   # hub on http://localhost:3000, plus the worker
+#   docker compose up -d mongo redis   # dependencies only, for `pnpm dev`
+#   docker compose --profile ui up -d --build   # also the admin UI on http://localhost:8081
+# Host ports bind to localhost only. If one is taken, override it, e.g.
+#   MONGO_HOST_PORT=27018 docker compose up -d   (and update MONGODB_URI in .env)
+name: cross-repo-ai-review
+
+services:
+  hub:
+    build: .
+    # Optional: secrets and settings from .env (SECRETS_ENCRYPTION_KEY, ADMIN_TOKEN, ...). The
+    # addresses below win over the ones in .env, which point at localhost.
+    env_file:
+      - path: .env
+        required: false
+    environment:
+      NODE_ENV: production
+      PORT: 3000
+      LOG_LEVEL: info
+      MONGODB_URI: mongodb://mongo:27017/cross-repo-ai-review?replicaSet=rs0
+      REDIS_URL: redis://redis:6379
+      # Where browsers reach the hub: with the UI profile that is the UI's address, because the UI
+      # sends /api and /auth to the hub and the hub only accepts signed-in changes from this origin.
+      PUBLIC_URL: ${PUBLIC_URL:-http://localhost:${UI_HOST_PORT:-8081}}
+    ports:
+      - '127.0.0.1:${HUB_HOST_PORT:-3000}:3000'
+    read_only: true
+    # Nothing is run from /tmp, and nothing there needs a setuid bit.
+    tmpfs:
+      - /tmp:noexec,nosuid
+    # The process is not root and listens above 1024, so it needs no capability at all.
+    cap_drop:
+      - ALL
+    security_opt:
+      - no-new-privileges:true
+    pids_limit: 256
+    depends_on:
+      mongo:
+        condition: service_healthy
+      redis:
+        condition: service_healthy
+    healthcheck:
+      test:
+        - CMD
+        - node
+        - -e
+        - "fetch('http://127.0.0.1:3000/readyz').then((r) => process.exit(r.ok ? 0 : 1), () => process.exit(1))"
+      interval: 10s
+      timeout: 5s
+      retries: 5
+      start_period: 10s
+    restart: unless-stopped
+
+  # The admin UI: the static app behind nginx, which sends /api and /auth to the hub so the browser sees
+  # one address. Off by default (`docker compose --profile ui up -d --build`) because it is built from
+  # the UI repository, expected next to this one; set UI_CONTEXT if it is somewhere else, or to a git
+  # address. Replace `build` with an `image:` pinned by digest once the UI image is published.
+  ui:
+    profiles: [ui]
+    build:
+      context: ${UI_CONTEXT:-../cross-repo-ai-review-ui}
+    environment:
+      HUB_UPSTREAM: http://hub:3000
+    ports:
+      - '127.0.0.1:${UI_HOST_PORT:-8081}:8080'
+    read_only: true
+    # nginx writes its pid and temporary files to /tmp, and its start-up script writes the config it
+    # makes from the template into /etc/nginx/conf.d.
+    tmpfs:
+      - /tmp
+      - /etc/nginx/conf.d:uid=101,gid=101,mode=0755
+    cap_drop:
+      - ALL
+    security_opt:
+      - no-new-privileges:true
+    depends_on:
+      hub:
+        condition: service_healthy
+    restart: unless-stopped
+
+  # Scans and reviews: clones repositories and runs the review queue. Without it webhooks are
+  # accepted but nothing is scanned or reviewed. Scale with `docker compose up -d --scale worker=N`.
+  worker:
+    build: .
+    command: [node, dist/worker.js]
+    env_file:
+      - path: .env
+        required: false
+    environment:
+      NODE_ENV: production
+      LOG_LEVEL: info
+      MONGODB_URI: mongodb://mongo:27017/cross-repo-ai-review?replicaSet=rs0
+      REDIS_URL: redis://redis:6379
+      # The same address as the hub's: the worker puts it in a link of the pull request comment (the
+      # recommended prompt note), and without it that link would point at the hub's own port.
+      PUBLIC_URL: ${PUBLIC_URL:-http://localhost:${UI_HOST_PORT:-8081}}
+    read_only: true
+    # Clones of the repositories being scanned are written here and removed after each scan. A clone
+    # is at most 500 MB, and nothing in it is ever run, which `noexec` also enforces.
+    tmpfs:
+      - /tmp:noexec,nosuid,size=4g
+    cap_drop:
+      - ALL
+    security_opt:
+      - no-new-privileges:true
+    # git, the Python parser and Node's threads: far fewer than this are ever alive together.
+    pids_limit: 512
+    depends_on:
+      mongo:
+        condition: service_healthy
+      redis:
+        condition: service_healthy
+    restart: unless-stopped
+
+  # A one-node replica set, so transactions behave as in production (3 nodes there).
+  mongo:
+    image: mongo:8.0@sha256:b9924c330a8bbc5800fe9c69f04a84e221eca7b28fd049a0354147d9908fa142
+    command: [--replSet, rs0, --bind_ip_all]
+    ports:
+      - 127.0.0.1:${MONGO_HOST_PORT:-27017}:27017
+    volumes:
+      - mongo-data:/data/db
+    healthcheck:
+      # Initiates the replica set on first start; healthy once this node is primary.
+      test:
+        - CMD
+        - mongosh
+        - --quiet
+        - --eval
+        - "try { rs.status() } catch (e) { rs.initiate({ _id: 'rs0', members: [{ _id: 0, host: 'mongo:27017' }] }) }; quit(db.hello().isWritablePrimary ? 0 : 1)"
+      interval: 5s
+      timeout: 10s
+      retries: 30
+      start_period: 10s
+    restart: unless-stopped
+
+  redis:
+    image: redis:8-alpine@sha256:71885d8cc6e42f2bc0aa2eb853bfc4be200b5108a46ac50e117ae1df0531fb80
+    command: [redis-server, --appendonly, 'yes']
+    ports:
+      - 127.0.0.1:${REDIS_HOST_PORT:-6379}:6379
+    volumes:
+      - redis-data:/data
+    healthcheck:
+      test: [CMD, redis-cli, ping]
+      interval: 5s
+      timeout: 3s
+      retries: 20
+    restart: unless-stopped
+
+volumes:
+  mongo-data:
+  redis-data:

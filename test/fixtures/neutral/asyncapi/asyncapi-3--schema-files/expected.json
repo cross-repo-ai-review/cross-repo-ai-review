@@ -1,0 +1,31 @@
+{
+  "consumes": [],
+  "exposes": [
+    {
+      "confidence": "high",
+      "contractId": "conformance:event:kafka%3Aorders",
+      "dialect": "asyncapi-3",
+      "exposedVia": "event:kafka",
+      "kind": "event",
+      "location": {
+        "line": 14,
+        "path": "asyncapi.yaml"
+      },
+      "name": "kafka:orders",
+      "packagePath": ".",
+      "producedBy": "asyncapi@1.1.0",
+      "signature": {
+        "family": "kafka",
+        "payload": {
+          "fields": [
+            "id",
+            "lines",
+            "lines[].sku",
+            "total"
+          ]
+        }
+      },
+      "signatureHash": "sha256:c61d7a9025a3841f20d2b44993343ed0f570bc75bdea28be5b4780f40a9cb5c2"
+    }
+  ]
+}

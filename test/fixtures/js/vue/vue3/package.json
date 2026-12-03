@@ -1,0 +1,1 @@
+{ "name": "@acme/ui", "exports": { ".": "./src/index.ts" }, "dependencies": { "vue": "^3.5.0", "@acme/cards": "2.0.0" } }

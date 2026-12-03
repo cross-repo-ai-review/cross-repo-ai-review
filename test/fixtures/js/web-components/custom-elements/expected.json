@@ -1,0 +1,46 @@
+{
+  "consumes": [],
+  "exposes": [
+    {
+      "confidence": "high",
+      "contractId": "conformance:component:PlainBadge",
+      "dialect": "custom-elements",
+      "exposedVia": "package:@acme/plain-elements",
+      "kind": "component",
+      "location": {
+        "line": 1,
+        "path": "src/plain-badge.js"
+      },
+      "name": "PlainBadge",
+      "packagePath": ".",
+      "producedBy": "web-components@1.1.0",
+      "signature": {
+        "emits": [
+          {
+            "name": "ready"
+          }
+        ],
+        "props": [
+          {
+            "name": "count",
+            "required": false
+          },
+          {
+            "name": "tone",
+            "required": false
+          }
+        ],
+        "selector": "plain-badge",
+        "slots": [
+          {
+            "name": "default"
+          },
+          {
+            "name": "label"
+          }
+        ]
+      },
+      "signatureHash": "sha256:3997c9d544b14fd772dc8a0dcc97dc8a1ff5c125d1fa75561e954897f34432e0"
+    }
+  ]
+}

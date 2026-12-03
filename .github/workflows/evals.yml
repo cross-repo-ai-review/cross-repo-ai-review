@@ -1,0 +1,81 @@
+name: Evaluations
+
+# The evaluations clone the Module Federation test repos, so they need network access and
+# stay out of the pull request checks. Running them every night means a regression is found the
+# day it lands, not when someone remembers to run them (it took three pull requests to notice a
+# broken `eval:onboarding`). A failed run is a failed check: GitHub notifies as for any workflow.
+on:
+  schedule:
+    # Not on the hour: GitHub drops scheduled runs at the busiest minutes, and the first one never ran.
+    - cron: '23 4 * * *'
+  workflow_dispatch:
+  # Only a change to this file runs it on a pull request, so the workflow is proved by the change
+  # that makes it and by every later edit; other pull requests are not slowed down by it.
+  pull_request:
+    paths:
+      - .github/workflows/evals.yml
+
+permissions:
+  contents: read
+
+concurrency:
+  group: evals-${{ github.ref }}
+  cancel-in-progress: false
+
+jobs:
+  evals:
+    name: Test sets
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7
+      - uses: pnpm/action-setup@73e46992e05b19abd31f2f3c20e0e7370d762115 # v6
+      - uses: actions/setup-node@949feb2413d6458794dcd2491c4babbbce0c15c1 # v7
+        with:
+          node-version-file: .nvmrc
+          cache: pnpm
+      - name: Cache MongoDB test binaries
+        uses: actions/cache@55cc8345863c7cc4c66a329aec7e433d2d1c52a9 # v6
+        with:
+          path: ${{ runner.temp }}/mongodb-binaries
+          key: mongodb-binaries-${{ runner.os }}-${{ hashFiles('pnpm-lock.yaml') }}
+      - run: pnpm install --frozen-lockfile
+      # Each step keeps its output for the summary, and the next runs even if one failed,
+      # so one run says which of the evaluations broke (or all).
+      - name: Scanner against the answer key (eval:mfe)
+        id: mfe
+        shell: bash
+        run: pnpm eval:mfe 2>&1 | tee eval-mfe.txt
+      - name: Vue set against its answer key (eval:vue)
+        if: ${{ !cancelled() }}
+        shell: bash
+        run: pnpm eval:vue 2>&1 | tee eval-vue.txt
+      - name: Onboarding in every order (eval:onboarding)
+        if: ${{ !cancelled() }}
+        shell: bash
+        env:
+          MONGOMS_DOWNLOAD_DIR: ${{ runner.temp }}/mongodb-binaries
+        run: pnpm eval:onboarding 2>&1 | tee eval-onboarding.txt
+      - name: Backend services against their answer key (eval:services)
+        if: ${{ !cancelled() }}
+        shell: bash
+        run: pnpm eval:services 2>&1 | tee eval-services.txt
+      # The Python parser runs in a process of its own; ubuntu-latest ships a Python 3 that is new enough.
+      - name: Python services against their answer key (eval:python-services)
+        if: ${{ !cancelled() }}
+        shell: bash
+        run: pnpm eval:python-services 2>&1 | tee eval-python-services.txt
+      - name: Summary
+        if: ${{ !cancelled() }}
+        shell: bash
+        run: |
+          for name in eval-mfe eval-vue eval-onboarding eval-services eval-python-services; do
+            [ -f "$name.txt" ] || continue
+            { echo "### $name"; echo '```'; sed 's/\x1b\[[0-9;]*m//g' "$name.txt"; echo '```'; } >> "$GITHUB_STEP_SUMMARY"
+          done
+      - uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7
+        if: ${{ !cancelled() }}
+        with:
+          name: evaluations
+          path: eval-*.txt
+          if-no-files-found: ignore

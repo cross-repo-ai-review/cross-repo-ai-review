@@ -1,0 +1,157 @@
+{
+  "exposes": [
+    {
+      "kind": "http-endpoint",
+      "name": "POST /orders",
+      "location": {
+        "path": "app/main.py",
+        "line": 10
+      },
+      "signature": {
+        "method": "POST",
+        "path": "/orders",
+        "params": [],
+        "statuses": [
+          200
+        ],
+        "requestHeaders": [
+          "token"
+        ],
+        "requestFields": [
+          "address",
+          "address.city",
+          "address.street",
+          "id",
+          "lines",
+          "lines[].sku",
+          "lines[].unitPrice",
+          "note",
+          "owner"
+        ],
+        "requiredRequestFields": [
+          "address",
+          "address.street",
+          "id",
+          "lines",
+          "lines[].sku",
+          "lines[].unitPrice",
+          "owner"
+        ]
+      },
+      "confidence": "high",
+      "dialect": "fastapi",
+      "contractId": "conformance:http-endpoint:POST /orders",
+      "signatureHash": "sha256:f3eea31ad7e0663f3aeaba5b6df48e2bdbaa96097a6b3c3034f1f403492e5382",
+      "packagePath": ".",
+      "producedBy": "http-python@1.8.0"
+    },
+    {
+      "kind": "http-endpoint",
+      "name": "POST /raw",
+      "location": {
+        "path": "app/main.py",
+        "line": 25
+      },
+      "signature": {
+        "method": "POST",
+        "path": "/raw",
+        "params": [],
+        "statuses": [
+          200
+        ],
+        "requestFields": [
+          "lines",
+          "lines[].sku",
+          "owner"
+        ]
+      },
+      "confidence": "high",
+      "dialect": "fastapi",
+      "contractId": "conformance:http-endpoint:POST /raw",
+      "signatureHash": "sha256:74710fc9263930108d6aa2fa19526228191d90dbeba1c80d02256153bc0a2769",
+      "packagePath": ".",
+      "producedBy": "http-python@1.8.0"
+    },
+    {
+      "kind": "http-endpoint",
+      "name": "PUT /ship",
+      "location": {
+        "path": "app/main.py",
+        "line": 15
+      },
+      "signature": {
+        "method": "PUT",
+        "path": "/ship",
+        "params": [],
+        "statuses": [
+          200
+        ],
+        "requestFields": [
+          "address",
+          "address.city",
+          "address.street",
+          "order",
+          "order.address",
+          "order.address.city",
+          "order.address.street",
+          "order.id",
+          "order.lines",
+          "order.lines[].sku",
+          "order.lines[].unitPrice",
+          "order.note",
+          "order.owner"
+        ],
+        "requiredRequestFields": [
+          "address",
+          "address.street",
+          "order",
+          "order.address",
+          "order.address.street",
+          "order.id",
+          "order.lines",
+          "order.lines[].sku",
+          "order.lines[].unitPrice",
+          "order.owner"
+        ]
+      },
+      "confidence": "high",
+      "dialect": "fastapi",
+      "contractId": "conformance:http-endpoint:PUT /ship",
+      "signatureHash": "sha256:70b7b7300169a622fb904d28242347f515216f1472911fe69b96a6ed5efd02f3",
+      "packagePath": ".",
+      "producedBy": "http-python@1.8.0"
+    },
+    {
+      "kind": "http-endpoint",
+      "name": "PUT /ship2",
+      "location": {
+        "path": "app/main.py",
+        "line": 20
+      },
+      "signature": {
+        "method": "PUT",
+        "path": "/ship2",
+        "params": [],
+        "statuses": [
+          200
+        ],
+        "requestFields": [
+          "address",
+          "address.city",
+          "address.street"
+        ],
+        "requiredRequestFields": [
+          "address",
+          "address.street"
+        ]
+      },
+      "confidence": "high",
+      "dialect": "fastapi",
+      "contractId": "conformance:http-endpoint:PUT /ship2",
+      "signatureHash": "sha256:e0ab287667e912831bcf0ccf5874cb946bd5070d0d362c65ff3d54f9a87942f3",
+      "packagePath": ".",
+      "producedBy": "http-python@1.8.0"
+    }
+  ],
+  "consumes": []
+}

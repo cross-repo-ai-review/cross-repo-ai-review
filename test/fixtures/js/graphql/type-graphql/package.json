@@ -1,0 +1,1 @@
+{ "name": "recipes-api", "dependencies": { "type-graphql": "2.0.0-rc.1", "graphql": "16.8.1" } }

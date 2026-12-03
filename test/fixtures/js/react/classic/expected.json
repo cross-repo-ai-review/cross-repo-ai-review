@@ -1,0 +1,120 @@
+{
+  "exposes": [
+    {
+      "kind": "component",
+      "name": "Badge",
+      "location": {
+        "path": "src/index.js",
+        "line": 21
+      },
+      "signature": {
+        "component": "function",
+        "props": [
+          {
+            "name": "text",
+            "required": true,
+            "type": "string"
+          }
+        ]
+      },
+      "exposedVia": "package:legacy-ui",
+      "confidence": "high",
+      "dialect": "classic",
+      "contractId": "conformance:component:Badge",
+      "signatureHash": "sha256:12b26689abd72f2d2bc65454af8ef78cc07e369ed9feb9cb23612087182782ee",
+      "packagePath": ".",
+      "producedBy": "react@1.2.0"
+    },
+    {
+      "kind": "component",
+      "name": "Legacy",
+      "location": {
+        "path": "src/index.js",
+        "line": 14
+      },
+      "signature": {
+        "component": "create-react-class",
+        "props": [
+          {
+            "name": "hint"
+          },
+          {
+            "name": "label",
+            "required": false,
+            "type": "node"
+          }
+        ]
+      },
+      "exposedVia": "package:legacy-ui",
+      "confidence": "high",
+      "dialect": "classic",
+      "contractId": "conformance:component:Legacy",
+      "signatureHash": "sha256:14a7933fecc40d424fa6a9158cab9132c84abc788bb7bbbaf625f2e11cab342e",
+      "packagePath": ".",
+      "producedBy": "react@1.2.0"
+    },
+    {
+      "kind": "component",
+      "name": "Panel",
+      "location": {
+        "path": "src/index.js",
+        "line": 5
+      },
+      "signature": {
+        "component": "class",
+        "props": [
+          {
+            "name": "collapsed",
+            "required": false,
+            "type": "bool",
+            "default": "false"
+          },
+          {
+            "name": "footer"
+          },
+          {
+            "name": "title",
+            "required": true,
+            "type": "string"
+          }
+        ]
+      },
+      "exposedVia": "package:legacy-ui",
+      "confidence": "high",
+      "dialect": "classic",
+      "contractId": "conformance:component:Panel",
+      "signatureHash": "sha256:324998301e6d225340cd7fbf04df60275e0f4cf464d20a5bef647d5a1a2871cd",
+      "packagePath": ".",
+      "producedBy": "react@1.2.0"
+    }
+  ],
+  "consumes": [
+    {
+      "kind": "component",
+      "reference": {
+        "specifier": "third-party-ui",
+        "name": "Tooltip"
+      },
+      "usages": [
+        {
+          "location": {
+            "path": "src/page.js",
+            "line": 5
+          },
+          "snippet": "return <Tooltip text=\"Hello\" key=\"tip\" placement=\"top\" />;",
+          "details": {
+            "props": [
+              "placement",
+              "text"
+            ]
+          }
+        }
+      ],
+      "confidence": "high",
+      "evidence": "jsx-usage",
+      "dialect": "classic",
+      "packagePath": ".",
+      "producedBy": "react@1.2.0"
+    }
+  ]
+}

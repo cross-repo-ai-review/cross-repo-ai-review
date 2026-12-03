@@ -1,0 +1,5 @@
+{
+  "name": "legacy-ui",
+  "main": "src/index.js",
+  "dependencies": { "react": "15.7.0", "prop-types": "15.8.1", "create-react-class": "15.7.0" }
+}

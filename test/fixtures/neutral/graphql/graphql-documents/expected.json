@@ -1,0 +1,390 @@
+{
+  "exposes": [
+    {
+      "kind": "type",
+      "name": "DateTime",
+      "location": {
+        "path": "api/schema.graphql",
+        "line": 7
+      },
+      "signature": {
+        "kind": "scalar"
+      },
+      "exposedVia": "graphql",
+      "confidence": "high",
+      "dialect": "graphql-documents",
+      "contractId": "conformance:type:DateTime",
+      "signatureHash": "sha256:1deef4eb8db172848f074d1cc0235ec8e3cff6f1dfcc7d7d81e1f366b7e8a79d",
+      "packagePath": ".",
+      "producedBy": "graphql@1.0.0"
+    },
+    {
+      "kind": "type",
+      "name": "Mutation",
+      "location": {
+        "path": "api/schema.graphql",
+        "line": 46
+      },
+      "signature": {
+        "kind": "object",
+        "fields": [
+          {
+            "name": "createUser",
+            "type": "User!",
+            "args": [
+              {
+                "name": "input",
+                "type": "NewUser!",
+                "required": true
+              }
+            ]
+          }
+        ]
+      },
+      "exposedVia": "graphql",
+      "confidence": "high",
+      "dialect": "graphql-documents",
+      "contractId": "conformance:type:Mutation",
+      "signatureHash": "sha256:654d05e440987cb80af57085380b42ec5581d3e3006f689d82f9fc086c1e6e38",
+      "packagePath": ".",
+      "producedBy": "graphql@1.0.0"
+    },
+    {
+      "kind": "type",
+      "name": "NewUser",
+      "location": {
+        "path": "api/schema.graphql",
+        "line": 35
+      },
+      "signature": {
+        "kind": "input",
+        "fields": [
+          {
+            "name": "email",
+            "type": "String",
+            "list": false,
+            "required": true
+          },
+          {
+            "name": "role",
+            "type": "Role",
+            "list": false,
+            "required": false
+          },
+          {
+            "name": "tags",
+            "type": "String",
+            "list": true,
+            "required": false
+          }
+        ]
+      },
+      "exposedVia": "graphql",
+      "confidence": "high",
+      "dialect": "graphql-documents",
+      "contractId": "conformance:type:NewUser",
+      "signatureHash": "sha256:712969cd9b9848d16bfa76ebe8ff40aa6b15c6621ccc2820b3c5acbfe7da9924",
+      "packagePath": ".",
+      "producedBy": "graphql@1.0.0"
+    },
+    {
+      "kind": "type",
+      "name": "Node",
+      "location": {
+        "path": "api/schema.graphql",
+        "line": 14
+      },
+      "signature": {
+        "kind": "interface",
+        "fields": [
+          {
+            "name": "id",
+            "type": "ID!"
+          }
+        ]
+      },
+      "exposedVia": "graphql",
+      "confidence": "high",
+      "dialect": "graphql-documents",
+      "contractId": "conformance:type:Node",
+      "signatureHash": "sha256:81fcfc6a3b0806d5e04789657650b5ca4098c86fed25aeadb80256cd7f77dc19",
+      "packagePath": ".",
+      "producedBy": "graphql@1.0.0"
+    },
+    {
+      "kind": "type",
+      "name": "Post",
+      "location": {
+        "path": "api/schema.graphql",
+        "line": 27
+      },
+      "signature": {
+        "kind": "object",
+        "fields": [
+          {
+            "name": "author",
+            "type": "User!"
+          },
+          {
+            "name": "id",
+            "type": "ID!"
+          },
+          {
+            "name": "title",
+            "type": "String!"
+          }
+        ],
+        "implements": [
+          "Node",
+          "Timestamped"
+        ]
+      },
+      "exposedVia": "graphql",
+      "confidence": "high",
+      "dialect": "graphql-documents",
+      "contractId": "conformance:type:Post",
+      "signatureHash": "sha256:ec46920bccdd7c758aa694f04338fdb4e003c52666f85723c25577ed84e36c4a",
+      "packagePath": ".",
+      "producedBy": "graphql@1.0.0"
+    },
+    {
+      "kind": "type",
+      "name": "Query",
+      "location": {
+        "path": "api/schema.graphql",
+        "line": 41
+      },
+      "signature": {
+        "kind": "object",
+        "fields": [
+          {
+            "name": "me",
+            "type": "User"
+          },
+          {
+            "name": "search",
+            "type": "[SearchResult!]!",
+            "args": [
+              {
+                "name": "term",
+                "type": "String!",
+                "required": true
+              }
+            ]
+          },
+          {
+            "name": "user",
+            "type": "User",
+            "args": [
+              {
+                "name": "id",
+                "type": "ID!",
+                "required": true
+              }
+            ]
+          }
+        ]
+      },
+      "exposedVia": "graphql",
+      "confidence": "high",
+      "dialect": "graphql-documents",
+      "contractId": "conformance:type:Query",
+      "signatureHash": "sha256:90a762bde2262f6123ec3ad7bbdd78fd28eaf999be8ba198edefa8f75efcf6c0",
+      "packagePath": ".",
+      "producedBy": "graphql@1.0.0"
+    },
+    {
+      "kind": "type",
+      "name": "Role",
+      "location": {
+        "path": "api/schema.graphql",
+        "line": 9
+      },
+      "signature": {
+        "kind": "enum",
+        "values": [
+          "ADMIN",
+          "USER"
+        ]
+      },
+      "exposedVia": "graphql",
+      "confidence": "high",
+      "dialect": "graphql-documents",
+      "contractId": "conformance:type:Role",
+      "signatureHash": "sha256:394b1f6e3cea9ae2ff3f1d3fd7e417fd8694a9a86f25d7988d52b454cd579d1c",
+      "packagePath": ".",
+      "producedBy": "graphql@1.0.0"
+    },
+    {
+      "kind": "type",
+      "name": "SearchResult",
+      "location": {
+        "path": "api/schema.graphql",
+        "line": 33
+      },
+      "signature": {
+        "kind": "union",
+        "members": [
+          "Post",
+          "User"
+        ]
+      },
+      "exposedVia": "graphql",
+      "confidence": "high",
+      "dialect": "graphql-documents",
+      "contractId": "conformance:type:SearchResult",
+      "signatureHash": "sha256:76574a42eb71eee3345491c37878fa7af40554407acc6532aa64986414ddf89a",
+      "packagePath": ".",
+      "producedBy": "graphql@1.0.0"
+    },
+    {
+      "kind": "type",
+      "name": "User",
+      "location": {
+        "path": "api/schema.graphql",
+        "line": 18
+      },
+      "signature": {
+        "kind": "object",
+        "fields": [
+          {
+            "name": "createdAt",
+            "type": "DateTime"
+          },
+          {
+            "name": "email",
+            "type": "String!"
+          },
+          {
+            "name": "id",
+            "type": "ID!"
+          },
+          {
+            "name": "posts",
+            "type": "[Post!]!",
+            "args": [
+              {
+                "name": "first",
+                "type": "Int",
+                "required": false
+              },
+              {
+                "name": "after",
+                "type": "String",
+                "required": false
+              }
+            ]
+          },
+          {
+            "name": "role",
+            "type": "Role!"
+          }
+        ],
+        "implements": [
+          "Node"
+        ]
+      },
+      "exposedVia": "graphql",
+      "confidence": "high",
+      "dialect": "graphql-documents",
+      "contractId": "conformance:type:User",
+      "signatureHash": "sha256:195e757f9a3a523a37333a173b7c996cb630d56e14d83b3c93d6f8eafe454a76",
+      "packagePath": ".",
+      "producedBy": "graphql@1.0.0"
+    }
+  ],
+  "consumes": [
+    {
+      "kind": "type",
+      "reference": {
+        "specifier": "graphql",
+        "name": "Mutation"
+      },
+      "usages": [
+        {
+          "location": {
+            "path": "web/operations.graphql",
+            "line": 19
+          },
+          "details": {
+            "fieldsRead": [
+              "createUser",
+              "createUser.id"
+            ]
+          }
+        }
+      ],
+      "confidence": "high",
+      "evidence": "graphql-operation",
+      "dialect": "graphql-documents",
+      "packagePath": ".",
+      "producedBy": "graphql@1.0.0"
+    },
+    {
+      "kind": "type",
+      "reference": {
+        "specifier": "graphql",
+        "name": "NewUser"
+      },
+      "usages": [
+        {
+          "location": {
+            "path": "web/operations.graphql",
+            "line": 19
+          }
+        }
+      ],
+      "confidence": "high",
+      "evidence": "graphql-operation",
+      "dialect": "graphql-documents",
+      "packagePath": ".",
+      "producedBy": "graphql@1.0.0"
+    },
+    {
+      "kind": "type",
+      "reference": {
+        "specifier": "graphql",
+        "name": "Query"
+      },
+      "usages": [
+        {
+          "location": {
+            "path": "web/operations.graphql",
+            "line": 1
+          },
+          "details": {
+            "fieldsRead": [
+              "me",
+              "me.id",
+              "user",
+              "user.email",
+              "user.id",
+              "user.posts",
+              "user.posts.author",
+              "user.posts.author.email",
+              "user.posts.title",
+              "user.role"
+            ]
+          }
+        },
+        {
+          "location": {
+            "path": "web/operations.graphql",
+            "line": 24
+          },
+          "details": {
+            "fieldsRead": [
+              "search",
+              "search.id"
+            ]
+          }
+        }
+      ],
+      "confidence": "high",
+      "evidence": "graphql-operation",
+      "dialect": "graphql-documents",
+      "packagePath": ".",
+      "producedBy": "graphql@1.0.0"
+    }
+  ]
+}

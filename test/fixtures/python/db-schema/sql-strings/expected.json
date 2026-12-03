@@ -1,0 +1,353 @@
+{
+  "exposes": [],
+  "consumes": [
+    {
+      "kind": "db-column",
+      "reference": {
+        "specifier": "db",
+        "name": "billing.invoices.amount_cents"
+      },
+      "usages": [
+        {
+          "location": {
+            "path": "app/repo.py",
+            "line": 17
+          },
+          "snippet": "INSERT INTO billing.invoices (user_id, amount_cents) VALUES (%s, %s)",
+          "details": {
+            "actions": [
+              "insert"
+            ]
+          }
+        }
+      ],
+      "confidence": "high",
+      "evidence": "sql-string",
+      "dialect": "sql-strings",
+      "packagePath": ".",
+      "producedBy": "db-schema@1.1.0"
+    },
+    {
+      "kind": "db-column",
+      "reference": {
+        "specifier": "db",
+        "name": "billing.invoices.user_id"
+      },
+      "usages": [
+        {
+          "location": {
+            "path": "app/repo.py",
+            "line": 17
+          },
+          "snippet": "INSERT INTO billing.invoices (user_id, amount_cents) VALUES (%s, %s)",
+          "details": {
+            "actions": [
+              "insert"
+            ]
+          }
+        }
+      ],
+      "confidence": "high",
+      "evidence": "sql-string",
+      "dialect": "sql-strings",
+      "packagePath": ".",
+      "producedBy": "db-schema@1.1.0"
+    },
+    {
+      "kind": "db-column",
+      "reference": {
+        "specifier": "db",
+        "name": "orders.id"
+      },
+      "usages": [
+        {
+          "location": {
+            "path": "app/repo.py",
+            "line": 7
+          },
+          "snippet": "SELECT o.id, o.total, u.email FROM orders o JOIN users u ON u.id = o.user_id WHERE o.user_id = %(user)s",
+          "details": {
+            "actions": [
+              "select"
+            ]
+          }
+        }
+      ],
+      "confidence": "high",
+      "evidence": "sql-string",
+      "dialect": "sql-strings",
+      "packagePath": ".",
+      "producedBy": "db-schema@1.1.0"
+    },
+    {
+      "kind": "db-column",
+      "reference": {
+        "specifier": "db",
+        "name": "orders.total"
+      },
+      "usages": [
+        {
+          "location": {
+            "path": "app/repo.py",
+            "line": 7
+          },
+          "snippet": "SELECT o.id, o.total, u.email FROM orders o JOIN users u ON u.id = o.user_id WHERE o.user_id = %(user)s",
+          "details": {
+            "actions": [
+              "select"
+            ]
+          }
+        }
+      ],
+      "confidence": "high",
+      "evidence": "sql-string",
+      "dialect": "sql-strings",
+      "packagePath": ".",
+      "producedBy": "db-schema@1.1.0"
+    },
+    {
+      "kind": "db-column",
+      "reference": {
+        "specifier": "db",
+        "name": "orders.user_id"
+      },
+      "usages": [
+        {
+          "location": {
+            "path": "app/repo.py",
+            "line": 7
+          },
+          "snippet": "SELECT o.id, o.total, u.email FROM orders o JOIN users u ON u.id = o.user_id WHERE o.user_id = %(user)s",
+          "details": {
+            "actions": [
+              "select"
+            ]
+          }
+        }
+      ],
+      "confidence": "high",
+      "evidence": "sql-string",
+      "dialect": "sql-strings",
+      "packagePath": ".",
+      "producedBy": "db-schema@1.1.0"
+    },
+    {
+      "kind": "db-column",
+      "reference": {
+        "specifier": "db",
+        "name": "sessions.age"
+      },
+      "usages": [
+        {
+          "location": {
+            "path": "app/repo.py",
+            "line": 21
+          },
+          "snippet": "DELETE FROM sessions WHERE age > ?",
+          "details": {
+            "actions": [
+              "select"
+            ]
+          }
+        }
+      ],
+      "confidence": "possible",
+      "evidence": "sql-string",
+      "dialect": "sql-strings",
+      "packagePath": ".",
+      "producedBy": "db-schema@1.1.0"
+    },
+    {
+      "kind": "db-column",
+      "reference": {
+        "specifier": "db",
+        "name": "users.email"
+      },
+      "usages": [
+        {
+          "location": {
+            "path": "app/repo.py",
+            "line": 2
+          },
+          "snippet": "SELECT id, email FROM users WHERE id = %s",
+          "details": {
+            "actions": [
+              "select"
+            ]
+          }
+        },
+        {
+          "location": {
+            "path": "app/repo.py",
+            "line": 7
+          },
+          "snippet": "SELECT o.id, o.total, u.email FROM orders o JOIN users u ON u.id = o.user_id WHERE o.user_id = %(user)s",
+          "details": {
+            "actions": [
+              "select"
+            ]
+          }
+        }
+      ],
+      "confidence": "high",
+      "evidence": "sql-string",
+      "dialect": "sql-strings",
+      "packagePath": ".",
+      "producedBy": "db-schema@1.1.0"
+    },
+    {
+      "kind": "db-column",
+      "reference": {
+        "specifier": "db",
+        "name": "users.id"
+      },
+      "usages": [
+        {
+          "location": {
+            "path": "app/repo.py",
+            "line": 2
+          },
+          "snippet": "SELECT id, email FROM users WHERE id = %s",
+          "details": {
+            "actions": [
+              "select"
+            ]
+          }
+        },
+        {
+          "location": {
+            "path": "app/repo.py",
+            "line": 7
+          },
+          "snippet": "SELECT o.id, o.total, u.email FROM orders o JOIN users u ON u.id = o.user_id WHERE o.user_id = %(user)s",
+          "details": {
+            "actions": [
+              "select"
+            ]
+          }
+        }
+      ],
+      "confidence": "high",
+      "evidence": "sql-string",
+      "dialect": "sql-strings",
+      "packagePath": ".",
+      "producedBy": "db-schema@1.1.0"
+    },
+    {
+      "kind": "db-table",
+      "reference": {
+        "specifier": "db",
+        "name": "billing.invoices"
+      },
+      "usages": [
+        {
+          "location": {
+            "path": "app/repo.py",
+            "line": 17
+          },
+          "snippet": "INSERT INTO billing.invoices (user_id, amount_cents) VALUES (%s, %s)",
+          "details": {
+            "actions": [
+              "insert"
+            ]
+          }
+        }
+      ],
+      "confidence": "high",
+      "evidence": "sql-string",
+      "dialect": "sql-strings",
+      "packagePath": ".",
+      "producedBy": "db-schema@1.1.0"
+    },
+    {
+      "kind": "db-table",
+      "reference": {
+        "specifier": "db",
+        "name": "orders"
+      },
+      "usages": [
+        {
+          "location": {
+            "path": "app/repo.py",
+            "line": 7
+          },
+          "snippet": "SELECT o.id, o.total, u.email FROM orders o JOIN users u ON u.id = o.user_id WHERE o.user_id = %(user)s",
+          "details": {
+            "actions": [
+              "select"
+            ]
+          }
+        }
+      ],
+      "confidence": "high",
+      "evidence": "sql-string",
+      "dialect": "sql-strings",
+      "packagePath": ".",
+      "producedBy": "db-schema@1.1.0"
+    },
+    {
+      "kind": "db-table",
+      "reference": {
+        "specifier": "db",
+        "name": "sessions"
+      },
+      "usages": [
+        {
+          "location": {
+            "path": "app/repo.py",
+            "line": 21
+          },
+          "snippet": "DELETE FROM sessions WHERE age > ?",
+          "details": {
+            "actions": [
+              "delete"
+            ]
+          }
+        }
+      ],
+      "confidence": "possible",
+      "evidence": "sql-string",
+      "dialect": "sql-strings",
+      "packagePath": ".",
+      "producedBy": "db-schema@1.1.0"
+    },
+    {
+      "kind": "db-table",
+      "reference": {
+        "specifier": "db",
+        "name": "users"
+      },
+      "usages": [
+        {
+          "location": {
+            "path": "app/repo.py",
+            "line": 2
+          },
+          "snippet": "SELECT id, email FROM users WHERE id = %s",
+          "details": {
+            "actions": [
+              "select"
+            ]
+          }
+        },
+        {
+          "location": {
+            "path": "app/repo.py",
+            "line": 7
+          },
+          "snippet": "SELECT o.id, o.total, u.email FROM orders o JOIN users u ON u.id = o.user_id WHERE o.user_id = %(user)s",
+          "details": {
+            "actions": [
+              "select"
+            ]
+          }
+        }
+      ],
+      "confidence": "high",
+      "evidence": "sql-string",
+      "dialect": "sql-strings",
+      "packagePath": ".",
+      "producedBy": "db-schema@1.1.0"
+    }
+  ]
+}

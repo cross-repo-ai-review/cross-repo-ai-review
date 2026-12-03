@@ -1,0 +1,408 @@
+{
+  "exposes": [
+    {
+      "kind": "db-column",
+      "name": "LegacyOnly.id",
+      "location": {
+        "path": "prisma/migrations/20240101_init/migration.sql",
+        "line": 2
+      },
+      "signature": {
+        "table": "LegacyOnly",
+        "type": "serial",
+        "nullable": false,
+        "hasDefault": true
+      },
+      "confidence": "high",
+      "dialect": "postgres",
+      "contractId": "conformance:db-column:LegacyOnly.id",
+      "signatureHash": "sha256:5fc28a631b957fd9ee2b9dc8be0efdb429080fb48441a08059a939e3ee586b81",
+      "packagePath": ".",
+      "producedBy": "db-schema@1.0.0"
+    },
+    {
+      "kind": "db-column",
+      "name": "Post.author_id",
+      "location": {
+        "path": "prisma/schema.prisma",
+        "line": 33
+      },
+      "signature": {
+        "table": "Post",
+        "type": "Int",
+        "nullable": false,
+        "hasDefault": false,
+        "references": "users.id"
+      },
+      "confidence": "high",
+      "dialect": "prisma",
+      "contractId": "conformance:db-column:Post.author_id",
+      "signatureHash": "sha256:1332bc5a8dc7d959ac69d97ca7816d29ed24f0eb67754375859b80b23427944e",
+      "packagePath": ".",
+      "producedBy": "db-schema@1.0.0"
+    },
+    {
+      "kind": "db-column",
+      "name": "Post.id",
+      "location": {
+        "path": "prisma/schema.prisma",
+        "line": 31
+      },
+      "signature": {
+        "table": "Post",
+        "type": "Int",
+        "nullable": false,
+        "hasDefault": true,
+        "primaryKey": true
+      },
+      "confidence": "high",
+      "dialect": "prisma",
+      "contractId": "conformance:db-column:Post.id",
+      "signatureHash": "sha256:724db8bb505ebcdc22ecd5eb1095f5a4736eef9564be437aade7701c1efaeab6",
+      "packagePath": ".",
+      "producedBy": "db-schema@1.0.0"
+    },
+    {
+      "kind": "db-column",
+      "name": "Post.title",
+      "location": {
+        "path": "prisma/schema.prisma",
+        "line": 32
+      },
+      "signature": {
+        "table": "Post",
+        "type": "String",
+        "nullable": false,
+        "hasDefault": false
+      },
+      "confidence": "high",
+      "dialect": "prisma",
+      "contractId": "conformance:db-column:Post.title",
+      "signatureHash": "sha256:82276e180d5a2e2e905956345fd8a908de64d2b0b56239190b1607d8fe9229c7",
+      "packagePath": ".",
+      "producedBy": "db-schema@1.0.0"
+    },
+    {
+      "kind": "db-column",
+      "name": "Profile.bio",
+      "location": {
+        "path": "prisma/schema.prisma",
+        "line": 42
+      },
+      "signature": {
+        "table": "Profile",
+        "type": "String",
+        "nullable": true,
+        "hasDefault": false
+      },
+      "confidence": "high",
+      "dialect": "prisma",
+      "contractId": "conformance:db-column:Profile.bio",
+      "signatureHash": "sha256:2044b5f39e3ae189511edeeff260d223f04550dbfcfac43b2ef04a8bbb8de92f",
+      "packagePath": ".",
+      "producedBy": "db-schema@1.0.0"
+    },
+    {
+      "kind": "db-column",
+      "name": "Profile.userId",
+      "location": {
+        "path": "prisma/schema.prisma",
+        "line": 40
+      },
+      "signature": {
+        "table": "Profile",
+        "type": "Int",
+        "nullable": false,
+        "hasDefault": false,
+        "primaryKey": true,
+        "references": "users.id"
+      },
+      "confidence": "high",
+      "dialect": "prisma",
+      "contractId": "conformance:db-column:Profile.userId",
+      "signatureHash": "sha256:0d45b8b8a9cc9f8ff6e58f06bca2fff96b481594849b6b56dd1257e7a301c228",
+      "packagePath": ".",
+      "producedBy": "db-schema@1.0.0"
+    },
+    {
+      "kind": "db-column",
+      "name": "teams.Membership.teamId",
+      "location": {
+        "path": "prisma/schema.prisma",
+        "line": 47
+      },
+      "signature": {
+        "table": "teams.Membership",
+        "type": "Int",
+        "nullable": false,
+        "hasDefault": false,
+        "primaryKey": true,
+        "unique": true
+      },
+      "confidence": "high",
+      "dialect": "prisma",
+      "contractId": "conformance:db-column:teams.Membership.teamId",
+      "signatureHash": "sha256:0988a13da76a6dbd72a223b04f38430492308c86f3f5563c0030196285f17bb7",
+      "packagePath": ".",
+      "producedBy": "db-schema@1.0.0"
+    },
+    {
+      "kind": "db-column",
+      "name": "teams.Membership.userId",
+      "location": {
+        "path": "prisma/schema.prisma",
+        "line": 46
+      },
+      "signature": {
+        "table": "teams.Membership",
+        "type": "Int",
+        "nullable": false,
+        "hasDefault": false,
+        "primaryKey": true
+      },
+      "confidence": "high",
+      "dialect": "prisma",
+      "contractId": "conformance:db-column:teams.Membership.userId",
+      "signatureHash": "sha256:fe978053dbbaa5d1647bab46608e958ec1dda608b6ed7ab68d1c0f07241e16b7",
+      "packagePath": ".",
+      "producedBy": "db-schema@1.0.0"
+    },
+    {
+      "kind": "db-column",
+      "name": "users.created_at",
+      "location": {
+        "path": "prisma/schema.prisma",
+        "line": 24
+      },
+      "signature": {
+        "table": "users",
+        "type": "DateTime",
+        "nullable": false,
+        "hasDefault": true
+      },
+      "confidence": "high",
+      "dialect": "prisma",
+      "contractId": "conformance:db-column:users.created_at",
+      "signatureHash": "sha256:62734210322482bcfbeefdeb6619b03a27a439804edec3726e84fef4d0432a81",
+      "packagePath": ".",
+      "producedBy": "db-schema@1.0.0"
+    },
+    {
+      "kind": "db-column",
+      "name": "users.email",
+      "location": {
+        "path": "prisma/schema.prisma",
+        "line": 18
+      },
+      "signature": {
+        "table": "users",
+        "type": "varchar(255)",
+        "nullable": false,
+        "hasDefault": false,
+        "unique": true
+      },
+      "confidence": "high",
+      "dialect": "prisma",
+      "contractId": "conformance:db-column:users.email",
+      "signatureHash": "sha256:e11b09a0bca973b43791ea8bb208ff22d0a5b2592c82e3aced533985f4ee504f",
+      "packagePath": ".",
+      "producedBy": "db-schema@1.0.0"
+    },
+    {
+      "kind": "db-column",
+      "name": "users.id",
+      "location": {
+        "path": "prisma/schema.prisma",
+        "line": 17
+      },
+      "signature": {
+        "table": "users",
+        "type": "Int",
+        "nullable": false,
+        "hasDefault": true,
+        "primaryKey": true
+      },
+      "confidence": "high",
+      "dialect": "prisma",
+      "contractId": "conformance:db-column:users.id",
+      "signatureHash": "sha256:4f8a34a2e06d01e923d32f021b3952a24f6cd3568cf477b6743e311f5013b5a6",
+      "packagePath": ".",
+      "producedBy": "db-schema@1.0.0"
+    },
+    {
+      "kind": "db-column",
+      "name": "users.name",
+      "location": {
+        "path": "prisma/schema.prisma",
+        "line": 19
+      },
+      "signature": {
+        "table": "users",
+        "type": "String",
+        "nullable": true,
+        "hasDefault": false
+      },
+      "confidence": "high",
+      "dialect": "prisma",
+      "contractId": "conformance:db-column:users.name",
+      "signatureHash": "sha256:6caea2833d9b0c54dbe1da853ef2c1534418ab82caa6265478c244b3b5cc28db",
+      "packagePath": ".",
+      "producedBy": "db-schema@1.0.0"
+    },
+    {
+      "kind": "db-column",
+      "name": "users.role",
+      "location": {
+        "path": "prisma/schema.prisma",
+        "line": 20
+      },
+      "signature": {
+        "table": "users",
+        "type": "Role",
+        "nullable": false,
+        "hasDefault": true
+      },
+      "confidence": "high",
+      "dialect": "prisma",
+      "contractId": "conformance:db-column:users.role",
+      "signatureHash": "sha256:da5e017a681b70a790bed5220eab8da14ff0d43c8bc8e28c054504cf20e493d2",
+      "packagePath": ".",
+      "producedBy": "db-schema@1.0.0"
+    },
+    {
+      "kind": "db-column",
+      "name": "users.tags",
+      "location": {
+        "path": "prisma/schema.prisma",
+        "line": 21
+      },
+      "signature": {
+        "table": "users",
+        "type": "String[]",
+        "nullable": false,
+        "hasDefault": false
+      },
+      "confidence": "high",
+      "dialect": "prisma",
+      "contractId": "conformance:db-column:users.tags",
+      "signatureHash": "sha256:6362f21249e9b516e2c3cd381bf7d8137b552fb3b0c75b6073294c5cc21bf78b",
+      "packagePath": ".",
+      "producedBy": "db-schema@1.0.0"
+    },
+    {
+      "kind": "db-column",
+      "name": "users.updated_at",
+      "location": {
+        "path": "prisma/schema.prisma",
+        "line": 25
+      },
+      "signature": {
+        "table": "users",
+        "type": "DateTime",
+        "nullable": false,
+        "hasDefault": true
+      },
+      "confidence": "high",
+      "dialect": "prisma",
+      "contractId": "conformance:db-column:users.updated_at",
+      "signatureHash": "sha256:caa44820ff764fcbdfa8266579b0b372d74251c1c7a75d77edaa1e688a06ca9f",
+      "packagePath": ".",
+      "producedBy": "db-schema@1.0.0"
+    },
+    {
+      "kind": "db-table",
+      "name": "LegacyOnly",
+      "location": {
+        "path": "prisma/migrations/20240101_init/migration.sql",
+        "line": 2
+      },
+      "signature": {
+        "primaryKey": []
+      },
+      "confidence": "high",
+      "dialect": "postgres",
+      "contractId": "conformance:db-table:LegacyOnly",
+      "signatureHash": "sha256:37e5ea04d8cdca3a283ca32c78ce7184320a726d6c6ef40206a70f4caf8f673c",
+      "packagePath": ".",
+      "producedBy": "db-schema@1.0.0"
+    },
+    {
+      "kind": "db-table",
+      "name": "Post",
+      "location": {
+        "path": "prisma/schema.prisma",
+        "line": 30
+      },
+      "signature": {
+        "primaryKey": [
+          "id"
+        ]
+      },
+      "confidence": "high",
+      "dialect": "prisma",
+      "contractId": "conformance:db-table:Post",
+      "signatureHash": "sha256:139949b4c2e2e0d234d1a233ec9fa0a47be6389cf7dbf1dd14acc42af2b99151",
+      "packagePath": ".",
+      "producedBy": "db-schema@1.0.0"
+    },
+    {
+      "kind": "db-table",
+      "name": "Profile",
+      "location": {
+        "path": "prisma/schema.prisma",
+        "line": 39
+      },
+      "signature": {
+        "primaryKey": [
+          "userId"
+        ]
+      },
+      "confidence": "high",
+      "dialect": "prisma",
+      "contractId": "conformance:db-table:Profile",
+      "signatureHash": "sha256:dbf3a25315834c1533b798f111f34acf39d9c8f1b400a1aeb5f2e4fbd3fc9e63",
+      "packagePath": ".",
+      "producedBy": "db-schema@1.0.0"
+    },
+    {
+      "kind": "db-table",
+      "name": "teams.Membership",
+      "location": {
+        "path": "prisma/schema.prisma",
+        "line": 45
+      },
+      "signature": {
+        "primaryKey": [
+          "userId",
+          "teamId"
+        ]
+      },
+      "confidence": "high",
+      "dialect": "prisma",
+      "contractId": "conformance:db-table:teams.Membership",
+      "signatureHash": "sha256:d3be545b5c6904d2e065587aef2a6c613fbfaf294dad3266fa4e965e708ab815",
+      "packagePath": ".",
+      "producedBy": "db-schema@1.0.0"
+    },
+    {
+      "kind": "db-table",
+      "name": "users",
+      "location": {
+        "path": "prisma/schema.prisma",
+        "line": 16
+      },
+      "signature": {
+        "primaryKey": [
+          "id"
+        ]
+      },
+      "confidence": "high",
+      "dialect": "prisma",
+      "contractId": "conformance:db-table:users",
+      "signatureHash": "sha256:a580b989aa9252b052a9a22d5356c68749ef3688b6d847edf7ddcb511971d97d",
+      "packagePath": ".",
+      "producedBy": "db-schema@1.0.0"
+    }
+  ],
+  "consumes": []
+}

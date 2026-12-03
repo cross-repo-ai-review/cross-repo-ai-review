@@ -1,0 +1,88 @@
+{
+  "exposes": [
+    {
+      "kind": "http-endpoint",
+      "name": "POST /form",
+      "location": {
+        "path": "app.py",
+        "line": 15
+      },
+      "signature": {
+        "method": "POST",
+        "path": "/form",
+        "params": [],
+        "statuses": [
+          200
+        ],
+        "requestFields": [
+          "email",
+          "name"
+        ]
+      },
+      "confidence": "high",
+      "dialect": "flask",
+      "contractId": "conformance:http-endpoint:POST /form",
+      "signatureHash": "sha256:5b6fbf2a8c4083033294e92abc5282f0b99d8e11bf783c26c2b75b0f69d97952",
+      "packagePath": ".",
+      "producedBy": "http-python@1.8.0"
+    },
+    {
+      "kind": "http-endpoint",
+      "name": "POST /none",
+      "location": {
+        "path": "app.py",
+        "line": 20
+      },
+      "signature": {
+        "method": "POST",
+        "path": "/none",
+        "params": [],
+        "statuses": [
+          200
+        ]
+      },
+      "confidence": "high",
+      "dialect": "flask",
+      "contractId": "conformance:http-endpoint:POST /none",
+      "signatureHash": "sha256:bef40bdd17684aadbc805a836ca3dc5c0476e2b6b447df6bcb53b7750008669d",
+      "packagePath": ".",
+      "producedBy": "http-python@1.8.0"
+    },
+    {
+      "kind": "http-endpoint",
+      "name": "POST /orders",
+      "location": {
+        "path": "app.py",
+        "line": 6
+      },
+      "signature": {
+        "method": "POST",
+        "path": "/orders",
+        "params": [],
+        "statuses": [
+          200
+        ],
+        "requestFields": [
+          "lines",
+          "lines[].sku",
+          "lines[].unitPrice",
+          "note",
+          "owner"
+        ],
+        "responseFields": [
+          "first",
+          "note",
+          "owner",
+          "prices"
+        ]
+      },
+      "confidence": "high",
+      "dialect": "flask",
+      "contractId": "conformance:http-endpoint:POST /orders",
+      "signatureHash": "sha256:5d1dcd48153622059a198d5faedaf38e870b3c1c36d7152d644cf47bd5aed35d",
+      "packagePath": ".",
+      "producedBy": "http-python@1.8.0"
+    }
+  ],
+  "consumes": []
+}

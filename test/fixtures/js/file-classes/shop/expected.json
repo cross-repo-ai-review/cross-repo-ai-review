@@ -1,0 +1,13 @@
+{
+  "fileClasses": { "production": 3, "test": 2, "story": 1, "e2e": 2 },
+  "classes": {
+    "cypress/component/Button.cy.tsx": "e2e",
+    "e2e/button.spec.tsx": "e2e",
+    "package.json": "production",
+    "playwright.config.ts": "production",
+    "src/Page.stories.tsx": "story",
+    "src/Page.test.tsx": "test",
+    "src/Page.tsx": "production",
+    "tests/helpers.tsx": "test"
+  }
+}

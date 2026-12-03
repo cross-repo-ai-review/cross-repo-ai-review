@@ -1,0 +1,6 @@
+# pinned for the image
+-r base.txt
+-e .
+./vendor/local
+Django==5.1.4  # web
+celery>=5,<6

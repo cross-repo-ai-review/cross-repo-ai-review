@@ -1,0 +1,113 @@
+{
+  "consumes": [
+    {
+      "confidence": "high",
+      "dialect": "mf-runtime",
+      "evidence": "config",
+      "kind": "federation-module",
+      "packagePath": ".",
+      "producedBy": "module-federation@1.2.0",
+      "reference": {
+        "name": "*",
+        "specifier": "cart"
+      },
+      "usages": [
+        {
+          "details": {
+            "alias": "basket",
+            "entries": {
+              "development": "http://localhost:3002/mf-manifest.json",
+              "production": "http://localhost:3002/mf-manifest.json"
+            }
+          },
+          "location": {
+            "line": 7,
+            "path": "src/boot.js"
+          }
+        }
+      ]
+    },
+    {
+      "confidence": "high",
+      "dialect": "mf-runtime",
+      "evidence": "runtime-load",
+      "kind": "federation-module",
+      "packagePath": ".",
+      "producedBy": "module-federation@1.2.0",
+      "reference": {
+        "name": "./Panel",
+        "specifier": "cart"
+      },
+      "usages": [
+        {
+          "details": {
+            "alias": "basket",
+            "members": [
+              "*"
+            ]
+          },
+          "location": {
+            "line": 10,
+            "path": "src/boot.js"
+          },
+          "snippet": "export const loadBasket = () => loadRemote('basket/Panel');"
+        }
+      ]
+    },
+    {
+      "confidence": "high",
+      "dialect": "mf-runtime",
+      "evidence": "config",
+      "kind": "federation-module",
+      "packagePath": ".",
+      "producedBy": "module-federation@1.2.0",
+      "reference": {
+        "name": "*",
+        "specifier": "shop"
+      },
+      "usages": [
+        {
+          "details": {
+            "alias": "shop",
+            "entries": {
+              "development": "http://localhost:3001/mf-manifest.json",
+              "production": "http://localhost:3001/mf-manifest.json"
+            }
+          },
+          "location": {
+            "line": 3,
+            "path": "src/boot.js"
+          }
+        }
+      ]
+    },
+    {
+      "confidence": "high",
+      "dialect": "mf-runtime",
+      "evidence": "runtime-load",
+      "kind": "federation-module",
+      "packagePath": ".",
+      "producedBy": "module-federation@1.2.0",
+      "reference": {
+        "name": "./Cart",
+        "specifier": "shop"
+      },
+      "usages": [
+        {
+          "details": {
+            "alias": "shop",
+            "members": [
+              "*"
+            ]
+          },
+          "location": {
+            "line": 9,
+            "path": "src/boot.js"
+          },
+          "snippet": "export const loadCart = () => loadRemote('shop/Cart');"
+        }
+      ]
+    }
+  ],
+  "exposes": []
+}

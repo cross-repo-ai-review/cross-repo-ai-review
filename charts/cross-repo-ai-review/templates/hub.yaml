@@ -1,0 +1,124 @@
+apiVersion: apps/v1
+kind: Deployment
+metadata:
+  name: {{ include "crr.fullname" . }}-hub
+  labels:
+    {{- include "crr.labels" . | nindent 4 }}
+    app.kubernetes.io/component: hub
+spec:
+  replicas: {{ .Values.hub.replicas }}
+  selector:
+    matchLabels:
+      {{- include "crr.selector" (dict "ctx" . "part" "hub") | nindent 6 }}
+  template:
+    metadata:
+      labels:
+        {{- include "crr.labels" . | nindent 8 }}
+        app.kubernetes.io/component: hub
+      annotations:
+        # A change of a setting restarts the pods that read it.
+        checksum/config: {{ include (print $.Template.BasePath "/configmap.yaml") . | sha256sum }}
+        {{- with .Values.hub.podAnnotations }}
+        {{- toYaml . | nindent 8 }}
+        {{- end }}
+    spec:
+      serviceAccountName: {{ include "crr.serviceAccountName" . }}
+      automountServiceAccountToken: false
+      {{- with .Values.imagePullSecrets }}
+      imagePullSecrets:
+        {{- toYaml . | nindent 8 }}
+      {{- end }}
+      securityContext:
+        {{- toYaml .Values.podSecurityContext | nindent 8 }}
+        runAsUser: 1000
+        runAsGroup: 1000
+      terminationGracePeriodSeconds: 30
+      containers:
+        - name: hub
+          image: {{ include "crr.image" (dict "field" "image" "repository" .Values.image.repository "tag" .Values.image.tag "digest" .Values.image.digest "appVersion" .Chart.AppVersion) | quote }}
+          imagePullPolicy: {{ .Values.image.pullPolicy }}
+          command: [node, dist/server.js]
+          ports:
+            - name: http
+              containerPort: {{ .Values.service.hubPort }}
+          envFrom:
+            {{- include "crr.envFrom" . | nindent 12 }}
+          env:
+            {{- include "crr.env" . | nindent 12 }}
+            # Only the hub takes bearer tokens. The key may be left out of the Secret: then there is none.
+            - name: ADMIN_TOKEN
+              valueFrom:
+                secretKeyRef:
+                  name: {{ .Values.existingSecret }}
+                  key: ADMIN_TOKEN
+                  optional: true
+          startupProbe:
+            httpGet: { path: /healthz, port: http }
+            periodSeconds: 3
+            failureThreshold: 20
+          livenessProbe:
+            httpGet: { path: /healthz, port: http }
+            periodSeconds: 20
+            timeoutSeconds: 5
+          # Ready only when MongoDB and Redis answer, so a hub that lost them leaves the Service.
+          readinessProbe:
+            httpGet: { path: /readyz, port: http }
+            periodSeconds: 10
+            timeoutSeconds: 5
+          resources:
+            {{- toYaml .Values.hub.resources | nindent 12 }}
+          securityContext:
+            allowPrivilegeEscalation: false
+            readOnlyRootFilesystem: true
+            capabilities:
+              drop: [ALL]
+          volumeMounts:
+            - name: tmp
+              mountPath: /tmp
+      volumes:
+        - name: tmp
+          emptyDir:
+            medium: Memory
+            sizeLimit: 64Mi
+      {{- with .Values.hub.nodeSelector }}
+      nodeSelector:
+        {{- toYaml . | nindent 8 }}
+      {{- end }}
+      {{- with .Values.hub.affinity }}
+      affinity:
+        {{- toYaml . | nindent 8 }}
+      {{- end }}
+      {{- with .Values.hub.tolerations }}
+      tolerations:
+        {{- toYaml . | nindent 8 }}
+      {{- end }}
+---
+apiVersion: v1
+kind: Service
+metadata:
+  name: {{ include "crr.fullname" . }}-hub
+  labels:
+    {{- include "crr.labels" . | nindent 4 }}
+    app.kubernetes.io/component: hub
+spec:
+  type: {{ .Values.service.type }}
+  selector:
+    {{- include "crr.selector" (dict "ctx" . "part" "hub") | nindent 4 }}
+  ports:
+    - name: http
+      port: {{ .Values.service.hubPort }}
+      targetPort: http
+{{- if gt (int .Values.hub.replicas) 1 }}
+---
+apiVersion: policy/v1
+kind: PodDisruptionBudget
+metadata:
+  name: {{ include "crr.fullname" . }}-hub
+  labels:
+    {{- include "crr.labels" . | nindent 4 }}
+spec:
+  maxUnavailable: {{ .Values.hub.podDisruptionBudget.maxUnavailable }}
+  selector:
+    matchLabels:
+      {{- include "crr.selector" (dict "ctx" . "part" "hub") | nindent 6 }}
+{{- end }}

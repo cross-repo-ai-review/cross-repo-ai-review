@@ -1,0 +1,175 @@
+{
+  "consumes": [],
+  "exposes": [
+    {
+      "confidence": "high",
+      "contractId": "conformance:http-endpoint:DELETE /api/orders/by-ref/{ref}",
+      "dialect": "litestar",
+      "kind": "http-endpoint",
+      "location": {
+        "line": 25,
+        "path": "app/main.py"
+      },
+      "name": "DELETE /api/orders/by-ref/{ref}",
+      "packagePath": ".",
+      "producedBy": "http-python@1.8.0",
+      "signature": {
+        "method": "DELETE",
+        "params": [
+          "ref"
+        ],
+        "path": "/api/orders/by-ref/{ref}"
+      },
+      "signatureHash": "sha256:1b0761994c088f1ec11cb574775184c8292665c292ec5fd58c5e5b3257c54ffc"
+    },
+    {
+      "confidence": "high",
+      "contractId": "conformance:http-endpoint:DELETE /api/orders/{order_id}",
+      "dialect": "litestar",
+      "kind": "http-endpoint",
+      "location": {
+        "line": 25,
+        "path": "app/main.py"
+      },
+      "name": "DELETE /api/orders/{order_id}",
+      "packagePath": ".",
+      "producedBy": "http-python@1.8.0",
+      "signature": {
+        "method": "DELETE",
+        "params": [
+          "order_id"
+        ],
+        "path": "/api/orders/{order_id}"
+      },
+      "signatureHash": "sha256:d9f89904c0ffee0f1ded7b6709ae6cf0cfc78e6400cbb5fd4f64767c44f71c35"
+    },
+    {
+      "confidence": "high",
+      "contractId": "conformance:http-endpoint:GET /api/orders",
+      "dialect": "litestar",
+      "kind": "http-endpoint",
+      "location": {
+        "line": 13,
+        "path": "app/main.py"
+      },
+      "name": "GET /api/orders",
+      "packagePath": ".",
+      "producedBy": "http-python@1.8.0",
+      "signature": {
+        "method": "GET",
+        "params": [],
+        "path": "/api/orders",
+        "statuses": [
+          200
+        ]
+      },
+      "signatureHash": "sha256:caa1da5cb1f9d36957a9af46b80b7ef515bcc659b058522f05cdb65f00fcb846"
+    },
+    {
+      "confidence": "high",
+      "contractId": "conformance:http-endpoint:GET /api/orders/{order_id}",
+      "dialect": "litestar",
+      "kind": "http-endpoint",
+      "location": {
+        "line": 17,
+        "path": "app/main.py"
+      },
+      "name": "GET /api/orders/{order_id}",
+      "packagePath": ".",
+      "producedBy": "http-python@1.8.0",
+      "signature": {
+        "method": "GET",
+        "params": [
+          "order_id"
+        ],
+        "path": "/api/orders/{order_id}",
+        "statuses": [
+          200
+        ]
+      },
+      "signatureHash": "sha256:a783c380638b58e26bee50e5a70d4d93920030e1fa2fa2f8d225c7f27129ba94"
+    },
+    {
+      "confidence": "high",
+      "contractId": "conformance:http-endpoint:GET /health",
+      "dialect": "litestar",
+      "kind": "http-endpoint",
+      "location": {
+        "line": 5,
+        "path": "app/main.py"
+      },
+      "name": "GET /health",
+      "packagePath": ".",
+      "producedBy": "http-python@1.8.0",
+      "signature": {
+        "method": "GET",
+        "params": [],
+        "path": "/health",
+        "statuses": [
+          200
+        ]
+      },
+      "signatureHash": "sha256:8596e70675074c5d8a93de06b04ecae757fefde2cf30ef969be5d4e9bab56fad"
+    },
+    {
+      "confidence": "high",
+      "contractId": "conformance:http-endpoint:PATCH /api/sync",
+      "dialect": "litestar",
+      "kind": "http-endpoint",
+      "location": {
+        "line": 30,
+        "path": "app/main.py"
+      },
+      "name": "PATCH /api/sync",
+      "packagePath": ".",
+      "producedBy": "http-python@1.8.0",
+      "signature": {
+        "method": "PATCH",
+        "params": [],
+        "path": "/api/sync"
+      },
+      "signatureHash": "sha256:317953fa172832d4c8a49938efa8be04abd620677fbf45f21bf7f6eb112fdd1c"
+    },
+    {
+      "confidence": "high",
+      "contractId": "conformance:http-endpoint:POST /api/orders",
+      "dialect": "litestar",
+      "kind": "http-endpoint",
+      "location": {
+        "line": 21,
+        "path": "app/main.py"
+      },
+      "name": "POST /api/orders",
+      "packagePath": ".",
+      "producedBy": "http-python@1.8.0",
+      "signature": {
+        "method": "POST",
+        "params": [],
+        "path": "/api/orders",
+        "statuses": [
+          201
+        ]
+      },
+      "signatureHash": "sha256:28ffdcc632f46d925e178ec75df3b87e29213e0b0fd109a15325b0e07ef3b8e0"
+    },
+    {
+      "confidence": "high",
+      "contractId": "conformance:http-endpoint:PUT /api/sync",
+      "dialect": "litestar",
+      "kind": "http-endpoint",
+      "location": {
+        "line": 30,
+        "path": "app/main.py"
+      },
+      "name": "PUT /api/sync",
+      "packagePath": ".",
+      "producedBy": "http-python@1.8.0",
+      "signature": {
+        "method": "PUT",
+        "params": [],
+        "path": "/api/sync"
+      },
+      "signatureHash": "sha256:4684096b956e76fa346a5c90ad12cc2fea0d34ac92c6782bac9cba42119a96b9"
+    }
+  ]
+}

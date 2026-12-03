@@ -1,0 +1,87 @@
+{
+  "consumes": [
+    {
+      "confidence": "possible",
+      "dialect": "nextjs-mf",
+      "evidence": "config",
+      "kind": "federation-module",
+      "packagePath": ".",
+      "producedBy": "module-federation@1.2.0",
+      "reference": {
+        "name": "*",
+        "specifier": "shop"
+      },
+      "usages": [
+        {
+          "details": {
+            "alias": "shop",
+            "entries": {},
+            "unknownEntries": {
+              "development": "template uses a runtime value",
+              "production": "template uses a runtime value"
+            }
+          },
+          "location": {
+            "line": 9,
+            "path": "next.config.js"
+          }
+        }
+      ]
+    },
+    {
+      "confidence": "high",
+      "dialect": "nextjs-mf",
+      "evidence": "dynamic-import",
+      "kind": "federation-module",
+      "packagePath": ".",
+      "producedBy": "module-federation@1.2.0",
+      "reference": {
+        "name": "./cart",
+        "specifier": "shop"
+      },
+      "usages": [
+        {
+          "details": {
+            "alias": "shop",
+            "members": [
+              "*"
+            ]
+          },
+          "location": {
+            "line": 3,
+            "path": "pages/index.js"
+          },
+          "snippet": "const Cart = dynamic(() => import('shop/cart'));"
+        }
+      ]
+    }
+  ],
+  "exposes": [
+    {
+      "confidence": "high",
+      "contractId": "conformance:federation-module:./Nav",
+      "dialect": "nextjs-mf",
+      "exposedVia": "module-federation:shell",
+      "kind": "federation-module",
+      "location": {
+        "line": 9,
+        "path": "next.config.js"
+      },
+      "name": "./Nav",
+      "packagePath": ".",
+      "producedBy": "module-federation@1.2.0",
+      "signature": {
+        "container": "shell",
+        "exports": [
+          "default"
+        ],
+        "file": "components/Nav.js",
+        "modes": [
+          "development",
+          "production"
+        ]
+      },
+      "signatureHash": "sha256:1f01d81efa5ea99b7d72215687b0c3324a39d6d83ef81f81b9d1c6d78915151a"
+    }
+  ]
+}

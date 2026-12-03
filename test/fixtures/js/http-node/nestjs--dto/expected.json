@@ -1,0 +1,107 @@
+{
+  "consumes": [],
+  "exposes": [
+    {
+      "confidence": "high",
+      "contractId": "conformance:http-endpoint:GET /cats",
+      "dialect": "nestjs",
+      "kind": "http-endpoint",
+      "location": {
+        "line": 21,
+        "path": "src/cats.controller.ts"
+      },
+      "name": "GET /cats",
+      "packagePath": ".",
+      "producedBy": "http-node@1.14.0",
+      "signature": {
+        "method": "GET",
+        "params": [],
+        "path": "/cats"
+      },
+      "signatureHash": "sha256:18f2f43a649ec44d796cdc100a82c173feb7492b8bb494b561033c4d41319cd4"
+    },
+    {
+      "confidence": "high",
+      "contractId": "conformance:http-endpoint:POST /cats",
+      "dialect": "nestjs",
+      "kind": "http-endpoint",
+      "location": {
+        "line": 6,
+        "path": "src/cats.controller.ts"
+      },
+      "name": "POST /cats",
+      "packagePath": ".",
+      "producedBy": "http-node@1.14.0",
+      "signature": {
+        "method": "POST",
+        "params": [],
+        "path": "/cats",
+        "requestFields": [
+          "age",
+          "breed",
+          "name",
+          "owner",
+          "owner.name",
+          "owner.phone",
+          "toys"
+        ],
+        "requiredRequestFields": [
+          "age",
+          "name",
+          "owner",
+          "owner.name"
+        ]
+      },
+      "signatureHash": "sha256:d4cbbcbeac4abf11519bdba414196d4f26b4788099506c0837d3be3c70b4ade8"
+    },
+    {
+      "confidence": "high",
+      "contractId": "conformance:http-endpoint:POST /cats/rename",
+      "dialect": "nestjs",
+      "kind": "http-endpoint",
+      "location": {
+        "line": 16,
+        "path": "src/cats.controller.ts"
+      },
+      "name": "POST /cats/rename",
+      "packagePath": ".",
+      "producedBy": "http-node@1.14.0",
+      "signature": {
+        "method": "POST",
+        "params": [],
+        "path": "/cats/rename"
+      },
+      "signatureHash": "sha256:e81bcff2fcc3f52060451f63ff0ed94da3c69d9e94e3a4ad53ea2d0c1279eb35"
+    },
+    {
+      "confidence": "high",
+      "contractId": "conformance:http-endpoint:PUT /cats/{id}",
+      "dialect": "nestjs",
+      "kind": "http-endpoint",
+      "location": {
+        "line": 11,
+        "path": "src/cats.controller.ts"
+      },
+      "name": "PUT /cats/{id}",
+      "packagePath": ".",
+      "producedBy": "http-node@1.14.0",
+      "signature": {
+        "method": "PUT",
+        "params": [
+          "id"
+        ],
+        "path": "/cats/{id}",
+        "requestFields": [
+          "age",
+          "breed",
+          "name",
+          "owner",
+          "owner.name",
+          "owner.phone",
+          "toys"
+        ]
+      },
+      "signatureHash": "sha256:117f8b427815d7026ec4c5c06e3d95ad004fbef0603ba469514427ff284b07ac"
+    }
+  ]
+}

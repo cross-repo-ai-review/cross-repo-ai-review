@@ -1,0 +1,132 @@
+{
+  "exposes": [
+    {
+      "kind": "api-operation",
+      "name": "GET /orders/{id}",
+      "location": {
+        "path": "swagger.json",
+        "line": 27
+      },
+      "signature": {
+        "method": "GET",
+        "path": "/orders/{id}",
+        "servers": [
+          "https://orders.internal.example.com/api"
+        ],
+        "parameters": [
+          {
+            "name": "id",
+            "in": "path",
+            "required": true,
+            "type": {
+              "type": "integer"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "contentTypes": [
+              "application/json"
+            ],
+            "schema": {
+              "type": "object",
+              "properties": {
+                "id": {
+                  "type": "integer"
+                },
+                "items": {
+                  "type": "array",
+                  "items": {
+                    "type": "string"
+                  }
+                }
+              },
+              "required": [
+                "items"
+              ]
+            }
+          }
+        }
+      },
+      "exposedVia": "openapi:swagger.json",
+      "confidence": "high",
+      "dialect": "swagger-2",
+      "contractId": "conformance:api-operation:GET /orders/{id}",
+      "signatureHash": "sha256:bccbcecdb76db07df8ad5e60987d419a4f2a42dc5de0c735647603768ba5ef4f",
+      "packagePath": ".",
+      "producedBy": "openapi@1.0.0"
+    },
+    {
+      "kind": "api-operation",
+      "name": "POST /orders",
+      "location": {
+        "path": "swagger.json",
+        "line": 11
+      },
+      "signature": {
+        "method": "POST",
+        "path": "/orders",
+        "operationId": "createOrder",
+        "servers": [
+          "https://orders.internal.example.com/api"
+        ],
+        "parameters": [],
+        "requestBody": {
+          "required": true,
+          "contentTypes": [
+            "application/json"
+          ],
+          "schema": {
+            "type": "object",
+            "properties": {
+              "id": {
+                "type": "integer"
+              },
+              "items": {
+                "type": "array",
+                "items": {
+                  "type": "string"
+                }
+              }
+            },
+            "required": [
+              "items"
+            ]
+          }
+        },
+        "responses": {
+          "201": {
+            "contentTypes": [
+              "application/json"
+            ],
+            "schema": {
+              "type": "object",
+              "properties": {
+                "id": {
+                  "type": "integer"
+                },
+                "items": {
+                  "type": "array",
+                  "items": {
+                    "type": "string"
+                  }
+                }
+              },
+              "required": [
+                "items"
+              ]
+            }
+          }
+        }
+      },
+      "exposedVia": "openapi:swagger.json",
+      "confidence": "high",
+      "dialect": "swagger-2",
+      "contractId": "conformance:api-operation:POST /orders",
+      "signatureHash": "sha256:fec1707db5e35993b26a4cdc62d8070befebdd80c5a54340fd31979ae7829ac6",
+      "packagePath": ".",
+      "producedBy": "openapi@1.0.0"
+    }
+  ],
+  "consumes": []
+}

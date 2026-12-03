@@ -1,0 +1,9 @@
+name: ci
+on: push
+env:
+  CI_URL: https://ci.example.com
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    env:
+      NODE_ENV: test

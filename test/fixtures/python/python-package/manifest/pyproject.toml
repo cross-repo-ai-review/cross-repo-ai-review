@@ -1,0 +1,20 @@
+[project]
+name = "Acme_Billing.Service"
+version = "2.3.1"
+requires-python = ">=3.10"
+dependencies = [
+  "fastapi[standard]>=0.115,<1",
+  "requests ~= 2.32",
+  "acme-core @ git+https://example.com/acme-core.git",
+  "uvicorn; python_version >= '3.9'",
+]
+
+[project.optional-dependencies]
+pg = ["psycopg[binary]==3.2.3"]
+
+[project.scripts]
+billing = "acme_billing.cli:main"
+
+[dependency-groups]
+dev = ["pytest>=8", { include-group = "lint" }]
+lint = ["ruff"]

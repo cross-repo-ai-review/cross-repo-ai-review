@@ -1,0 +1,68 @@
+{
+  "exposes": [
+    {
+      "kind": "http-endpoint",
+      "name": "GET /files/{splat}",
+      "location": {
+        "path": "src/server.ts",
+        "line": 6
+      },
+      "signature": {
+        "method": "GET",
+        "path": "/files/{splat}",
+        "params": [
+          "splat"
+        ]
+      },
+      "confidence": "high",
+      "dialect": "express-5",
+      "contractId": "conformance:http-endpoint:GET /files/{splat}",
+      "signatureHash": "sha256:3d90ca376f7db1270cb3c039d3af4f39dacfd207e0c97c8977d0c49ac0afeb74",
+      "packagePath": ".",
+      "producedBy": "http-node@1.14.0"
+    },
+    {
+      "kind": "http-endpoint",
+      "name": "GET /v2/users/{id}",
+      "location": {
+        "path": "src/users.ts",
+        "line": 4
+      },
+      "signature": {
+        "method": "GET",
+        "path": "/v2/users/{id}",
+        "params": [
+          "id"
+        ]
+      },
+      "confidence": "high",
+      "dialect": "express-5",
+      "contractId": "conformance:http-endpoint:GET /v2/users/{id}",
+      "signatureHash": "sha256:861c67248b707b7ae34192dfe978423bf848351c4bd87fd6217e7f96b9118008",
+      "packagePath": ".",
+      "producedBy": "http-node@1.14.0"
+    },
+    {
+      "kind": "http-endpoint",
+      "name": "PUT /v2/users/{id}",
+      "location": {
+        "path": "src/users.ts",
+        "line": 5
+      },
+      "signature": {
+        "method": "PUT",
+        "path": "/v2/users/{id}",
+        "params": [
+          "id"
+        ]
+      },
+      "confidence": "high",
+      "dialect": "express-5",
+      "contractId": "conformance:http-endpoint:PUT /v2/users/{id}",
+      "signatureHash": "sha256:92f6c26af4e6d3eb351d02ee7e2c0fc3da8d68420ee876e412608edbf994af18",
+      "packagePath": ".",
+      "producedBy": "http-node@1.14.0"
+    }
+  ],
+  "consumes": []
+}

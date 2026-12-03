@@ -1,0 +1,88 @@
+{
+  "consumes": [],
+  "exposes": [
+    {
+      "confidence": "high",
+      "contractId": "conformance:http-endpoint:GET /api/invoices",
+      "dialect": "koa-router",
+      "kind": "http-endpoint",
+      "location": {
+        "line": 8,
+        "path": "src/app.js"
+      },
+      "name": "GET /api/invoices",
+      "packagePath": ".",
+      "producedBy": "http-node@1.14.0",
+      "signature": {
+        "method": "GET",
+        "params": [],
+        "path": "/api/invoices"
+      },
+      "signatureHash": "sha256:1bcfcf5a45e0f8f7b9b396bec00d26ae2dca3f68ece7415d5c859307b3a2f28f"
+    },
+    {
+      "confidence": "high",
+      "contractId": "conformance:http-endpoint:GET /api/invoices/{invoiceId}",
+      "dialect": "koa-router",
+      "kind": "http-endpoint",
+      "location": {
+        "line": 9,
+        "path": "src/app.js"
+      },
+      "name": "GET /api/invoices/{invoiceId}",
+      "packagePath": ".",
+      "producedBy": "http-node@1.14.0",
+      "signature": {
+        "method": "GET",
+        "params": [
+          "invoiceId"
+        ],
+        "path": "/api/invoices/{invoiceId}"
+      },
+      "signatureHash": "sha256:f570e88caaf70ecea0d7971fa192c684300a27c2aa957c2832fd0f03148e78ec"
+    },
+    {
+      "confidence": "high",
+      "contractId": "conformance:http-endpoint:GET /api/ping",
+      "dialect": "koa-router",
+      "kind": "http-endpoint",
+      "location": {
+        "line": 12,
+        "path": "src/app.js"
+      },
+      "name": "GET /api/ping",
+      "packagePath": ".",
+      "producedBy": "http-node@1.14.0",
+      "signature": {
+        "method": "GET",
+        "params": [],
+        "path": "/api/ping"
+      },
+      "signatureHash": "sha256:415516594d8f5079fb16b790ebf7b33df012bcf80f92ac2327489c44ef7abe0c"
+    },
+    {
+      "confidence": "high",
+      "contractId": "conformance:http-endpoint:POST /api/invoices/{invoiceId}/pay",
+      "dialect": "koa-router",
+      "kind": "http-endpoint",
+      "location": {
+        "line": 10,
+        "path": "src/app.js"
+      },
+      "name": "POST /api/invoices/{invoiceId}/pay",
+      "packagePath": ".",
+      "producedBy": "http-node@1.14.0",
+      "signature": {
+        "method": "POST",
+        "params": [
+          "invoiceId"
+        ],
+        "path": "/api/invoices/{invoiceId}/pay",
+        "statuses": [
+          202
+        ]
+      },
+      "signatureHash": "sha256:bd2011e184c5ec2706f8937f01150d45802fbd23b777e1da4ba0a321a44d0eb2"
+    }
+  ]
+}

@@ -1,0 +1,1234 @@
+{
+  "consumes": [
+    {
+      "confidence": "high",
+      "dialect": "orm-queries",
+      "evidence": "orm-query",
+      "kind": "db-column",
+      "packagePath": ".",
+      "producedBy": "db-schema@1.1.0",
+      "reference": {
+        "name": "catalog_books.author_id",
+        "specifier": "db"
+      },
+      "usages": [
+        {
+          "details": {
+            "actions": [
+              "select"
+            ]
+          },
+          "location": {
+            "line": 7,
+            "path": "shop/views.py"
+          },
+          "snippet": "shop/views.py:7"
+        }
+      ]
+    },
+    {
+      "confidence": "high",
+      "dialect": "orm-queries",
+      "evidence": "orm-query",
+      "kind": "db-column",
+      "packagePath": ".",
+      "producedBy": "db-schema@1.1.0",
+      "reference": {
+        "name": "catalog_books.id",
+        "specifier": "db"
+      },
+      "usages": [
+        {
+          "details": {
+            "actions": [
+              "select"
+            ]
+          },
+          "location": {
+            "line": 15,
+            "path": "shop/views.py"
+          },
+          "snippet": "shop/views.py:15"
+        }
+      ]
+    },
+    {
+      "confidence": "high",
+      "dialect": "orm-queries",
+      "evidence": "orm-query",
+      "kind": "db-column",
+      "packagePath": ".",
+      "producedBy": "db-schema@1.1.0",
+      "reference": {
+        "name": "catalog_books.price",
+        "specifier": "db"
+      },
+      "usages": [
+        {
+          "details": {
+            "actions": [
+              "select"
+            ]
+          },
+          "location": {
+            "line": 7,
+            "path": "shop/views.py"
+          },
+          "snippet": "shop/views.py:7"
+        },
+        {
+          "details": {
+            "actions": [
+              "insert"
+            ]
+          },
+          "location": {
+            "line": 11,
+            "path": "shop/views.py"
+          },
+          "snippet": "shop/views.py:11"
+        },
+        {
+          "details": {
+            "actions": [
+              "insert"
+            ]
+          },
+          "location": {
+            "line": 31,
+            "path": "shop/views.py"
+          },
+          "snippet": "shop/views.py:31"
+        }
+      ]
+    },
+    {
+      "confidence": "high",
+      "dialect": "orm-queries",
+      "evidence": "orm-query",
+      "kind": "db-column",
+      "packagePath": ".",
+      "producedBy": "db-schema@1.1.0",
+      "reference": {
+        "name": "catalog_books.title",
+        "specifier": "db"
+      },
+      "usages": [
+        {
+          "details": {
+            "actions": [
+              "select"
+            ]
+          },
+          "location": {
+            "line": 7,
+            "path": "shop/views.py"
+          },
+          "snippet": "shop/views.py:7"
+        },
+        {
+          "details": {
+            "actions": [
+              "insert"
+            ]
+          },
+          "location": {
+            "line": 11,
+            "path": "shop/views.py"
+          },
+          "snippet": "shop/views.py:11"
+        },
+        {
+          "details": {
+            "actions": [
+              "update"
+            ]
+          },
+          "location": {
+            "line": 15,
+            "path": "shop/views.py"
+          },
+          "snippet": "shop/views.py:15"
+        },
+        {
+          "details": {
+            "actions": [
+              "select"
+            ]
+          },
+          "location": {
+            "line": 19,
+            "path": "shop/views.py"
+          },
+          "snippet": "shop/views.py:19"
+        },
+        {
+          "details": {
+            "actions": [
+              "insert"
+            ]
+          },
+          "location": {
+            "line": 31,
+            "path": "shop/views.py"
+          },
+          "snippet": "shop/views.py:31"
+        }
+      ]
+    },
+    {
+      "confidence": "high",
+      "dialect": "orm-queries",
+      "evidence": "orm-query",
+      "kind": "db-column",
+      "packagePath": ".",
+      "producedBy": "db-schema@1.1.0",
+      "reference": {
+        "name": "events.id",
+        "specifier": "db"
+      },
+      "usages": [
+        {
+          "details": {
+            "actions": [
+              "select"
+            ]
+          },
+          "location": {
+            "line": 54,
+            "path": "app/db.py"
+          },
+          "snippet": "app/db.py:54"
+        }
+      ]
+    },
+    {
+      "confidence": "high",
+      "dialect": "orm-queries",
+      "evidence": "orm-query",
+      "kind": "db-column",
+      "packagePath": ".",
+      "producedBy": "db-schema@1.1.0",
+      "reference": {
+        "name": "events.kind",
+        "specifier": "db"
+      },
+      "usages": [
+        {
+          "details": {
+            "actions": [
+              "select"
+            ]
+          },
+          "location": {
+            "line": 54,
+            "path": "app/db.py"
+          },
+          "snippet": "app/db.py:54"
+        }
+      ]
+    },
+    {
+      "confidence": "high",
+      "dialect": "orm-queries",
+      "evidence": "orm-query",
+      "kind": "db-column",
+      "packagePath": ".",
+      "producedBy": "db-schema@1.1.0",
+      "reference": {
+        "name": "orders.id",
+        "specifier": "db"
+      },
+      "usages": [
+        {
+          "details": {
+            "actions": [
+              "select"
+            ]
+          },
+          "location": {
+            "line": 46,
+            "path": "app/db.py"
+          },
+          "snippet": "app/db.py:46"
+        }
+      ]
+    },
+    {
+      "confidence": "high",
+      "dialect": "orm-queries",
+      "evidence": "orm-query",
+      "kind": "db-column",
+      "packagePath": ".",
+      "producedBy": "db-schema@1.1.0",
+      "reference": {
+        "name": "orders.total",
+        "specifier": "db"
+      },
+      "usages": [
+        {
+          "details": {
+            "actions": [
+              "select"
+            ]
+          },
+          "location": {
+            "line": 30,
+            "path": "app/db.py"
+          },
+          "snippet": "app/db.py:30"
+        }
+      ]
+    },
+    {
+      "confidence": "high",
+      "dialect": "orm-queries",
+      "evidence": "orm-query",
+      "kind": "db-column",
+      "packagePath": ".",
+      "producedBy": "db-schema@1.1.0",
+      "reference": {
+        "name": "orders.user_id",
+        "specifier": "db"
+      },
+      "usages": [
+        {
+          "details": {
+            "actions": [
+              "select"
+            ]
+          },
+          "location": {
+            "line": 30,
+            "path": "app/db.py"
+          },
+          "snippet": "app/db.py:30"
+        }
+      ]
+    },
+    {
+      "confidence": "high",
+      "dialect": "orm-queries",
+      "evidence": "orm-query",
+      "kind": "db-column",
+      "packagePath": ".",
+      "producedBy": "db-schema@1.1.0",
+      "reference": {
+        "name": "shop_author.email_address",
+        "specifier": "db"
+      },
+      "usages": [
+        {
+          "details": {
+            "actions": [
+              "select"
+            ]
+          },
+          "location": {
+            "line": 23,
+            "path": "shop/views.py"
+          },
+          "snippet": "shop/views.py:23"
+        },
+        {
+          "details": {
+            "actions": [
+              "insert"
+            ]
+          },
+          "location": {
+            "line": 27,
+            "path": "shop/views.py"
+          },
+          "snippet": "shop/views.py:27"
+        }
+      ]
+    },
+    {
+      "confidence": "high",
+      "dialect": "orm-queries",
+      "evidence": "orm-query",
+      "kind": "db-column",
+      "packagePath": ".",
+      "producedBy": "db-schema@1.1.0",
+      "reference": {
+        "name": "shop_author.name",
+        "specifier": "db"
+      },
+      "usages": [
+        {
+          "details": {
+            "actions": [
+              "select"
+            ]
+          },
+          "location": {
+            "line": 7,
+            "path": "shop/views.py"
+          },
+          "snippet": "shop/views.py:7"
+        },
+        {
+          "details": {
+            "actions": [
+              "select"
+            ]
+          },
+          "location": {
+            "line": 23,
+            "path": "shop/views.py"
+          },
+          "snippet": "shop/views.py:23"
+        },
+        {
+          "details": {
+            "actions": [
+              "insert"
+            ]
+          },
+          "location": {
+            "line": 27,
+            "path": "shop/views.py"
+          },
+          "snippet": "shop/views.py:27"
+        }
+      ]
+    },
+    {
+      "confidence": "high",
+      "dialect": "orm-queries",
+      "evidence": "orm-query",
+      "kind": "db-column",
+      "packagePath": ".",
+      "producedBy": "db-schema@1.1.0",
+      "reference": {
+        "name": "users.email",
+        "specifier": "db"
+      },
+      "usages": [
+        {
+          "details": {
+            "actions": [
+              "select"
+            ]
+          },
+          "location": {
+            "line": 26,
+            "path": "app/db.py"
+          },
+          "snippet": "app/db.py:26"
+        },
+        {
+          "details": {
+            "actions": [
+              "select"
+            ]
+          },
+          "location": {
+            "line": 34,
+            "path": "app/db.py"
+          },
+          "snippet": "app/db.py:34"
+        },
+        {
+          "details": {
+            "actions": [
+              "update"
+            ]
+          },
+          "location": {
+            "line": 42,
+            "path": "app/db.py"
+          },
+          "snippet": "app/db.py:42"
+        },
+        {
+          "details": {
+            "actions": [
+              "insert"
+            ]
+          },
+          "location": {
+            "line": 50,
+            "path": "app/db.py"
+          },
+          "snippet": "app/db.py:50"
+        },
+        {
+          "details": {
+            "actions": [
+              "insert"
+            ]
+          },
+          "location": {
+            "line": 38,
+            "path": "app/db.py"
+          },
+          "snippet": "app/db.py:38"
+        }
+      ]
+    },
+    {
+      "confidence": "high",
+      "dialect": "orm-queries",
+      "evidence": "orm-query",
+      "kind": "db-column",
+      "packagePath": ".",
+      "producedBy": "db-schema@1.1.0",
+      "reference": {
+        "name": "users.id",
+        "specifier": "db"
+      },
+      "usages": [
+        {
+          "details": {
+            "actions": [
+              "select"
+            ]
+          },
+          "location": {
+            "line": 26,
+            "path": "app/db.py"
+          },
+          "snippet": "app/db.py:26"
+        },
+        {
+          "details": {
+            "actions": [
+              "select"
+            ]
+          },
+          "location": {
+            "line": 30,
+            "path": "app/db.py"
+          },
+          "snippet": "app/db.py:30"
+        },
+        {
+          "details": {
+            "actions": [
+              "select"
+            ]
+          },
+          "location": {
+            "line": 42,
+            "path": "app/db.py"
+          },
+          "snippet": "app/db.py:42"
+        }
+      ]
+    },
+    {
+      "confidence": "high",
+      "dialect": "orm-queries",
+      "evidence": "orm-query",
+      "kind": "db-column",
+      "packagePath": ".",
+      "producedBy": "db-schema@1.1.0",
+      "reference": {
+        "name": "users.name",
+        "specifier": "db"
+      },
+      "usages": [
+        {
+          "details": {
+            "actions": [
+              "select"
+            ]
+          },
+          "location": {
+            "line": 26,
+            "path": "app/db.py"
+          },
+          "snippet": "app/db.py:26"
+        },
+        {
+          "details": {
+            "actions": [
+              "insert"
+            ]
+          },
+          "location": {
+            "line": 38,
+            "path": "app/db.py"
+          },
+          "snippet": "app/db.py:38"
+        }
+      ]
+    },
+    {
+      "confidence": "high",
+      "dialect": "orm-queries",
+      "evidence": "orm-query",
+      "kind": "db-table",
+      "packagePath": ".",
+      "producedBy": "db-schema@1.1.0",
+      "reference": {
+        "name": "catalog_books",
+        "specifier": "db"
+      },
+      "usages": [
+        {
+          "details": {
+            "actions": [
+              "select"
+            ]
+          },
+          "location": {
+            "line": 7,
+            "path": "shop/views.py"
+          },
+          "snippet": "shop/views.py:7"
+        },
+        {
+          "details": {
+            "actions": [
+              "insert"
+            ]
+          },
+          "location": {
+            "line": 11,
+            "path": "shop/views.py"
+          },
+          "snippet": "shop/views.py:11"
+        },
+        {
+          "details": {
+            "actions": [
+              "update"
+            ]
+          },
+          "location": {
+            "line": 15,
+            "path": "shop/views.py"
+          },
+          "snippet": "shop/views.py:15"
+        },
+        {
+          "details": {
+            "actions": [
+              "delete"
+            ]
+          },
+          "location": {
+            "line": 19,
+            "path": "shop/views.py"
+          },
+          "snippet": "shop/views.py:19"
+        },
+        {
+          "details": {
+            "actions": [
+              "insert"
+            ]
+          },
+          "location": {
+            "line": 31,
+            "path": "shop/views.py"
+          },
+          "snippet": "shop/views.py:31"
+        }
+      ]
+    },
+    {
+      "confidence": "high",
+      "dialect": "orm-queries",
+      "evidence": "orm-query",
+      "kind": "db-table",
+      "packagePath": ".",
+      "producedBy": "db-schema@1.1.0",
+      "reference": {
+        "name": "events",
+        "specifier": "db"
+      },
+      "usages": [
+        {
+          "details": {
+            "actions": [
+              "select"
+            ]
+          },
+          "location": {
+            "line": 54,
+            "path": "app/db.py"
+          },
+          "snippet": "app/db.py:54"
+        }
+      ]
+    },
+    {
+      "confidence": "high",
+      "dialect": "orm-queries",
+      "evidence": "orm-query",
+      "kind": "db-table",
+      "packagePath": ".",
+      "producedBy": "db-schema@1.1.0",
+      "reference": {
+        "name": "orders",
+        "specifier": "db"
+      },
+      "usages": [
+        {
+          "details": {
+            "actions": [
+              "select"
+            ]
+          },
+          "location": {
+            "line": 30,
+            "path": "app/db.py"
+          },
+          "snippet": "app/db.py:30"
+        },
+        {
+          "details": {
+            "actions": [
+              "delete"
+            ]
+          },
+          "location": {
+            "line": 46,
+            "path": "app/db.py"
+          },
+          "snippet": "app/db.py:46"
+        }
+      ]
+    },
+    {
+      "confidence": "high",
+      "dialect": "orm-queries",
+      "evidence": "orm-query",
+      "kind": "db-table",
+      "packagePath": ".",
+      "producedBy": "db-schema@1.1.0",
+      "reference": {
+        "name": "shop_author",
+        "specifier": "db"
+      },
+      "usages": [
+        {
+          "details": {
+            "actions": [
+              "select"
+            ]
+          },
+          "location": {
+            "line": 7,
+            "path": "shop/views.py"
+          },
+          "snippet": "shop/views.py:7"
+        },
+        {
+          "details": {
+            "actions": [
+              "select"
+            ]
+          },
+          "location": {
+            "line": 23,
+            "path": "shop/views.py"
+          },
+          "snippet": "shop/views.py:23"
+        },
+        {
+          "details": {
+            "actions": [
+              "insert"
+            ]
+          },
+          "location": {
+            "line": 27,
+            "path": "shop/views.py"
+          },
+          "snippet": "shop/views.py:27"
+        }
+      ]
+    },
+    {
+      "confidence": "high",
+      "dialect": "orm-queries",
+      "evidence": "orm-query",
+      "kind": "db-table",
+      "packagePath": ".",
+      "producedBy": "db-schema@1.1.0",
+      "reference": {
+        "name": "users",
+        "specifier": "db"
+      },
+      "usages": [
+        {
+          "details": {
+            "actions": [
+              "select"
+            ]
+          },
+          "location": {
+            "line": 26,
+            "path": "app/db.py"
+          },
+          "snippet": "app/db.py:26"
+        },
+        {
+          "details": {
+            "actions": [
+              "select"
+            ]
+          },
+          "location": {
+            "line": 30,
+            "path": "app/db.py"
+          },
+          "snippet": "app/db.py:30"
+        },
+        {
+          "details": {
+            "actions": [
+              "select"
+            ]
+          },
+          "location": {
+            "line": 34,
+            "path": "app/db.py"
+          },
+          "snippet": "app/db.py:34"
+        },
+        {
+          "details": {
+            "actions": [
+              "update"
+            ]
+          },
+          "location": {
+            "line": 42,
+            "path": "app/db.py"
+          },
+          "snippet": "app/db.py:42"
+        },
+        {
+          "details": {
+            "actions": [
+              "insert"
+            ]
+          },
+          "location": {
+            "line": 50,
+            "path": "app/db.py"
+          },
+          "snippet": "app/db.py:50"
+        },
+        {
+          "details": {
+            "actions": [
+              "insert"
+            ]
+          },
+          "location": {
+            "line": 38,
+            "path": "app/db.py"
+          },
+          "snippet": "app/db.py:38"
+        }
+      ]
+    }
+  ],
+  "exposes": [
+    {
+      "confidence": "high",
+      "contractId": "conformance:db-column:catalog_books.author_id",
+      "dialect": "orm-models",
+      "kind": "db-column",
+      "location": {
+        "line": 11,
+        "path": "shop/models.py"
+      },
+      "name": "catalog_books.author_id",
+      "packagePath": ".",
+      "producedBy": "db-schema@1.1.0",
+      "signature": {
+        "hasDefault": false,
+        "nullable": false,
+        "references": "shop_author.id",
+        "table": "catalog_books",
+        "type": "foreignkey"
+      },
+      "signatureHash": "sha256:cfb552fe16c97f3974ed427ab0d5883e37c42924b34c2e4037acdd14efc83c6d"
+    },
+    {
+      "confidence": "high",
+      "contractId": "conformance:db-column:catalog_books.id",
+      "dialect": "orm-models",
+      "kind": "db-column",
+      "location": {
+        "line": 9,
+        "path": "shop/models.py"
+      },
+      "name": "catalog_books.id",
+      "packagePath": ".",
+      "producedBy": "db-schema@1.1.0",
+      "signature": {
+        "hasDefault": true,
+        "nullable": false,
+        "primaryKey": true,
+        "table": "catalog_books",
+        "type": "bigautofield"
+      },
+      "signatureHash": "sha256:1a74f26570fda2c84d2c0062beacd6e454a17bc18ffeb2373515c30a22c542a9"
+    },
+    {
+      "confidence": "high",
+      "contractId": "conformance:db-column:catalog_books.price",
+      "dialect": "orm-models",
+      "kind": "db-column",
+      "location": {
+        "line": 12,
+        "path": "shop/models.py"
+      },
+      "name": "catalog_books.price",
+      "packagePath": ".",
+      "producedBy": "db-schema@1.1.0",
+      "signature": {
+        "hasDefault": false,
+        "nullable": false,
+        "table": "catalog_books",
+        "type": "integerfield"
+      },
+      "signatureHash": "sha256:5f9736e1280b943ce884a16c406c4f688ef61bd5695531cac20598c7dab1d118"
+    },
+    {
+      "confidence": "high",
+      "contractId": "conformance:db-column:catalog_books.title",
+      "dialect": "orm-models",
+      "kind": "db-column",
+      "location": {
+        "line": 10,
+        "path": "shop/models.py"
+      },
+      "name": "catalog_books.title",
+      "packagePath": ".",
+      "producedBy": "db-schema@1.1.0",
+      "signature": {
+        "hasDefault": false,
+        "nullable": false,
+        "table": "catalog_books",
+        "type": "charfield(200)"
+      },
+      "signatureHash": "sha256:5cedb4d44f81f0ebc8e47b3ebda51c9cfba02c7387c0cd1f90ae03c21268032d"
+    },
+    {
+      "confidence": "high",
+      "contractId": "conformance:db-column:events.id",
+      "dialect": "orm-models",
+      "kind": "db-column",
+      "location": {
+        "line": 22,
+        "path": "app/db.py"
+      },
+      "name": "events.id",
+      "packagePath": ".",
+      "producedBy": "db-schema@1.1.0",
+      "signature": {
+        "hasDefault": false,
+        "nullable": true,
+        "table": "events",
+        "type": "integer"
+      },
+      "signatureHash": "sha256:f7570af4e947232582cb5b73feaa39509e62287366da8bdd8cc0b4490b4c5243"
+    },
+    {
+      "confidence": "high",
+      "contractId": "conformance:db-column:events.kind",
+      "dialect": "orm-models",
+      "kind": "db-column",
+      "location": {
+        "line": 22,
+        "path": "app/db.py"
+      },
+      "name": "events.kind",
+      "packagePath": ".",
+      "producedBy": "db-schema@1.1.0",
+      "signature": {
+        "hasDefault": false,
+        "nullable": true,
+        "table": "events",
+        "type": "string"
+      },
+      "signatureHash": "sha256:a016db504f662872cdcf6009d24f2363aa02810a8de5ff9255630591ee0266e2"
+    },
+    {
+      "confidence": "high",
+      "contractId": "conformance:db-column:orders.id",
+      "dialect": "orm-models",
+      "kind": "db-column",
+      "location": {
+        "line": 17,
+        "path": "app/db.py"
+      },
+      "name": "orders.id",
+      "packagePath": ".",
+      "producedBy": "db-schema@1.1.0",
+      "signature": {
+        "hasDefault": false,
+        "nullable": false,
+        "primaryKey": true,
+        "table": "orders",
+        "type": "integer"
+      },
+      "signatureHash": "sha256:331fd8bd2ac242f4b398403f28761824a3a219a09056a8f190260dad9da1a76d"
+    },
+    {
+      "confidence": "high",
+      "contractId": "conformance:db-column:orders.total",
+      "dialect": "orm-models",
+      "kind": "db-column",
+      "location": {
+        "line": 18,
+        "path": "app/db.py"
+      },
+      "name": "orders.total",
+      "packagePath": ".",
+      "producedBy": "db-schema@1.1.0",
+      "signature": {
+        "hasDefault": false,
+        "nullable": true,
+        "table": "orders",
+        "type": "integer"
+      },
+      "signatureHash": "sha256:49fb230b243b26527c3741f1c1a2b2d1fa14925e583bf43fdf298bcb095ab7ae"
+    },
+    {
+      "confidence": "high",
+      "contractId": "conformance:db-column:orders.user_id",
+      "dialect": "orm-models",
+      "kind": "db-column",
+      "location": {
+        "line": 19,
+        "path": "app/db.py"
+      },
+      "name": "orders.user_id",
+      "packagePath": ".",
+      "producedBy": "db-schema@1.1.0",
+      "signature": {
+        "hasDefault": false,
+        "nullable": true,
+        "table": "orders",
+        "type": "integer"
+      },
+      "signatureHash": "sha256:daf5960f4c72c594c60a3488b5548446520cdc149929a0ef1611e9d36b238d3f"
+    },
+    {
+      "confidence": "high",
+      "contractId": "conformance:db-column:shop_author.email_address",
+      "dialect": "orm-models",
+      "kind": "db-column",
+      "location": {
+        "line": 6,
+        "path": "shop/models.py"
+      },
+      "name": "shop_author.email_address",
+      "packagePath": ".",
+      "producedBy": "db-schema@1.1.0",
+      "signature": {
+        "hasDefault": false,
+        "nullable": false,
+        "table": "shop_author",
+        "type": "charfield(100)"
+      },
+      "signatureHash": "sha256:74aae412fd210fdba60c5fd1d72311d0175cebb2a514bd8490a7a516910eb3cf"
+    },
+    {
+      "confidence": "high",
+      "contractId": "conformance:db-column:shop_author.id",
+      "dialect": "orm-models",
+      "kind": "db-column",
+      "location": {
+        "line": 4,
+        "path": "shop/models.py"
+      },
+      "name": "shop_author.id",
+      "packagePath": ".",
+      "producedBy": "db-schema@1.1.0",
+      "signature": {
+        "hasDefault": true,
+        "nullable": false,
+        "primaryKey": true,
+        "table": "shop_author",
+        "type": "bigautofield"
+      },
+      "signatureHash": "sha256:eda9aeb18606cbfedb2d52db10384c325fc7ceab59d6825cc4255f7d571a8e78"
+    },
+    {
+      "confidence": "high",
+      "contractId": "conformance:db-column:shop_author.name",
+      "dialect": "orm-models",
+      "kind": "db-column",
+      "location": {
+        "line": 5,
+        "path": "shop/models.py"
+      },
+      "name": "shop_author.name",
+      "packagePath": ".",
+      "producedBy": "db-schema@1.1.0",
+      "signature": {
+        "hasDefault": false,
+        "nullable": false,
+        "table": "shop_author",
+        "type": "charfield(100)"
+      },
+      "signatureHash": "sha256:9e418f6702d3f5fdc54ab9976af68cfe0eee2c450bee53d20b58dd8f3306deaf"
+    },
+    {
+      "confidence": "high",
+      "contractId": "conformance:db-column:users.email",
+      "dialect": "orm-models",
+      "kind": "db-column",
+      "location": {
+        "line": 11,
+        "path": "app/db.py"
+      },
+      "name": "users.email",
+      "packagePath": ".",
+      "producedBy": "db-schema@1.1.0",
+      "signature": {
+        "hasDefault": false,
+        "nullable": false,
+        "table": "users",
+        "type": "string(100)"
+      },
+      "signatureHash": "sha256:25a31ed96d7e63d0dde37edf4c9a5878ae88275b16b721140ff779214a179fd8"
+    },
+    {
+      "confidence": "high",
+      "contractId": "conformance:db-column:users.id",
+      "dialect": "orm-models",
+      "kind": "db-column",
+      "location": {
+        "line": 10,
+        "path": "app/db.py"
+      },
+      "name": "users.id",
+      "packagePath": ".",
+      "producedBy": "db-schema@1.1.0",
+      "signature": {
+        "hasDefault": false,
+        "nullable": false,
+        "primaryKey": true,
+        "table": "users",
+        "type": "int"
+      },
+      "signatureHash": "sha256:5187dcd154b4ab5b2f88bd92155d4c5963b6f978302827e59a7c23cbc2da3762"
+    },
+    {
+      "confidence": "high",
+      "contractId": "conformance:db-column:users.name",
+      "dialect": "orm-models",
+      "kind": "db-column",
+      "location": {
+        "line": 12,
+        "path": "app/db.py"
+      },
+      "name": "users.name",
+      "packagePath": ".",
+      "producedBy": "db-schema@1.1.0",
+      "signature": {
+        "hasDefault": false,
+        "nullable": false,
+        "table": "users",
+        "type": "string(50)"
+      },
+      "signatureHash": "sha256:826a18bc6fe788579172506d396ce78d294897ed984cf0e0d23b52a91d77d867"
+    },
+    {
+      "confidence": "high",
+      "contractId": "conformance:db-table:catalog_books",
+      "dialect": "orm-models",
+      "kind": "db-table",
+      "location": {
+        "line": 9,
+        "path": "shop/models.py"
+      },
+      "name": "catalog_books",
+      "packagePath": ".",
+      "producedBy": "db-schema@1.1.0",
+      "signature": {
+        "primaryKey": [
+          "id"
+        ]
+      },
+      "signatureHash": "sha256:3ef7e09a801a20f36b404cfa4d3cae7d6dd6ad0377dfe3db0f17fe11dfa20a24"
+    },
+    {
+      "confidence": "high",
+      "contractId": "conformance:db-table:events",
+      "dialect": "orm-models",
+      "kind": "db-table",
+      "location": {
+        "line": 22,
+        "path": "app/db.py"
+      },
+      "name": "events",
+      "packagePath": ".",
+      "producedBy": "db-schema@1.1.0",
+      "signature": {
+        "primaryKey": []
+      },
+      "signatureHash": "sha256:6db2fbcb5462d9424f47e6bc8b705abb580462eb7147f510ba21205d6316e6c4"
+    },
+    {
+      "confidence": "high",
+      "contractId": "conformance:db-table:orders",
+      "dialect": "orm-models",
+      "kind": "db-table",
+      "location": {
+        "line": 15,
+        "path": "app/db.py"
+      },
+      "name": "orders",
+      "packagePath": ".",
+      "producedBy": "db-schema@1.1.0",
+      "signature": {
+        "primaryKey": [
+          "id"
+        ]
+      },
+      "signatureHash": "sha256:2360f1d587066f9d3513f120b8e59e4e9c2c6dd527640f7eebabefab4b93b9a0"
+    },
+    {
+      "confidence": "high",
+      "contractId": "conformance:db-table:shop_author",
+      "dialect": "orm-models",
+      "kind": "db-table",
+      "location": {
+        "line": 4,
+        "path": "shop/models.py"
+      },
+      "name": "shop_author",
+      "packagePath": ".",
+      "producedBy": "db-schema@1.1.0",
+      "signature": {
+        "primaryKey": [
+          "id"
+        ]
+      },
+      "signatureHash": "sha256:da4e14ece31b7877147317d5da98dfa5b7d726b5c96a2daf22364c7a1ca8a4fe"
+    },
+    {
+      "confidence": "high",
+      "contractId": "conformance:db-table:users",
+      "dialect": "orm-models",
+      "kind": "db-table",
+      "location": {
+        "line": 8,
+        "path": "app/db.py"
+      },
+      "name": "users",
+      "packagePath": ".",
+      "producedBy": "db-schema@1.1.0",
+      "signature": {
+        "primaryKey": [
+          "id"
+        ]
+      },
+      "signatureHash": "sha256:a580b989aa9252b052a9a22d5356c68749ef3688b6d847edf7ddcb511971d97d"
+    }
+  ]
+}

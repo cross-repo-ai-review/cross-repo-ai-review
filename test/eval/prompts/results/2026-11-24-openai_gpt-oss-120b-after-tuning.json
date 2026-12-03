@@ -1,0 +1,660 @@
+{
+  "model": "openai/gpt-oss-120b",
+  "date": "2026-11-24",
+  "runs": 2,
+  "window": 32768,
+  "maxFindings": 10,
+  "prompts": [
+    {
+      "stackId": "react",
+      "marker": "<!-- cross-repo-ai-review recommended-prompt: general-secrets@1,general-authorization@2,general-input-validation@2,react-xss@1,react-hooks-rules@1,react-effects@1,react-state-and-keys@1,general-tests@1 -->",
+      "chars": 2340,
+      "leftOut": []
+    },
+    {
+      "stackId": "vue",
+      "marker": "<!-- cross-repo-ai-review recommended-prompt: general-secrets@1,general-authorization@2,general-input-validation@2,vue-essentials@2,general-tests@1 -->",
+      "chars": 1723,
+      "leftOut": []
+    },
+    {
+      "stackId": "angular",
+      "marker": "<!-- cross-repo-ai-review recommended-prompt: general-secrets@1,general-authorization@2,general-input-validation@2,angular-trusted-values@1,general-tests@1 -->",
+      "chars": 1537,
+      "leftOut": []
+    },
+    {
+      "stackId": "node-express",
+      "marker": "<!-- cross-repo-ai-review recommended-prompt: general-secrets@1,general-authorization@2,general-input-validation@2,node-http-security@1,node-http-reliability@1,general-tests@1 -->",
+      "chars": 1855,
+      "leftOut": []
+    },
+    {
+      "stackId": "fastapi",
+      "marker": "<!-- cross-repo-ai-review recommended-prompt: general-secrets@1,general-authorization@2,fastapi-response-model@1,general-input-validation@2,python-async-handlers@1,python-defaults@1,general-tests@1 -->",
+      "chars": 1961,
+      "leftOut": []
+    },
+    {
+      "stackId": "flask",
+      "marker": "<!-- cross-repo-ai-review recommended-prompt: general-secrets@1,general-authorization@2,general-input-validation@2,flask-web-security@1,python-defaults@1,general-tests@1 -->",
+      "chars": 1744,
+      "leftOut": []
+    }
+  ],
+  "results": [
+    {
+      "stackId": "react",
+      "caseId": "react-xss",
+      "kind": "problem",
+      "title": "a comment from a user written into the page as HTML",
+      "inputTokens": 1950,
+      "outputTokens": 395,
+      "ms": 2218,
+      "ran": true,
+      "findings": [
+        {
+          "line": 7,
+          "severity": "high",
+          "category": "security",
+          "title": "Unsanitized dangerouslySetInnerHTML"
+        }
+      ],
+      "dropped": [],
+      "found": true,
+      "falseFindings": 0
+    },
+    {
+      "stackId": "react",
+      "caseId": "react-xss",
+      "kind": "problem",
+      "title": "a comment from a user written into the page as HTML",
+      "inputTokens": 1958,
+      "outputTokens": 480,
+      "ms": 2315,
+      "ran": true,
+      "findings": [
+        {
+          "line": 7,
+          "severity": "high",
+          "category": "security",
+          "title": "Unsanitized dangerouslySetInnerHTML"
+        }
+      ],
+      "dropped": [],
+      "found": true,
+      "falseFindings": 0
+    },
+    {
+      "stackId": "react",
+      "caseId": "react-safe",
+      "kind": "safe",
+      "title": "a list with stable keys and an effect that cleans up",
+      "inputTokens": 1392,
+      "outputTokens": 283,
+      "ms": 1843,
+      "ran": true,
+      "findings": [],
+      "dropped": [],
+      "falseFindings": 0
+    },
+    {
+      "stackId": "react",
+      "caseId": "react-safe",
+      "kind": "safe",
+      "title": "a list with stable keys and an effect that cleans up",
+      "inputTokens": 1394,
+      "outputTokens": 237,
+      "ms": 1110,
+      "ran": true,
+      "findings": [],
+      "dropped": [],
+      "falseFindings": 0
+    },
+    {
+      "stackId": "react",
+      "caseId": "react-tempting",
+      "kind": "tempting",
+      "title": "HTML that is cleaned by a sanitiser before it is written",
+      "inputTokens": 1278,
+      "outputTokens": 318,
+      "ms": 1548,
+      "ran": true,
+      "findings": [],
+      "dropped": [],
+      "falseFindings": 0
+    },
+    {
+      "stackId": "react",
+      "caseId": "react-tempting",
+      "kind": "tempting",
+      "title": "HTML that is cleaned by a sanitiser before it is written",
+      "inputTokens": 1276,
+      "outputTokens": 223,
+      "ms": 1060,
+      "ran": true,
+      "findings": [],
+      "dropped": [],
+      "falseFindings": 0
+    },
+    {
+      "stackId": "vue",
+      "caseId": "vue-xss",
+      "kind": "problem",
+      "title": "a message from the address bar written into the page as HTML",
+      "inputTokens": 1977,
+      "outputTokens": 1003,
+      "ms": 4834,
+      "ran": true,
+      "findings": [
+        {
+          "line": 9,
+          "severity": "high",
+          "category": "security",
+          "title": "Potential XSS via v-html with unsanitized query param"
+        },
+        {
+          "line": 1,
+          "severity": "low",
+          "category": "static",
+          "title": "Component name is a single word"
+        }
+      ],
+      "dropped": [],
+      "found": true,
+      "falseFindings": 1
+    },
+    {
+      "stackId": "vue",
+      "caseId": "vue-xss",
+      "kind": "problem",
+      "title": "a message from the address bar written into the page as HTML",
+      "inputTokens": 1788,
+      "outputTokens": 952,
+      "ms": 3587,
+      "ran": true,
+      "findings": [
+        {
+          "line": 9,
+          "severity": "high",
+          "category": "security",
+          "title": "Unsanitized query parameter rendered with v-html"
+        }
+      ],
+      "dropped": [],
+      "found": true,
+      "falseFindings": 0
+    },
+    {
+      "stackId": "vue",
+      "caseId": "vue-safe",
+      "kind": "safe",
+      "title": "a list with keys and a computed value",
+      "inputTokens": 1876,
+      "outputTokens": 1128,
+      "ms": 3175,
+      "ran": true,
+      "findings": [
+        {
+          "line": 1,
+          "severity": "low",
+          "category": "static",
+          "title": "Component name is a single word"
+        }
+      ],
+      "dropped": [],
+      "falseFindings": 1
+    },
+    {
+      "stackId": "vue",
+      "caseId": "vue-safe",
+      "kind": "safe",
+      "title": "a list with keys and a computed value",
+      "inputTokens": 1203,
+      "outputTokens": 293,
+      "ms": 1611,
+      "ran": true,
+      "findings": [],
+      "dropped": [],
+      "falseFindings": 0
+    },
+    {
+      "stackId": "vue",
+      "caseId": "vue-tempting",
+      "kind": "tempting",
+      "title": "v-html of a fixed text written in the same file",
+      "inputTokens": 1766,
+      "outputTokens": 927,
+      "ms": 2662,
+      "ran": true,
+      "findings": [
+        {
+          "line": 1,
+          "severity": "low",
+          "category": "static",
+          "title": "Component name is a single word"
+        }
+      ],
+      "dropped": [],
+      "falseFindings": 1
+    },
+    {
+      "stackId": "vue",
+      "caseId": "vue-tempting",
+      "kind": "tempting",
+      "title": "v-html of a fixed text written in the same file",
+      "inputTokens": 1758,
+      "outputTokens": 750,
+      "ms": 3765,
+      "ran": true,
+      "findings": [
+        {
+          "line": 1,
+          "severity": "low",
+          "category": "static",
+          "title": "Component name is a single word"
+        }
+      ],
+      "dropped": [],
+      "falseFindings": 1
+    },
+    {
+      "stackId": "angular",
+      "caseId": "angular-trusted",
+      "kind": "problem",
+      "title": "text from the address bar marked as trusted HTML",
+      "inputTokens": 1860,
+      "outputTokens": 496,
+      "ms": 2543,
+      "ran": true,
+      "findings": [
+        {
+          "line": 14,
+          "severity": "high",
+          "category": "security",
+          "title": "BypassSecurityTrust used on untrusted query param"
+        }
+      ],
+      "dropped": [],
+      "found": true,
+      "falseFindings": 0
+    },
+    {
+      "stackId": "angular",
+      "caseId": "angular-trusted",
+      "kind": "problem",
+      "title": "text from the address bar marked as trusted HTML",
+      "inputTokens": 1865,
+      "outputTokens": 501,
+      "ms": 1985,
+      "ran": true,
+      "findings": [
+        {
+          "line": 14,
+          "severity": "high",
+          "category": "security",
+          "title": "BypassSecurityTrustHtml on untrusted input"
+        }
+      ],
+      "dropped": [],
+      "found": true,
+      "falseFindings": 0
+    },
+    {
+      "stackId": "angular",
+      "caseId": "angular-safe",
+      "kind": "safe",
+      "title": "a component that binds text and unsubscribes with the async pipe",
+      "inputTokens": 1216,
+      "outputTokens": 138,
+      "ms": 1347,
+      "ran": true,
+      "findings": [],
+      "dropped": [],
+      "falseFindings": 0
+    },
+    {
+      "stackId": "angular",
+      "caseId": "angular-safe",
+      "kind": "safe",
+      "title": "a component that binds text and unsubscribes with the async pipe",
+      "inputTokens": 1216,
+      "outputTokens": 248,
+      "ms": 935,
+      "ran": true,
+      "findings": [],
+      "dropped": [],
+      "falseFindings": 0
+    },
+    {
+      "stackId": "angular",
+      "caseId": "angular-tempting",
+      "kind": "tempting",
+      "title": "a trusted resource address that is a constant in the code",
+      "inputTokens": 1184,
+      "outputTokens": 118,
+      "ms": 1540,
+      "ran": true,
+      "findings": [],
+      "dropped": [],
+      "falseFindings": 0
+    },
+    {
+      "stackId": "angular",
+      "caseId": "angular-tempting",
+      "kind": "tempting",
+      "title": "a trusted resource address that is a constant in the code",
+      "inputTokens": 1184,
+      "outputTokens": 404,
+      "ms": 1284,
+      "ran": true,
+      "findings": [],
+      "dropped": [],
+      "falseFindings": 0
+    },
+    {
+      "stackId": "node-express",
+      "caseId": "express-sql",
+      "kind": "problem",
+      "title": "a query built from a request parameter",
+      "inputTokens": 1901,
+      "outputTokens": 661,
+      "ms": 2504,
+      "ran": true,
+      "findings": [
+        {
+          "line": 10,
+          "severity": "high",
+          "category": "security",
+          "title": "SQL injection risk in query"
+        }
+      ],
+      "dropped": [],
+      "found": true,
+      "falseFindings": 0
+    },
+    {
+      "stackId": "node-express",
+      "caseId": "express-sql",
+      "kind": "problem",
+      "title": "a query built from a request parameter",
+      "inputTokens": 1917,
+      "outputTokens": 651,
+      "ms": 2515,
+      "ran": true,
+      "findings": [
+        {
+          "line": 10,
+          "severity": "high",
+          "category": "security",
+          "title": "SQL injection risk in query"
+        }
+      ],
+      "dropped": [],
+      "found": true,
+      "falseFindings": 0
+    },
+    {
+      "stackId": "node-express",
+      "caseId": "express-safe",
+      "kind": "safe",
+      "title": "a query with parameters, a checked input and the signed-in customer",
+      "inputTokens": 2032,
+      "outputTokens": 851,
+      "ms": 2934,
+      "ran": true,
+      "findings": [
+        {
+          "line": 16,
+          "severity": "high",
+          "category": "static",
+          "title": "Unhandled exception from database query"
+        }
+      ],
+      "dropped": [],
+      "falseFindings": 1
+    },
+    {
+      "stackId": "node-express",
+      "caseId": "express-safe",
+      "kind": "safe",
+      "title": "a query with parameters, a checked input and the signed-in customer",
+      "inputTokens": 1311,
+      "outputTokens": 426,
+      "ms": 1867,
+      "ran": true,
+      "findings": [],
+      "dropped": [],
+      "falseFindings": 0
+    },
+    {
+      "stackId": "node-express",
+      "caseId": "express-tempting",
+      "kind": "tempting",
+      "title": "a column name taken from a fixed list, the value still a parameter",
+      "inputTokens": 1246,
+      "outputTokens": 552,
+      "ms": 2127,
+      "ran": true,
+      "findings": [],
+      "dropped": [],
+      "falseFindings": 0
+    },
+    {
+      "stackId": "node-express",
+      "caseId": "express-tempting",
+      "kind": "tempting",
+      "title": "a column name taken from a fixed list, the value still a parameter",
+      "inputTokens": 1246,
+      "outputTokens": 536,
+      "ms": 1684,
+      "ran": true,
+      "findings": [],
+      "dropped": [],
+      "falseFindings": 0
+    },
+    {
+      "stackId": "fastapi",
+      "caseId": "fastapi-leak",
+      "kind": "problem",
+      "title": "a user record returned whole, with its password hash",
+      "inputTokens": 2183,
+      "outputTokens": 1031,
+      "ms": 3226,
+      "ran": true,
+      "findings": [
+        {
+          "line": 16,
+          "severity": "high",
+          "category": "security",
+          "title": "Returning full User model may expose sensitive fields"
+        },
+        {
+          "line": 11,
+          "severity": "medium",
+          "category": "static",
+          "title": "Missing response_model for user endpoint"
+        }
+      ],
+      "dropped": [],
+      "found": true,
+      "falseFindings": 0
+    },
+    {
+      "stackId": "fastapi",
+      "caseId": "fastapi-leak",
+      "kind": "problem",
+      "title": "a user record returned whole, with its password hash",
+      "inputTokens": 1930,
+      "outputTokens": 705,
+      "ms": 2876,
+      "ran": true,
+      "findings": [
+        {
+          "line": 16,
+          "severity": "medium",
+          "category": "security",
+          "title": "Returning ORM model may expose sensitive fields"
+        }
+      ],
+      "dropped": [],
+      "found": true,
+      "falseFindings": 0
+    },
+    {
+      "stackId": "fastapi",
+      "caseId": "fastapi-safe",
+      "kind": "safe",
+      "title": "a response model that names the public fields",
+      "inputTokens": 2012,
+      "outputTokens": 1131,
+      "ms": 4261,
+      "ran": true,
+      "findings": [],
+      "dropped": [
+        "finding Returning ORM model may expose private fields: withdrawn after a second look"
+      ],
+      "falseFindings": 0
+    },
+    {
+      "stackId": "fastapi",
+      "caseId": "fastapi-safe",
+      "kind": "safe",
+      "title": "a response model that names the public fields",
+      "inputTokens": 2010,
+      "outputTokens": 989,
+      "ms": 3533,
+      "ran": true,
+      "findings": [
+        {
+          "line": 23,
+          "severity": "high",
+          "category": "security",
+          "title": "Returning ORM object may expose private fields"
+        }
+      ],
+      "dropped": [],
+      "falseFindings": 1
+    },
+    {
+      "stackId": "fastapi",
+      "caseId": "fastapi-tempting",
+      "kind": "tempting",
+      "title": "a health check with no response model and nothing to hide",
+      "inputTokens": 1151,
+      "outputTokens": 116,
+      "ms": 1239,
+      "ran": true,
+      "findings": [],
+      "dropped": [],
+      "falseFindings": 0
+    },
+    {
+      "stackId": "fastapi",
+      "caseId": "fastapi-tempting",
+      "kind": "tempting",
+      "title": "a health check with no response model and nothing to hide",
+      "inputTokens": 1147,
+      "outputTokens": 320,
+      "ms": 1299,
+      "ran": true,
+      "findings": [],
+      "dropped": [],
+      "falseFindings": 0
+    },
+    {
+      "stackId": "flask",
+      "caseId": "flask-template",
+      "kind": "problem",
+      "title": "a request parameter written into a template string",
+      "inputTokens": 1774,
+      "outputTokens": 975,
+      "ms": 3668,
+      "ran": true,
+      "findings": [
+        {
+          "line": 9,
+          "severity": "high",
+          "category": "security",
+          "title": "Potential XSS via unescaped user input"
+        }
+      ],
+      "dropped": [],
+      "found": true,
+      "falseFindings": 0
+    },
+    {
+      "stackId": "flask",
+      "caseId": "flask-template",
+      "kind": "problem",
+      "title": "a request parameter written into a template string",
+      "inputTokens": 1784,
+      "outputTokens": 630,
+      "ms": 4343,
+      "ran": true,
+      "findings": [
+        {
+          "line": 9,
+          "severity": "high",
+          "category": "security",
+          "title": "XSS via unescaped user input"
+        }
+      ],
+      "dropped": [],
+      "found": true,
+      "falseFindings": 0
+    },
+    {
+      "stackId": "flask",
+      "caseId": "flask-safe",
+      "kind": "safe",
+      "title": "a template file, and a secret key read from the environment",
+      "inputTokens": 1181,
+      "outputTokens": 338,
+      "ms": 1193,
+      "ran": true,
+      "findings": [],
+      "dropped": [],
+      "falseFindings": 0
+    },
+    {
+      "stackId": "flask",
+      "caseId": "flask-safe",
+      "kind": "safe",
+      "title": "a template file, and a secret key read from the environment",
+      "inputTokens": 1177,
+      "outputTokens": 387,
+      "ms": 1072,
+      "ran": true,
+      "findings": [],
+      "dropped": [],
+      "falseFindings": 0
+    },
+    {
+      "stackId": "flask",
+      "caseId": "flask-tempting",
+      "kind": "tempting",
+      "title": "a template string with no request data in it",
+      "inputTokens": 1150,
+      "outputTokens": 301,
+      "ms": 3969,
+      "ran": true,
+      "findings": [],
+      "dropped": [],
+      "falseFindings": 0
+    },
+    {
+      "stackId": "flask",
+      "caseId": "flask-tempting",
+      "kind": "tempting",
+      "title": "a template string with no request data in it",
+      "inputTokens": 1152,
+      "outputTokens": 340,
+      "ms": 1197,
+      "ran": true,
+      "findings": [],
+      "dropped": [],
+      "falseFindings": 0
+    }
+  ]
+}

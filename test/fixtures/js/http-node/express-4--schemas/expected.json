@@ -1,0 +1,167 @@
+{
+  "consumes": [],
+  "exposes": [
+    {
+      "confidence": "high",
+      "contractId": "conformance:http-endpoint:GET /orders/{id}",
+      "dialect": "express-4",
+      "kind": "http-endpoint",
+      "location": {
+        "line": 26,
+        "path": "src/routes.ts"
+      },
+      "name": "GET /orders/{id}",
+      "packagePath": ".",
+      "producedBy": "http-node@1.14.0",
+      "signature": {
+        "method": "GET",
+        "params": [
+          "id"
+        ],
+        "path": "/orders/{id}"
+      },
+      "signatureHash": "sha256:e5ee597140acbbd9325eb61bfa2e87a0f06c6cdce8d57db21969c36a19ad9340"
+    },
+    {
+      "confidence": "high",
+      "contractId": "conformance:http-endpoint:PATCH /orders/{id}",
+      "dialect": "express-4",
+      "kind": "http-endpoint",
+      "location": {
+        "line": 12,
+        "path": "src/routes.ts"
+      },
+      "name": "PATCH /orders/{id}",
+      "packagePath": ".",
+      "producedBy": "http-node@1.14.0",
+      "signature": {
+        "method": "PATCH",
+        "params": [
+          "id"
+        ],
+        "path": "/orders/{id}",
+        "requestFields": [
+          "address",
+          "address.city",
+          "address.street",
+          "lines",
+          "lines[].qty",
+          "lines[].sku",
+          "note"
+        ],
+        "responseFields": [
+          "id"
+        ]
+      },
+      "signatureHash": "sha256:2e7c778ebe71525d39d578fb2687a9bb7538d7942a9757bdf058a97ccafb7bf5"
+    },
+    {
+      "confidence": "high",
+      "contractId": "conformance:http-endpoint:POST /orders",
+      "dialect": "express-4",
+      "kind": "http-endpoint",
+      "location": {
+        "line": 7,
+        "path": "src/routes.ts"
+      },
+      "name": "POST /orders",
+      "packagePath": ".",
+      "producedBy": "http-node@1.14.0",
+      "signature": {
+        "method": "POST",
+        "params": [],
+        "path": "/orders",
+        "requestFields": [
+          "address",
+          "address.city",
+          "address.street",
+          "customerId",
+          "lines",
+          "lines[].qty",
+          "lines[].sku",
+          "note"
+        ],
+        "requiredRequestFields": [
+          "address",
+          "address.street",
+          "customerId",
+          "lines",
+          "lines[].sku"
+        ],
+        "statuses": [
+          201
+        ]
+      },
+      "signatureHash": "sha256:407b33575dcb08a337c8b6649311089cd4b0e19a7e89b1097df4f576914e0f50"
+    },
+    {
+      "confidence": "high",
+      "contractId": "conformance:http-endpoint:POST /shipments",
+      "dialect": "express-4",
+      "kind": "http-endpoint",
+      "location": {
+        "line": 22,
+        "path": "src/routes.ts"
+      },
+      "name": "POST /shipments",
+      "packagePath": ".",
+      "producedBy": "http-node@1.14.0",
+      "signature": {
+        "method": "POST",
+        "params": [],
+        "path": "/shipments",
+        "requestFields": [
+          "id",
+          "note",
+          "parcel",
+          "parcel.fragile",
+          "parcel.weight"
+        ],
+        "requiredRequestFields": [
+          "id",
+          "parcel",
+          "parcel.weight"
+        ],
+        "statuses": [
+          202
+        ]
+      },
+      "signatureHash": "sha256:0a9b179f2acfe20ae3e1a528c0be8737026502f554f21813f14e611805e55289"
+    },
+    {
+      "confidence": "high",
+      "contractId": "conformance:http-endpoint:PUT /customers/{id}",
+      "dialect": "express-4",
+      "kind": "http-endpoint",
+      "location": {
+        "line": 16,
+        "path": "src/routes.ts"
+      },
+      "name": "PUT /customers/{id}",
+      "packagePath": ".",
+      "producedBy": "http-node@1.14.0",
+      "signature": {
+        "method": "PUT",
+        "params": [
+          "id"
+        ],
+        "path": "/customers/{id}",
+        "requestFields": [
+          "address",
+          "address.country",
+          "address.zip",
+          "age",
+          "name",
+          "tags"
+        ],
+        "requiredRequestFields": [
+          "name"
+        ],
+        "statuses": [
+          400
+        ]
+      },
+      "signatureHash": "sha256:1eb273de96b5061cf4565022a7d45d3cb0edd5c414176deeaa29fca7a47ebc82"
+    }
+  ]
+}

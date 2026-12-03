@@ -1,0 +1,299 @@
+{
+  "consumes": [],
+  "exposes": [
+    {
+      "confidence": "high",
+      "contractId": "conformance:type:Character",
+      "dialect": "graphene",
+      "exposedVia": "graphql",
+      "kind": "type",
+      "location": {
+        "line": 9,
+        "path": "app/schema.py"
+      },
+      "name": "Character",
+      "packagePath": ".",
+      "producedBy": "graphql@1.0.0",
+      "signature": {
+        "fields": [
+          {
+            "name": "id",
+            "type": "ID!"
+          },
+          {
+            "name": "name",
+            "type": "String"
+          }
+        ],
+        "kind": "interface"
+      },
+      "signatureHash": "sha256:8618f67cfac67abd03f71e28e87122cec721766fbf90968aa57e879fe9213182"
+    },
+    {
+      "confidence": "high",
+      "contractId": "conformance:type:CreateHuman",
+      "dialect": "graphene",
+      "exposedVia": "graphql",
+      "kind": "type",
+      "location": {
+        "line": 41,
+        "path": "app/schema.py"
+      },
+      "name": "CreateHuman",
+      "packagePath": ".",
+      "producedBy": "graphql@1.0.0",
+      "signature": {
+        "fields": [
+          {
+            "name": "human",
+            "type": "Human"
+          },
+          {
+            "name": "ok",
+            "type": "Boolean"
+          }
+        ],
+        "kind": "object"
+      },
+      "signatureHash": "sha256:ac2df54a3241194d5a5dfc8f67881167d22399f6aec3bf655a3d457c99ed9053"
+    },
+    {
+      "confidence": "high",
+      "contractId": "conformance:type:Episode",
+      "dialect": "graphene",
+      "exposedVia": "graphql",
+      "kind": "type",
+      "location": {
+        "line": 4,
+        "path": "app/schema.py"
+      },
+      "name": "Episode",
+      "packagePath": ".",
+      "producedBy": "graphql@1.0.0",
+      "signature": {
+        "kind": "enum",
+        "values": [
+          "EMPIRE",
+          "NEWHOPE"
+        ]
+      },
+      "signatureHash": "sha256:4585137813aa307e0ff583899483da79570cf51d20492447756e5bb57ae6d18b"
+    },
+    {
+      "confidence": "high",
+      "contractId": "conformance:type:Human",
+      "dialect": "graphene",
+      "exposedVia": "graphql",
+      "kind": "type",
+      "location": {
+        "line": 14,
+        "path": "app/schema.py"
+      },
+      "name": "Human",
+      "packagePath": ".",
+      "producedBy": "graphql@1.0.0",
+      "signature": {
+        "fields": [
+          {
+            "name": "appearsIn",
+            "type": "[Episode]"
+          },
+          {
+            "name": "friends",
+            "type": "[Character!]!"
+          },
+          {
+            "name": "homePlanet",
+            "type": "String"
+          },
+          {
+            "name": "id",
+            "type": "ID!"
+          },
+          {
+            "name": "name",
+            "type": "String"
+          }
+        ],
+        "implements": [
+          "Character"
+        ],
+        "kind": "object"
+      },
+      "signatureHash": "sha256:0ed4733c68421c18c7e9c8bbb87a4080a67059cf6cf34557dba36bc5579b573a"
+    },
+    {
+      "confidence": "high",
+      "contractId": "conformance:type:HumanInput",
+      "dialect": "graphene",
+      "exposedVia": "graphql",
+      "kind": "type",
+      "location": {
+        "line": 36,
+        "path": "app/schema.py"
+      },
+      "name": "HumanInput",
+      "packagePath": ".",
+      "producedBy": "graphql@1.0.0",
+      "signature": {
+        "fields": [
+          {
+            "list": false,
+            "name": "homePlanet",
+            "required": false,
+            "type": "String"
+          },
+          {
+            "list": false,
+            "name": "name",
+            "required": true,
+            "type": "String"
+          }
+        ],
+        "kind": "input"
+      },
+      "signatureHash": "sha256:b957aaacd007e071cf0d54585bfb3f47ef5231d5dcaa0bc7a04764c3f3330ad4"
+    },
+    {
+      "confidence": "high",
+      "contractId": "conformance:type:Mutation",
+      "dialect": "graphene",
+      "exposedVia": "graphql",
+      "kind": "type",
+      "location": {
+        "line": 55,
+        "path": "app/schema.py"
+      },
+      "name": "Mutation",
+      "packagePath": ".",
+      "producedBy": "graphql@1.0.0",
+      "signature": {
+        "fields": [
+          {
+            "args": [
+              {
+                "name": "input",
+                "required": true,
+                "type": "HumanInput!"
+              }
+            ],
+            "name": "createHuman",
+            "type": "CreateHuman"
+          }
+        ],
+        "kind": "object"
+      },
+      "signatureHash": "sha256:64ebae964a684b8eb0ba35229a314d854fc9d7eb2014c8945acf418bdc4b2bba"
+    },
+    {
+      "confidence": "high",
+      "contractId": "conformance:type:Query",
+      "dialect": "graphene",
+      "exposedVia": "graphql",
+      "kind": "type",
+      "location": {
+        "line": 49,
+        "path": "app/schema.py"
+      },
+      "name": "Query",
+      "packagePath": ".",
+      "producedBy": "graphql@1.0.0",
+      "signature": {
+        "fields": [
+          {
+            "args": [
+              {
+                "name": "episode",
+                "required": false,
+                "type": "Episode"
+              }
+            ],
+            "name": "hero",
+            "type": "Character"
+          },
+          {
+            "args": [
+              {
+                "name": "id",
+                "required": true,
+                "type": "ID!"
+              }
+            ],
+            "name": "human",
+            "type": "Human"
+          },
+          {
+            "args": [
+              {
+                "name": "text",
+                "required": false,
+                "type": "String"
+              }
+            ],
+            "name": "search",
+            "type": "[SearchResult]"
+          }
+        ],
+        "kind": "object"
+      },
+      "signatureHash": "sha256:657f3f5bc7bff9d9e608d7443eb32afc1e74a72f9f46fd79c6dd2a2a497690ea"
+    },
+    {
+      "confidence": "high",
+      "contractId": "conformance:type:Robot",
+      "dialect": "graphene",
+      "exposedVia": "graphql",
+      "kind": "type",
+      "location": {
+        "line": 23,
+        "path": "app/schema.py"
+      },
+      "name": "Robot",
+      "packagePath": ".",
+      "producedBy": "graphql@1.0.0",
+      "signature": {
+        "fields": [
+          {
+            "name": "id",
+            "type": "ID!"
+          },
+          {
+            "name": "name",
+            "type": "String"
+          },
+          {
+            "name": "primaryFunction",
+            "type": "String!"
+          }
+        ],
+        "implements": [
+          "Character"
+        ],
+        "kind": "object"
+      },
+      "signatureHash": "sha256:58d9591f189fe36854a6f2652b8d6344f7458253f116194a8aed5ecb6cb93b4d"
+    },
+    {
+      "confidence": "high",
+      "contractId": "conformance:type:SearchResult",
+      "dialect": "graphene",
+      "exposedVia": "graphql",
+      "kind": "type",
+      "location": {
+        "line": 31,
+        "path": "app/schema.py"
+      },
+      "name": "SearchResult",
+      "packagePath": ".",
+      "producedBy": "graphql@1.0.0",
+      "signature": {
+        "kind": "union",
+        "members": [
+          "Human",
+          "Robot"
+        ]
+      },
+      "signatureHash": "sha256:ada00db2c369636aed065674d09df8ec61110fa47dd0b7f067f5abff84301e14"
+    }
+  ]
+}

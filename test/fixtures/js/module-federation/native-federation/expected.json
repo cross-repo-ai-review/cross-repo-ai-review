@@ -1,0 +1,140 @@
+{
+  "consumes": [
+    {
+      "confidence": "high",
+      "dialect": "native-federation",
+      "evidence": "config",
+      "kind": "federation-module",
+      "packagePath": ".",
+      "producedBy": "module-federation@1.2.0",
+      "reference": {
+        "name": "*",
+        "specifier": "mfe1"
+      },
+      "usages": [
+        {
+          "details": {
+            "alias": "mfe1",
+            "entries": {
+              "development": "http://localhost:3001/remoteEntry.json",
+              "production": "http://localhost:3001/remoteEntry.json"
+            }
+          },
+          "location": {
+            "line": 1,
+            "path": "public/federation.manifest.json"
+          }
+        }
+      ]
+    },
+    {
+      "confidence": "high",
+      "dialect": "native-federation",
+      "evidence": "runtime-load",
+      "kind": "federation-module",
+      "packagePath": ".",
+      "producedBy": "module-federation@1.2.0",
+      "reference": {
+        "name": "./Component",
+        "specifier": "mfe1"
+      },
+      "usages": [
+        {
+          "details": {
+            "alias": "mfe1",
+            "members": [
+              "AppComponent"
+            ]
+          },
+          "location": {
+            "line": 7,
+            "path": "src/app/routes.ts"
+          },
+          "snippet": "loadRemoteModule('mfe1', './Component').then((m) => m.AppComponent),"
+        }
+      ]
+    },
+    {
+      "confidence": "high",
+      "dialect": "native-federation",
+      "evidence": "config",
+      "kind": "federation-module",
+      "packagePath": ".",
+      "producedBy": "module-federation@1.2.0",
+      "reference": {
+        "name": "*",
+        "specifier": "mfe2"
+      },
+      "usages": [
+        {
+          "details": {
+            "alias": "mfe2",
+            "entries": {
+              "development": "http://localhost:3002/remoteEntry.json",
+              "production": "http://localhost:3002/remoteEntry.json"
+            }
+          },
+          "location": {
+            "line": 1,
+            "path": "public/federation.manifest.json"
+          }
+        }
+      ]
+    },
+    {
+      "confidence": "high",
+      "dialect": "native-federation",
+      "evidence": "runtime-load",
+      "kind": "federation-module",
+      "packagePath": ".",
+      "producedBy": "module-federation@1.2.0",
+      "reference": {
+        "name": "./routes",
+        "specifier": "mfe2"
+      },
+      "usages": [
+        {
+          "details": {
+            "alias": "mfe2",
+            "members": [
+              "CART_ROUTES"
+            ]
+          },
+          "location": {
+            "line": 12,
+            "path": "src/app/routes.ts"
+          },
+          "snippet": "loadRemoteModule({ remoteName: 'mfe2', exposedModule: './routes' }).then((m) => m.CART_ROUTES),"
+        }
+      ]
+    }
+  ],
+  "exposes": [
+    {
+      "confidence": "high",
+      "contractId": "conformance:federation-module:./Header",
+      "dialect": "native-federation",
+      "exposedVia": "module-federation:shell",
+      "kind": "federation-module",
+      "location": {
+        "line": 3,
+        "path": "federation.config.js"
+      },
+      "name": "./Header",
+      "packagePath": ".",
+      "producedBy": "module-federation@1.2.0",
+      "signature": {
+        "container": "shell",
+        "exports": [
+          "HeaderComponent"
+        ],
+        "file": "src/app/header.component.ts",
+        "modes": [
+          "development",
+          "production"
+        ]
+      },
+      "signatureHash": "sha256:ff34b1fb229d1dadb8addd590829c52adc34d2ebfd8e7b6f36c2ad766436b346"
+    }
+  ]
+}

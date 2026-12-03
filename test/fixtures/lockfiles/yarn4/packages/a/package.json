@@ -1,0 +1,11 @@
+{
+  "name": "@mono/a",
+  "version": "1.0.0",
+  "dependencies": {
+    "@mono/b": "workspace:*",
+    "ms": "^2.1.0"
+  },
+  "devDependencies": {
+    "semver": "^7.6.0"
+  }
+}

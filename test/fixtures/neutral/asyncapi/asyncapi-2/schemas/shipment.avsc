@@ -1,0 +1,17 @@
+{
+  "type": "record",
+  "name": "Shipment",
+  "namespace": "shop",
+  "fields": [
+    { "name": "id", "type": "string" },
+    { "name": "address", "type": { "type": "record", "name": "Address", "fields": [
+      { "name": "city", "type": "string" },
+      { "name": "zip", "type": ["null", "string"], "default": null }
+    ] } },
+    { "name": "parcels", "type": { "type": "array", "items": { "type": "record", "name": "Parcel", "fields": [
+      { "name": "weight", "type": "double" },
+      { "name": "to", "type": "Address" }
+    ] } } },
+    { "name": "note", "type": ["null", "string"], "default": null }
+  ]
+}

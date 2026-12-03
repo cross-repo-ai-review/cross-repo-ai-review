@@ -1,0 +1,188 @@
+{
+  "consumes": [
+    {
+      "confidence": "possible",
+      "dialect": "webpack",
+      "evidence": "config",
+      "kind": "federation-module",
+      "packagePath": ".",
+      "producedBy": "module-federation@1.2.0",
+      "reference": {
+        "name": "*",
+        "specifier": "checkoutApp"
+      },
+      "usages": [
+        {
+          "details": {
+            "alias": "checkout",
+            "entries": {
+              "development": "http://localhost:3001/remoteEntry.js",
+              "production": "https://cdn.example.com/checkout/remoteEntry.js"
+            },
+            "unknownEntries": {
+              "development": "branch depends on a runtime value",
+              "production": "branch depends on a runtime value"
+            }
+          },
+          "location": {
+            "line": 7,
+            "path": "webpack.config.js"
+          }
+        }
+      ]
+    },
+    {
+      "confidence": "high",
+      "dialect": "webpack",
+      "evidence": "dynamic-import",
+      "kind": "federation-module",
+      "packagePath": ".",
+      "producedBy": "module-federation@1.2.0",
+      "reference": {
+        "name": "./Cart",
+        "specifier": "checkoutApp"
+      },
+      "usages": [
+        {
+          "details": {
+            "alias": "checkout",
+            "members": [
+              "Cart"
+            ]
+          },
+          "location": {
+            "line": 4,
+            "path": "src/app.js"
+          },
+          "snippet": "export const load = () => import('checkout/Cart').then((m) => m.Cart);"
+        }
+      ]
+    },
+    {
+      "confidence": "high",
+      "dialect": "webpack",
+      "evidence": "config",
+      "kind": "federation-module",
+      "packagePath": ".",
+      "producedBy": "module-federation@1.2.0",
+      "reference": {
+        "name": "*",
+        "specifier": "profile"
+      },
+      "usages": [
+        {
+          "details": {
+            "alias": "profile",
+            "entries": {
+              "development": "http://localhost:3002/remoteEntry.js",
+              "production": "http://localhost:3002/remoteEntry.js"
+            }
+          },
+          "location": {
+            "line": 7,
+            "path": "webpack.config.js"
+          }
+        }
+      ]
+    },
+    {
+      "confidence": "high",
+      "dialect": "webpack",
+      "evidence": "static-import",
+      "kind": "federation-module",
+      "packagePath": ".",
+      "producedBy": "module-federation@1.2.0",
+      "reference": {
+        "name": "./Avatar",
+        "specifier": "profile"
+      },
+      "usages": [
+        {
+          "details": {
+            "alias": "profile",
+            "members": [
+              "Avatar"
+            ]
+          },
+          "location": {
+            "line": 1,
+            "path": "src/app.js"
+          },
+          "snippet": "import { Avatar } from 'profile/Avatar';"
+        }
+      ]
+    }
+  ],
+  "exposes": [
+    {
+      "confidence": "high",
+      "contractId": "conformance:config-key:shared%3Alodash",
+      "dialect": "webpack",
+      "exposedVia": "module-federation:shell",
+      "kind": "config-key",
+      "location": {
+        "line": 7,
+        "path": "webpack.config.js"
+      },
+      "name": "shared:lodash",
+      "packagePath": ".",
+      "producedBy": "module-federation@1.2.0",
+      "signature": {
+        "container": "shell",
+        "settings": {
+          "requiredVersion": "^4.17.21"
+        }
+      },
+      "signatureHash": "sha256:93e016a85ad465d84699bf02de6365ac323a47bc1d46c7685b6f65cf576a7d4e"
+    },
+    {
+      "confidence": "high",
+      "contractId": "conformance:config-key:shared%3Areact",
+      "dialect": "webpack",
+      "exposedVia": "module-federation:shell",
+      "kind": "config-key",
+      "location": {
+        "line": 7,
+        "path": "webpack.config.js"
+      },
+      "name": "shared:react",
+      "packagePath": ".",
+      "producedBy": "module-federation@1.2.0",
+      "signature": {
+        "container": "shell",
+        "settings": {
+          "requiredVersion": "^18.2.0",
+          "singleton": true
+        }
+      },
+      "signatureHash": "sha256:e8454f2e72d67f5fdd7c8ccb6feffcd6101119c348c0394e2159e9a8daa4c5bc"
+    },
+    {
+      "confidence": "high",
+      "contractId": "conformance:federation-module:./Nav",
+      "dialect": "webpack",
+      "exposedVia": "module-federation:shell",
+      "kind": "federation-module",
+      "location": {
+        "line": 7,
+        "path": "webpack.config.js"
+      },
+      "name": "./Nav",
+      "packagePath": ".",
+      "producedBy": "module-federation@1.2.0",
+      "signature": {
+        "container": "shell",
+        "exports": [
+          "Nav",
+          "links"
+        ],
+        "file": "src/Nav.js",
+        "modes": [
+          "development",
+          "production"
+        ]
+      },
+      "signatureHash": "sha256:aa87d7438443488cc38ff52d88dbfe294832fc174c1d6da582c1423388d37e50"
+    }
+  ]
+}

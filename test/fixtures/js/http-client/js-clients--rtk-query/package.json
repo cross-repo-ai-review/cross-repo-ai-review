@@ -1,0 +1,1 @@
+{ "name": "store-ui", "version": "1.0.0", "dependencies": { "@reduxjs/toolkit": "^2.2.0", "react": "^18.3.0" } }

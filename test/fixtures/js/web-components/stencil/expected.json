@@ -1,0 +1,90 @@
+{
+  "consumes": [
+    {
+      "confidence": "high",
+      "dialect": "stencil",
+      "evidence": "template-usage",
+      "kind": "component",
+      "packagePath": ".",
+      "producedBy": "web-components@1.1.0",
+      "reference": {
+        "name": "*",
+        "specifier": "selector:shared-card"
+      },
+      "usages": [
+        {
+          "details": {
+            "events": [
+              "selected"
+            ],
+            "props": [
+              "count",
+              "title"
+            ],
+            "slots": [
+              "default",
+              "top"
+            ]
+          },
+          "location": {
+            "line": 5,
+            "path": "src/page.tsx"
+          },
+          "snippet": "<shared-card title=\"x\" count={3} onSelected={pick}>"
+        }
+      ]
+    }
+  ],
+  "exposes": [
+    {
+      "confidence": "high",
+      "contractId": "conformance:component:MyDialog",
+      "dialect": "stencil",
+      "exposedVia": "package:@acme/stencil-ui",
+      "kind": "component",
+      "location": {
+        "line": 3,
+        "path": "src/my-dialog.tsx"
+      },
+      "name": "MyDialog",
+      "packagePath": ".",
+      "producedBy": "web-components@1.1.0",
+      "signature": {
+        "emits": [
+          {
+            "name": "confirmed"
+          },
+          {
+            "name": "dismissed",
+            "payload": "string"
+          }
+        ],
+        "exposed": [
+          "show"
+        ],
+        "props": [
+          {
+            "name": "heading",
+            "required": false,
+            "type": "string"
+          },
+          {
+            "default": "false",
+            "name": "open",
+            "required": false
+          }
+        ],
+        "selector": "my-dialog",
+        "slots": [
+          {
+            "name": "default"
+          },
+          {
+            "name": "header"
+          }
+        ]
+      },
+      "signatureHash": "sha256:7808981a67fff8cebca989cf54465cfbe0e27fc2818e907e19d17d498e6227ec"
+    }
+  ]
+}

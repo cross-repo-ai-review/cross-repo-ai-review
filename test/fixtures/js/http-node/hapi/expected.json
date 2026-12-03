@@ -1,0 +1,188 @@
+{
+  "consumes": [],
+  "exposes": [
+    {
+      "confidence": "high",
+      "contractId": "conformance:http-endpoint:ALL /static/{path}",
+      "dialect": "hapi",
+      "kind": "http-endpoint",
+      "location": {
+        "line": 11,
+        "path": "src/server.js"
+      },
+      "name": "ALL /static/{path}",
+      "packagePath": ".",
+      "producedBy": "http-node@1.14.0",
+      "signature": {
+        "method": "ALL",
+        "params": [
+          "path"
+        ],
+        "path": "/static/{path}"
+      },
+      "signatureHash": "sha256:7bddb233de707d85ae379dde32ca810c0080fb10b0f3d8e7849cfe2d0473413d"
+    },
+    {
+      "confidence": "high",
+      "contractId": "conformance:http-endpoint:DELETE /accounts/{accountId}",
+      "dialect": "hapi",
+      "kind": "http-endpoint",
+      "location": {
+        "line": 6,
+        "path": "src/plugins/accounts.js"
+      },
+      "name": "DELETE /accounts/{accountId}",
+      "packagePath": ".",
+      "producedBy": "http-node@1.14.0",
+      "signature": {
+        "method": "DELETE",
+        "params": [
+          "accountId"
+        ],
+        "path": "/accounts/{accountId}"
+      },
+      "signatureHash": "sha256:1e7093742ed4133940934ec75af451af6881a6adefd5909373175d290a8d3166"
+    },
+    {
+      "confidence": "high",
+      "contractId": "conformance:http-endpoint:GET /accounts",
+      "dialect": "hapi",
+      "kind": "http-endpoint",
+      "location": {
+        "line": 4,
+        "path": "src/plugins/accounts.js"
+      },
+      "name": "GET /accounts",
+      "packagePath": ".",
+      "producedBy": "http-node@1.14.0",
+      "signature": {
+        "method": "GET",
+        "params": [],
+        "path": "/accounts"
+      },
+      "signatureHash": "sha256:3d513fecfe249de861dc0972aedd2c73febb52be21fa30ab2de8eb6715c849a8"
+    },
+    {
+      "confidence": "high",
+      "contractId": "conformance:http-endpoint:GET /accounts/{accountId}",
+      "dialect": "hapi",
+      "kind": "http-endpoint",
+      "location": {
+        "line": 5,
+        "path": "src/plugins/accounts.js"
+      },
+      "name": "GET /accounts/{accountId}",
+      "packagePath": ".",
+      "producedBy": "http-node@1.14.0",
+      "signature": {
+        "method": "GET",
+        "params": [
+          "accountId"
+        ],
+        "path": "/accounts/{accountId}"
+      },
+      "signatureHash": "sha256:6962cd4eb8278428d115f6b792e88ac6e44b855dbcbcf9473d13b5867f7eefa3"
+    },
+    {
+      "confidence": "high",
+      "contractId": "conformance:http-endpoint:GET /entries/{entryId}",
+      "dialect": "hapi",
+      "kind": "http-endpoint",
+      "location": {
+        "line": 9,
+        "path": "src/server.js"
+      },
+      "name": "GET /entries/{entryId}",
+      "packagePath": ".",
+      "producedBy": "http-node@1.14.0",
+      "signature": {
+        "method": "GET",
+        "params": [
+          "entryId"
+        ],
+        "path": "/entries/{entryId}"
+      },
+      "signatureHash": "sha256:434813f91c84c4664209add1c18f37780a7ac924238691bdce093ca2bc0ed156"
+    },
+    {
+      "confidence": "high",
+      "contractId": "conformance:http-endpoint:GET /health",
+      "dialect": "hapi",
+      "kind": "http-endpoint",
+      "location": {
+        "line": 7,
+        "path": "src/server.js"
+      },
+      "name": "GET /health",
+      "packagePath": ".",
+      "producedBy": "http-node@1.14.0",
+      "signature": {
+        "method": "GET",
+        "params": [],
+        "path": "/health"
+      },
+      "signatureHash": "sha256:032d97039e0aaee1c1542fa2b53975941e1acd291f3929a1d866624ef1c0c25b"
+    },
+    {
+      "confidence": "high",
+      "contractId": "conformance:http-endpoint:GET /reports/daily",
+      "dialect": "hapi",
+      "kind": "http-endpoint",
+      "location": {
+        "line": 19,
+        "path": "src/server.js"
+      },
+      "name": "GET /reports/daily",
+      "packagePath": ".",
+      "producedBy": "http-node@1.14.0",
+      "signature": {
+        "method": "GET",
+        "params": [],
+        "path": "/reports/daily"
+      },
+      "signatureHash": "sha256:a3104c67e6b319dcf5dc0fe97062a109193d551aa6554f819130396dd7e2da1b"
+    },
+    {
+      "confidence": "high",
+      "contractId": "conformance:http-endpoint:POST /entries/{entryId}",
+      "dialect": "hapi",
+      "kind": "http-endpoint",
+      "location": {
+        "line": 10,
+        "path": "src/server.js"
+      },
+      "name": "POST /entries/{entryId}",
+      "packagePath": ".",
+      "producedBy": "http-node@1.14.0",
+      "signature": {
+        "method": "POST",
+        "params": [
+          "entryId"
+        ],
+        "path": "/entries/{entryId}"
+      },
+      "signatureHash": "sha256:61127a0f2900fd78cf77424b9a8b08a04c8eefe8a1d4eb480145bfbb2cc0e224"
+    },
+    {
+      "confidence": "high",
+      "contractId": "conformance:http-endpoint:PUT /entries/{entryId}",
+      "dialect": "hapi",
+      "kind": "http-endpoint",
+      "location": {
+        "line": 10,
+        "path": "src/server.js"
+      },
+      "name": "PUT /entries/{entryId}",
+      "packagePath": ".",
+      "producedBy": "http-node@1.14.0",
+      "signature": {
+        "method": "PUT",
+        "params": [
+          "entryId"
+        ],
+        "path": "/entries/{entryId}"
+      },
+      "signatureHash": "sha256:13484f4c387a010922d86e8b59e6d3d909020d92daa08cf5f46ad85b378993c4"
+    }
+  ]
+}

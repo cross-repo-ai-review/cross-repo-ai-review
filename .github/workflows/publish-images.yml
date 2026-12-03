@@ -1,0 +1,178 @@
+name: Publish images
+
+# Builds the hub and worker image (one image, two commands) and publishes it to the GitHub
+# Container Registry. Two ways in, and the order matters for a release:
+#
+# 1. Run it by hand (workflow_dispatch, version left empty) on `main`. It builds for amd64 and arm64,
+#    scans the image first, and pushes it as `sha-<commit>`. The digest is in the job summary. A pull
+#    request then pins that digest in `charts/cross-repo-ai-review/values.yaml` (`image.digest`).
+# 2. Push a version tag (`v0.1.0-alpha.1`). The release job does NOT rebuild: it takes the digest
+#    pinned in the chart, checks that the image was built from the same sources as the tag (the files
+#    the Dockerfile copies), and gives that same image the version tag. What was tested is what ships.
+#    Because of that check, set the version in package.json BEFORE step 1.
+#
+# Run the release job as a dry run with workflow_dispatch and a version: it checks everything and
+# tags nothing.
+on:
+  workflow_dispatch:
+    inputs:
+      version:
+        description: 'Dry-run the release job for this version (for example 0.1.0-alpha.1). Leave empty to build and push a sha-tagged image.'
+        required: false
+        type: string
+  push:
+    tags: ['v*']
+
+permissions:
+  contents: read
+
+concurrency:
+  group: publish-images-${{ github.ref }}
+  cancel-in-progress: false
+
+env:
+  IMAGE_NAME: cross-repo-ai-review
+
+jobs:
+  build:
+    name: Build, scan and push
+    if: github.event_name == 'workflow_dispatch' && inputs.version == ''
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    permissions:
+      contents: read
+      packages: write
+    outputs:
+      digest: ${{ steps.push.outputs.digest }}
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7
+      - name: Image name
+        run: echo "IMAGE=ghcr.io/${GITHUB_REPOSITORY_OWNER,,}/${IMAGE_NAME}" >> "$GITHUB_ENV"
+      - uses: docker/setup-qemu-action@99012661954931238ded8c8b007157a8430204e1 # v4.4.0
+      - uses: docker/setup-buildx-action@f87e5991a6d7451dcb8d9637bfbc97413f497069 # v4.4.1
+      # Scan before anything is pushed. The same settings as security.yml: HIGH and CRITICAL with a fix.
+      - name: Build for the scan (amd64)
+        uses: docker/build-push-action@c3c9e263c25d99ce0380d002d59b67737d91b0dc # v7.4.0
+        with:
+          context: .
+          load: true
+          platforms: linux/amd64
+          tags: ${{ env.IMAGE_NAME }}:scan
+          cache-from: type=gha,scope=publish
+          cache-to: type=gha,scope=publish,mode=max
+      - uses: aquasecurity/trivy-action@ed142fd0673e97e23eac54620cfb913e5ce36c25 # v0.36.0
+        with:
+          image-ref: ${{ env.IMAGE_NAME }}:scan
+          severity: HIGH,CRITICAL
+          ignore-unfixed: true
+          exit-code: '1'
+          format: table
+      - uses: docker/login-action@8aa5831fb8d48d8f76594c7ddde61ae58019f550 # v4.8.0
+        with:
+          registry: ghcr.io
+          username: ${{ github.actor }}
+          password: ${{ github.token }}
+      - id: meta
+        uses: docker/metadata-action@dc802804100637a589fabce1cb79ff13a1411302 # v6.2.0
+        with:
+          images: ${{ env.IMAGE }}
+          tags: type=sha,format=long,prefix=sha-
+          labels: |
+            org.opencontainers.image.title=Cross-Repo AI Review (hub and worker)
+            org.opencontainers.image.description=An AI pull-request reviewer that knows who else uses your code.
+            org.opencontainers.image.licenses=MIT
+      - id: push
+        name: Build for amd64 and arm64, and push
+        uses: docker/build-push-action@c3c9e263c25d99ce0380d002d59b67737d91b0dc # v7.4.0
+        with:
+          context: .
+          platforms: linux/amd64,linux/arm64
+          push: true
+          tags: ${{ steps.meta.outputs.tags }}
+          labels: ${{ steps.meta.outputs.labels }}
+          provenance: mode=max
+          sbom: true
+          cache-from: type=gha,scope=publish
+      - name: Summary
+        env:
+          DIGEST: ${{ steps.push.outputs.digest }}
+        run: |
+          {
+            echo "### Image pushed"
+            echo
+            echo "\`${IMAGE}@${DIGEST}\`"
+            echo
+            echo "Pin it in \`charts/cross-repo-ai-review/values.yaml\` (\`image.repository\` and \`image.digest\`), in a pull request, before tagging a release."
+          } >> "$GITHUB_STEP_SUMMARY"
+
+  release:
+    name: Give the pinned image its version tag
+    if: github.event_name == 'push' || inputs.version != ''
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    permissions:
+      contents: read
+      packages: write
+    env:
+      GH_TOKEN: ${{ github.token }}
+      DRY_RUN: ${{ github.event_name == 'workflow_dispatch' }}
+      REQUESTED: ${{ inputs.version }}
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7
+        with:
+          fetch-depth: 0
+      - uses: docker/setup-buildx-action@f87e5991a6d7451dcb8d9637bfbc97413f497069 # v4.4.1
+      - uses: docker/login-action@8aa5831fb8d48d8f76594c7ddde61ae58019f550 # v4.8.0
+        with:
+          registry: ghcr.io
+          username: ${{ github.actor }}
+          password: ${{ github.token }}
+      - name: Check the pinned image and give it the version tag
+        run: |
+          set -euo pipefail
+          owner="${GITHUB_REPOSITORY_OWNER,,}"
+          image="ghcr.io/${owner}/${IMAGE_NAME}"
+
+          version="${REQUESTED:-${GITHUB_REF_NAME#v}}"
+          if ! [[ "$version" =~ ^[0-9]+\.[0-9]+\.[0-9]+(-[0-9A-Za-z.-]+)?$ ]]; then
+            echo "::error::'$version' is not a version"; exit 1
+          fi
+
+          digest="$(yq '.image.digest' charts/cross-repo-ai-review/values.yaml)"
+          if ! [[ "$digest" =~ ^sha256:[0-9a-f]{64}$ ]]; then
+            echo "::error::charts/cross-repo-ai-review/values.yaml has no image.digest. Run this workflow on main without a version, then pin the digest in a pull request."; exit 1
+          fi
+
+          # Which commit was this image built from? Its sha-<commit> tag says.
+          built="$(gh api --paginate "/orgs/${GITHUB_REPOSITORY_OWNER}/packages/container/${IMAGE_NAME}/versions" \
+            --jq ".[] | select(.name == \"${digest}\") | .metadata.container.tags[] | select(startswith(\"sha-\"))" | awk "NR==1")"
+          if [ -z "$built" ]; then
+            echo "::error::No sha-<commit> tag found for ${digest}. Was it pushed by this workflow?"; exit 1
+          fi
+          commit="${built#sha-}"
+          git cat-file -e "${commit}^{commit}" || { echo "::error::Commit ${commit} is not in this repository's history"; exit 1; }
+
+          # The image must come from the sources this tag has: the files the Dockerfile copies.
+          if ! git diff --quiet "$commit" HEAD -- Dockerfile package.json pnpm-lock.yaml pnpm-workspace.yaml \
+              tsconfig.json tsconfig.build.json scripts/copy-assets.ts src docker; then
+            echo "::error::The image was built from ${commit}, and the build inputs changed since. Build it again from the commit you mean to release."
+            git diff --stat "$commit" HEAD -- Dockerfile package.json pnpm-lock.yaml pnpm-workspace.yaml tsconfig.json tsconfig.build.json scripts/copy-assets.ts src docker
+            exit 1
+          fi
+
+          docker buildx imagetools inspect "${image}@${digest}" >/dev/null
+          tags=(--tag "${image}:${version}")
+          case "$version" in *-*) ;; *) tags+=(--tag "${image}:latest") ;; esac
+
+          if [ "$DRY_RUN" = "true" ]; then
+            echo "Dry run: ${image}@${digest} (built from ${commit}) would be tagged: ${tags[*]}"
+          else
+            docker buildx imagetools create "${tags[@]}" "${image}@${digest}"
+          fi
+          title="Image ${version}"
+          [ "$DRY_RUN" = "true" ] && title="Dry run: ${title}"
+          {
+            echo "### ${title}"
+            echo
+            echo "\`${image}@${digest}\` built from \`${commit}\`"
+          } >> "$GITHUB_STEP_SUMMARY"

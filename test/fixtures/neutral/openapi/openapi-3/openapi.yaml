@@ -1,0 +1,70 @@
+openapi: 3.0.3
+info:
+  title: Catalog
+  version: 1.4.0
+servers:
+  - url: https://catalog.internal.example.com/v1
+paths:
+  /products:
+    get:
+      operationId: listProducts
+      parameters:
+        - name: limit
+          in: query
+          schema: { type: integer }
+      responses:
+        '200':
+          description: ok
+          content:
+            application/json:
+              schema:
+                type: array
+                items: { $ref: '#/components/schemas/Product' }
+    post:
+      requestBody:
+        required: true
+        content:
+          application/json:
+            schema: { $ref: '#/components/schemas/NewProduct' }
+      responses:
+        '201':
+          description: created
+          content:
+            application/json:
+              schema: { $ref: '#/components/schemas/Product' }
+  /products/{id}:
+    parameters:
+      - $ref: '#/components/parameters/ProductId'
+    get:
+      deprecated: true
+      responses:
+        '200':
+          description: ok
+          content:
+            application/json:
+              schema: { $ref: '#/components/schemas/Product' }
+        '404': { description: missing }
+components:
+  parameters:
+    ProductId:
+      name: id
+      in: path
+      required: true
+      schema: { type: string, format: uuid }
+  schemas:
+    NewProduct:
+      type: object
+      required: [name]
+      properties:
+        name: { type: string }
+        price: { type: number }
+    Product:
+      allOf:
+        - $ref: '#/components/schemas/NewProduct'
+        - type: object
+          required: [id]
+          properties:
+            id: { type: string, format: uuid }
+            related:
+              type: array
+              items: { $ref: '#/components/schemas/Product' }

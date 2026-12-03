@@ -1,0 +1,85 @@
+{
+  "consumes": [],
+  "exposes": [
+    {
+      "confidence": "high",
+      "contractId": "conformance:http-endpoint:ALL /api/products/{productId}",
+      "dialect": "nitro",
+      "kind": "http-endpoint",
+      "location": {
+        "line": 1,
+        "path": "server/api/products/[productId].ts"
+      },
+      "name": "ALL /api/products/{productId}",
+      "packagePath": ".",
+      "producedBy": "http-node@1.14.0",
+      "signature": {
+        "method": "ALL",
+        "params": [
+          "productId"
+        ],
+        "path": "/api/products/{productId}"
+      },
+      "signatureHash": "sha256:287f130f1bd3bf7e4de7dbe40d2dd383b133bbbabe816677d995710d505825b0"
+    },
+    {
+      "confidence": "high",
+      "contractId": "conformance:http-endpoint:ALL /{slug}",
+      "dialect": "nitro",
+      "kind": "http-endpoint",
+      "location": {
+        "line": 1,
+        "path": "server/routes/[...slug].ts"
+      },
+      "name": "ALL /{slug}",
+      "packagePath": ".",
+      "producedBy": "http-node@1.14.0",
+      "signature": {
+        "method": "ALL",
+        "params": [
+          "slug"
+        ],
+        "path": "/{slug}"
+      },
+      "signatureHash": "sha256:e05511d276531ce67944e12da9774be0f109715770101ff7e4a738b1b04b681a"
+    },
+    {
+      "confidence": "high",
+      "contractId": "conformance:http-endpoint:GET /api/health",
+      "dialect": "nitro",
+      "kind": "http-endpoint",
+      "location": {
+        "line": 1,
+        "path": "server/api/health.get.ts"
+      },
+      "name": "GET /api/health",
+      "packagePath": ".",
+      "producedBy": "http-node@1.14.0",
+      "signature": {
+        "method": "GET",
+        "params": [],
+        "path": "/api/health"
+      },
+      "signatureHash": "sha256:485520d9eeb69f3971ae376964d568cd7716a1f44acbab2c84c51f16261606c8"
+    },
+    {
+      "confidence": "high",
+      "contractId": "conformance:http-endpoint:POST /api/products",
+      "dialect": "nitro",
+      "kind": "http-endpoint",
+      "location": {
+        "line": 1,
+        "path": "server/api/products/index.post.ts"
+      },
+      "name": "POST /api/products",
+      "packagePath": ".",
+      "producedBy": "http-node@1.14.0",
+      "signature": {
+        "method": "POST",
+        "params": [],
+        "path": "/api/products"
+      },
+      "signatureHash": "sha256:a80fd1cb383b380926858ecd4c82b1b28b8ba56bdde089e7630c7888de43b523"
+    }
+  ]
+}

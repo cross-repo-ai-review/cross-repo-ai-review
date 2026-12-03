@@ -1,0 +1,214 @@
+{
+  "exposes": [
+    {
+      "kind": "api-operation",
+      "name": "GET /products",
+      "location": {
+        "path": "openapi.yaml",
+        "line": 10
+      },
+      "signature": {
+        "method": "GET",
+        "path": "/products",
+        "operationId": "listProducts",
+        "servers": [
+          "https://catalog.internal.example.com/v1"
+        ],
+        "parameters": [
+          {
+            "name": "limit",
+            "in": "query",
+            "required": false,
+            "type": {
+              "type": "integer"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "contentTypes": [
+              "application/json"
+            ],
+            "schema": {
+              "type": "array",
+              "items": {
+                "properties": {
+                  "name": {
+                    "type": "string"
+                  },
+                  "price": {
+                    "type": "number"
+                  },
+                  "id": {
+                    "type": "string",
+                    "format": "uuid"
+                  },
+                  "related": {
+                    "type": "array",
+                    "items": {
+                      "$ref": "#/components/schemas/Product"
+                    }
+                  }
+                },
+                "type": "object",
+                "required": [
+                  "id"
+                ]
+              }
+            }
+          }
+        }
+      },
+      "exposedVia": "openapi:openapi.yaml",
+      "confidence": "high",
+      "dialect": "openapi-3",
+      "contractId": "conformance:api-operation:GET /products",
+      "signatureHash": "sha256:d3c597baa13e1454376bc695171e9a01952fc534d5d2d2ca7a5d3372896b26bc",
+      "packagePath": ".",
+      "producedBy": "openapi@1.0.0"
+    },
+    {
+      "kind": "api-operation",
+      "name": "GET /products/{id}",
+      "location": {
+        "path": "openapi.yaml",
+        "line": 39
+      },
+      "signature": {
+        "method": "GET",
+        "path": "/products/{id}",
+        "deprecated": true,
+        "servers": [
+          "https://catalog.internal.example.com/v1"
+        ],
+        "parameters": [
+          {
+            "name": "id",
+            "in": "path",
+            "required": true,
+            "type": {
+              "type": "string",
+              "format": "uuid"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "contentTypes": [
+              "application/json"
+            ],
+            "schema": {
+              "properties": {
+                "name": {
+                  "type": "string"
+                },
+                "price": {
+                  "type": "number"
+                },
+                "id": {
+                  "type": "string",
+                  "format": "uuid"
+                },
+                "related": {
+                  "type": "array",
+                  "items": {
+                    "$ref": "#/components/schemas/Product"
+                  }
+                }
+              },
+              "type": "object",
+              "required": [
+                "id"
+              ]
+            }
+          },
+          "404": {
+            "contentTypes": []
+          }
+        }
+      },
+      "exposedVia": "openapi:openapi.yaml",
+      "confidence": "high",
+      "dialect": "openapi-3",
+      "contractId": "conformance:api-operation:GET /products/{id}",
+      "signatureHash": "sha256:80c60beb56f0dd144446ce74a5486d616f157b38d252676d7db3725df8adb649",
+      "packagePath": ".",
+      "producedBy": "openapi@1.0.0"
+    },
+    {
+      "kind": "api-operation",
+      "name": "POST /products",
+      "location": {
+        "path": "openapi.yaml",
+        "line": 24
+      },
+      "signature": {
+        "method": "POST",
+        "path": "/products",
+        "servers": [
+          "https://catalog.internal.example.com/v1"
+        ],
+        "parameters": [],
+        "requestBody": {
+          "required": true,
+          "contentTypes": [
+            "application/json"
+          ],
+          "schema": {
+            "type": "object",
+            "properties": {
+              "name": {
+                "type": "string"
+              },
+              "price": {
+                "type": "number"
+              }
+            },
+            "required": [
+              "name"
+            ]
+          }
+        },
+        "responses": {
+          "201": {
+            "contentTypes": [
+              "application/json"
+            ],
+            "schema": {
+              "properties": {
+                "name": {
+                  "type": "string"
+                },
+                "price": {
+                  "type": "number"
+                },
+                "id": {
+                  "type": "string",
+                  "format": "uuid"
+                },
+                "related": {
+                  "type": "array",
+                  "items": {
+                    "$ref": "#/components/schemas/Product"
+                  }
+                }
+              },
+              "type": "object",
+              "required": [
+                "id"
+              ]
+            }
+          }
+        }
+      },
+      "exposedVia": "openapi:openapi.yaml",
+      "confidence": "high",
+      "dialect": "openapi-3",
+      "contractId": "conformance:api-operation:POST /products",
+      "signatureHash": "sha256:15463025108567c7b927fe33a754271125c51dce0702e87f7b376d816e7ec567",
+      "packagePath": ".",
+      "producedBy": "openapi@1.0.0"
+    }
+  ],
+  "consumes": []
+}

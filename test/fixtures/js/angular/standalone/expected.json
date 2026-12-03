@@ -1,0 +1,151 @@
+{
+  "consumes": [
+    {
+      "confidence": "high",
+      "dialect": "standalone",
+      "evidence": "template-usage",
+      "kind": "component",
+      "packagePath": ".",
+      "producedBy": "angular@1.1.0",
+      "reference": {
+        "name": "*",
+        "specifier": "selector:acme-card"
+      },
+      "usages": [
+        {
+          "details": {
+            "events": [
+              "openChange",
+              "selected"
+            ],
+            "props": [
+              "kind",
+              "open",
+              "title"
+            ],
+            "slots": [
+              ".badge",
+              "default",
+              "h1",
+              "header",
+              "span"
+            ]
+          },
+          "location": {
+            "line": 10,
+            "path": "src/page.component.ts"
+          },
+          "snippet": "<acme-card [title]=\"t\" kind=\"primary\" (selected)=\"pick($event)\" [(open)]=\"isOpen\" *ngIf=\"ready\">"
+        }
+      ]
+    },
+    {
+      "confidence": "high",
+      "dialect": "standalone",
+      "evidence": "template-usage",
+      "kind": "component",
+      "packagePath": ".",
+      "producedBy": "angular@1.1.0",
+      "reference": {
+        "name": "*",
+        "specifier": "selector:acme-card-list"
+      },
+      "usages": [
+        {
+          "details": {
+            "events": [],
+            "props": [
+              "items"
+            ],
+            "slots": []
+          },
+          "location": {
+            "line": 16,
+            "path": "src/page.component.ts"
+          },
+          "snippet": "<acme-card-list [items]=\"cards\" />"
+        }
+      ]
+    },
+    {
+      "confidence": "high",
+      "dialect": "standalone",
+      "evidence": "template-usage",
+      "kind": "component",
+      "packagePath": ".",
+      "producedBy": "angular@1.1.0",
+      "reference": {
+        "name": "*",
+        "specifier": "selector:mat-button"
+      },
+      "usages": [
+        {
+          "details": {
+            "events": [],
+            "props": [],
+            "slots": []
+          },
+          "location": {
+            "line": 18,
+            "path": "src/page.component.ts"
+          },
+          "snippet": "<mat-button />"
+        }
+      ]
+    }
+  ],
+  "exposes": [
+    {
+      "confidence": "high",
+      "contractId": "conformance:component:DialogComponent",
+      "dialect": "standalone",
+      "exposedVia": "package:@acme/ng-widgets",
+      "kind": "component",
+      "location": {
+        "line": 3,
+        "path": "src/dialog.component.ts"
+      },
+      "name": "DialogComponent",
+      "packagePath": ".",
+      "producedBy": "angular@1.1.0",
+      "signature": {
+        "emits": [
+          {
+            "name": "confirm",
+            "payload": "boolean"
+          },
+          {
+            "name": "dismissed"
+          }
+        ],
+        "props": [
+          {
+            "name": "dialogSize",
+            "required": false
+          },
+          {
+            "default": "'Dialog'",
+            "name": "title",
+            "required": false
+          }
+        ],
+        "selector": "acme-dialog",
+        "slots": [
+          {
+            "name": ".footer"
+          },
+          {
+            "name": "actions"
+          },
+          {
+            "name": "default"
+          },
+          {
+            "name": "header"
+          }
+        ]
+      },
+      "signatureHash": "sha256:d027031b0b882b0afaf4eaeffcd210b85a65023cbdc8871399f9a38eff3d2b02"
+    }
+  ]
+}

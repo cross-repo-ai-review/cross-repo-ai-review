@@ -1,0 +1,256 @@
+{
+  "exposes": [
+    {
+      "kind": "component",
+      "name": "Button",
+      "location": {
+        "path": "src/Button.tsx",
+        "line": 9
+      },
+      "signature": {
+        "component": "function",
+        "props": [
+          {
+            "name": "children",
+            "required": true,
+            "type": "ReactNode"
+          },
+          {
+            "name": "onClick",
+            "required": true,
+            "type": "onClick(): void"
+          },
+          {
+            "name": "variant",
+            "required": false,
+            "type": "'primary' | 'ghost'",
+            "default": "'primary'"
+          }
+        ],
+        "acceptsMoreProps": true,
+        "acceptsRef": true,
+        "wrappers": [
+          "forwardRef"
+        ]
+      },
+      "exposedVia": "package:@acme/kit",
+      "confidence": "high",
+      "dialect": "hooks",
+      "contractId": "conformance:component:Button",
+      "signatureHash": "sha256:904480e87dd31497857357da3a1edd4afcc79c3646c27baa498a22b261b4d36c",
+      "packagePath": ".",
+      "producedBy": "react@1.2.0"
+    },
+    {
+      "kind": "component",
+      "name": "Card",
+      "location": {
+        "path": "src/Card.tsx",
+        "line": 5
+      },
+      "signature": {
+        "component": "function",
+        "props": [
+          {
+            "name": "children",
+            "required": false,
+            "type": "ReactNode"
+          },
+          {
+            "name": "title",
+            "required": true,
+            "type": "string"
+          }
+        ]
+      },
+      "exposedVia": "package:@acme/kit",
+      "confidence": "high",
+      "dialect": "hooks",
+      "contractId": "conformance:component:Card",
+      "signatureHash": "sha256:e8e4a2ca402381c6622278b9ef1163f01d344ae9a76bb8ad05ca15509ffcfa4f",
+      "packagePath": ".",
+      "producedBy": "react@1.2.0"
+    },
+    {
+      "kind": "component",
+      "name": "Field",
+      "location": {
+        "path": "src/Field.tsx",
+        "line": 3
+      },
+      "signature": {
+        "component": "function",
+        "props": [
+          {
+            "name": "label",
+            "required": true,
+            "type": "string"
+          }
+        ],
+        "wrappers": [
+          "memo"
+        ]
+      },
+      "exposedVia": "package:@acme/kit",
+      "confidence": "high",
+      "dialect": "hooks",
+      "contractId": "conformance:component:Field",
+      "signatureHash": "sha256:c53edf2db1f6d835739e64d619666b3c2e58a3a61b99320cfcdbcca06827082f",
+      "packagePath": ".",
+      "producedBy": "react@1.2.0"
+    },
+    {
+      "kind": "function",
+      "name": "useCounter",
+      "location": {
+        "path": "src/useCounter.ts",
+        "line": 5
+      },
+      "signature": {
+        "hook": true,
+        "params": [
+          {
+            "name": "initial",
+            "optional": true,
+            "default": "0"
+          }
+        ],
+        "returns": {
+          "fields": [
+            "count",
+            "increment",
+            "reset",
+            "step"
+          ]
+        }
+      },
+      "exposedVia": "package:@acme/kit",
+      "confidence": "high",
+      "dialect": "hooks",
+      "contractId": "conformance:function:useCounter",
+      "signatureHash": "sha256:1ab369be19f1b59dabac77c79dcddcf105bb81d7c172cebc3a56f1b6aaf407e5",
+      "packagePath": ".",
+      "producedBy": "react@1.2.0"
+    }
+  ],
+  "consumes": [
+    {
+      "kind": "component",
+      "reference": {
+        "specifier": "grid-lib",
+        "name": "DataGrid"
+      },
+      "usages": [
+        {
+          "location": {
+            "path": "src/App.tsx",
+            "line": 11
+          },
+          "snippet": "<DataGrid rows={rows} onSort={sort} key=\"grid\" ref={null}>",
+          "details": {
+            "props": [
+              "children",
+              "onSort",
+              "rows"
+            ],
+            "passesRef": true
+          }
+        },
+        {
+          "location": {
+            "path": "src/App.tsx",
+            "line": 14
+          },
+          "snippet": "<DataGrid {...extra} />",
+          "details": {
+            "props": [],
+            "spreadsProps": true
+          }
+        }
+      ],
+      "confidence": "high",
+      "evidence": "jsx-usage",
+      "dialect": "hooks",
+      "packagePath": ".",
+      "producedBy": "react@1.2.0"
+    },
+    {
+      "kind": "component",
+      "reference": {
+        "specifier": "shell/Header",
+        "name": "Header"
+      },
+      "usages": [
+        {
+          "location": {
+            "path": "src/App.tsx",
+            "line": 10
+          },
+          "snippet": "<Header title=\"Orders\" />",
+          "details": {
+            "props": [
+              "title"
+            ]
+          }
+        }
+      ],
+      "confidence": "high",
+      "evidence": "jsx-usage",
+      "dialect": "hooks",
+      "packagePath": ".",
+      "producedBy": "react@1.2.0"
+    },
+    {
+      "kind": "function",
+      "reference": {
+        "specifier": "grid-lib",
+        "name": "useGridState"
+      },
+      "usages": [
+        {
+          "location": {
+            "path": "src/App.tsx",
+            "line": 7
+          },
+          "snippet": "const { rows, sort } = useGridState();",
+          "details": {
+            "fieldsRead": [
+              "rows",
+              "sort"
+            ]
+          }
+        }
+      ],
+      "confidence": "high",
+      "evidence": "hook-call",
+      "dialect": "hooks",
+      "packagePath": ".",
+      "producedBy": "react@1.2.0"
+    },
+    {
+      "kind": "function",
+      "reference": {
+        "specifier": "react",
+        "name": "useState"
+      },
+      "usages": [
+        {
+          "location": {
+            "path": "src/useCounter.ts",
+            "line": 6
+          },
+          "snippet": "const [count, setCount] = useState(initial);",
+          "details": {
+            "destructuresArray": true,
+            "items": 2
+          }
+        }
+      ],
+      "confidence": "high",
+      "evidence": "hook-call",
+      "dialect": "hooks",
+      "packagePath": ".",
+      "producedBy": "react@1.2.0"
+    }
+  ]
+}

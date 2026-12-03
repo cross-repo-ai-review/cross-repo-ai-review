@@ -1,0 +1,109 @@
+# Cross-Repo AI Review. Read docs/admin/kubernetes.md before you install.
+#
+# The images are public at ghcr.io/cross-repo-ai-review/cross-repo-ai-review (and -ui). Set
+# image.repository to that, or to your own copy of it, or build the image from the Dockerfile of
+# this repository and push it where your cluster can pull it.
+# The hub and the worker are the same image (the worker runs `node dist/worker.js`).
+
+image:
+  # Required. For example ghcr.io/cross-repo-ai-review/cross-repo-ai-review
+  repository: ''
+  # Defaults to the chart's appVersion. Prefer a digest in production.
+  tag: ''
+  # sha256:... Takes the place of the tag when set.
+  digest: ''
+  pullPolicy: IfNotPresent
+imagePullSecrets: []
+
+# The address people open in a browser, with the scheme and no path, for example
+# https://review.example.com . It is the address in emailed sign-in links and the only Origin the
+# hub accepts a signed-in change from. With https the session cookie is marked Secure.
+publicUrl: ''
+
+# A Secret you make beforehand (see docs/admin/kubernetes.md). It holds the things that must not
+# be in a ConfigMap or in this file:
+#   MONGODB_URI              required. mongodb://... of a replica set (transactions are needed)
+#   REDIS_URL                required. redis://... (the queue)
+#   SECRETS_ENCRYPTION_KEY   required to save any secret (openssl rand -base64 32)
+#   ADMIN_TOKEN              optional. A break-glass bearer token; leave the key out to have none
+existingSecret: ''
+
+# Plain settings, as environment variables. Everything else an admin tunes is in the UI.
+config:
+  logLevel: info
+  # How many proxies sit in front of the hub (the ingress controller is one). Without it the
+  # rate limit sees only the proxy's address.
+  trustProxy: 1
+  # Any other variable of .env.example, as NAME: value.
+  extra: {}
+
+hub:
+  replicas: 1
+  resources:
+    requests: { cpu: 250m, memory: 256Mi }
+    limits: { memory: 1Gi }
+  nodeSelector: {}
+  tolerations: []
+  affinity: {}
+  podAnnotations: {}
+  # With more than one replica, how many may be down during a node drain.
+  podDisruptionBudget:
+    maxUnavailable: 1
+
+worker:
+  replicas: 1
+  resources:
+    requests: { cpu: 500m, memory: 1Gi }
+    # SCAN_EXTRACT_MEMORY_MB defaults to 2048 per scan, and scans run SCAN_CONCURRENCY at a time.
+    limits: { memory: 6Gi }
+  # Where clones are written, and removed after each scan. A clone is at most 500 MB.
+  tmpSizeLimit: 4Gi
+  nodeSelector: {}
+  tolerations: []
+  affinity: {}
+  podAnnotations: {}
+
+# The admin UI: static files behind nginx, which sends /api and /auth to the hub. Off by default
+# because its image is built from the UI repository. With it off, the hub serves the API only.
+ui:
+  enabled: false
+  image:
+    repository: ''
+    tag: ''
+    digest: ''
+    pullPolicy: IfNotPresent
+  replicas: 1
+  resources:
+    requests: { cpu: 50m, memory: 32Mi }
+    limits: { memory: 128Mi }
+  nodeSelector: {}
+  tolerations: []
+  affinity: {}
+  podAnnotations: {}
+
+service:
+  type: ClusterIP
+  hubPort: 3000
+  uiPort: 8080
+
+# One host for everything. /api, /auth and /webhooks go to the hub, and / to the UI (or to the hub
+# when the UI is off). GitHub must reach /webhooks/github from the internet.
+ingress:
+  enabled: false
+  className: ''
+  annotations: {}
+  host: ''
+  tls:
+    enabled: false
+    secretName: ''
+
+serviceAccount:
+  create: true
+  name: ''
+  annotations: {}
+
+# Applied to every pod: no root, no extra privileges, a read-only root filesystem.
+podSecurityContext:
+  runAsNonRoot: true
+  seccompProfile:
+    type: RuntimeDefault

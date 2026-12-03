@@ -1,0 +1,9 @@
+diff --git a/app/main.py b/app/main.py
+--- a/app/main.py
++++ b/app/main.py
+@@ -26,4 +26,4 @@
+ 
+ @app.get("/orders")
+ def list_orders():
+-    return [{"id": 1, "total": 10}]
++    return [{"id": 1, "amount": 10}]

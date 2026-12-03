@@ -1,0 +1,54 @@
+"""The root"""
+schema {
+  query: Query
+  mutation: Mutation
+}
+
+scalar DateTime
+
+enum Role {
+  USER
+  ADMIN @deprecated(reason: "use STAFF")
+}
+
+interface Node {
+  id: ID!
+}
+
+type User implements Node {
+  id: ID!
+  email: String!
+  "Their posts"
+  posts(first: Int = 10, after: String): [Post!]!
+  role: Role!
+  createdAt: DateTime
+}
+
+type Post implements Node & Timestamped {
+  id: ID!
+  title: String!
+  author: User!
+}
+
+union SearchResult = User | Post
+
+input NewUser {
+  email: String!
+  role: Role = USER
+  tags: [String!]
+}
+
+type Query {
+  user(id: ID!): User
+  search(term: String!): [SearchResult!]!
+}
+
+type Mutation {
+  createUser(input: NewUser!): User!
+}
+
+extend type Query {
+  me: User
+}
+
+directive @auth(role: Role) on FIELD_DEFINITION | OBJECT

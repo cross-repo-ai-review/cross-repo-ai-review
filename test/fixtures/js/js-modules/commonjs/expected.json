@@ -1,0 +1,177 @@
+{
+  "exposes": [
+    {
+      "kind": "function",
+      "name": "now",
+      "location": {
+        "path": "lib/index.js",
+        "line": 9
+      },
+      "signature": {
+        "params": []
+      },
+      "exposedVia": "package:legacy-utils",
+      "confidence": "high",
+      "dialect": "commonjs",
+      "contractId": "conformance:function:now",
+      "signatureHash": "sha256:49c88a7c2241e8102fb21ed59dc16c182a2c5442397bbe5439f142fb63b7c777",
+      "packagePath": ".",
+      "producedBy": "js-modules@1.4.0"
+    },
+    {
+      "kind": "function",
+      "name": "slugify",
+      "location": {
+        "path": "lib/index.js",
+        "line": 5
+      },
+      "signature": {
+        "params": [
+          {
+            "name": "text"
+          },
+          {
+            "name": "separator",
+            "optional": true,
+            "default": "'-'"
+          }
+        ]
+      },
+      "exposedVia": "package:legacy-utils",
+      "confidence": "high",
+      "dialect": "commonjs",
+      "contractId": "conformance:function:slugify",
+      "signatureHash": "sha256:a3dc536e7c01e0a665715d34948480fd5e3f8e9981141408aebfcc52d8fc404c",
+      "packagePath": ".",
+      "producedBy": "js-modules@1.4.0"
+    },
+    {
+      "kind": "value",
+      "name": "VERSION",
+      "location": {
+        "path": "lib/index.js",
+        "line": 10
+      },
+      "signature": {},
+      "exposedVia": "package:legacy-utils",
+      "confidence": "high",
+      "dialect": "commonjs",
+      "contractId": "conformance:value:VERSION",
+      "signatureHash": "sha256:d082849e7ee42136470beee75e0609cc4181a6f1d811e0b213ee4639073e67a7",
+      "packagePath": ".",
+      "producedBy": "js-modules@1.4.0"
+    },
+    {
+      "kind": "value",
+      "name": "client",
+      "location": {
+        "path": "lib/index.js",
+        "line": 9
+      },
+      "signature": {},
+      "exposedVia": "package:legacy-utils",
+      "confidence": "high",
+      "dialect": "commonjs",
+      "contractId": "conformance:value:client",
+      "signatureHash": "sha256:de39a8620ae9bd8a136819576e01be4215310ecba3e468620bf0609d81f92d48",
+      "packagePath": ".",
+      "producedBy": "js-modules@1.4.0"
+    },
+    {
+      "kind": "value",
+      "name": "helpers",
+      "location": {
+        "path": "lib/index.js",
+        "line": 9
+      },
+      "signature": {
+        "members": [
+          "get",
+          "pad"
+        ]
+      },
+      "exposedVia": "package:legacy-utils",
+      "confidence": "high",
+      "dialect": "commonjs",
+      "contractId": "conformance:value:helpers",
+      "signatureHash": "sha256:75e93598e5e68c69c0e3f7ab724b2e7fcdcde7cb98be910a3b96c4e6e4cb1081",
+      "packagePath": ".",
+      "producedBy": "js-modules@1.4.0"
+    }
+  ],
+  "consumes": [
+    {
+      "kind": "function",
+      "reference": {
+        "specifier": "axios",
+        "name": "create"
+      },
+      "usages": [
+        {
+          "location": {
+            "path": "lib/index.js",
+            "line": 9
+          },
+          "snippet": "module.exports = { slugify, helpers, client: axios.create(), now: () => Date.now() };"
+        }
+      ],
+      "confidence": "high",
+      "evidence": "require",
+      "dialect": "commonjs",
+      "packagePath": ".",
+      "producedBy": "js-modules@1.4.0"
+    },
+    {
+      "kind": "function",
+      "reference": {
+        "specifier": "date-fns",
+        "name": "format"
+      },
+      "usages": [
+        {
+          "location": {
+            "path": "lib/index.js",
+            "line": 1
+          },
+          "snippet": "const { format } = require('date-fns');",
+          "details": {
+            "importStatement": true
+          }
+        },
+        {
+          "location": {
+            "path": "lib/index.js",
+            "line": 6
+          },
+          "snippet": "return format(text) + separator;"
+        }
+      ],
+      "confidence": "high",
+      "evidence": "require",
+      "dialect": "commonjs",
+      "packagePath": ".",
+      "producedBy": "js-modules@1.4.0"
+    },
+    {
+      "kind": "value",
+      "reference": {
+        "specifier": "lodash",
+        "name": "get"
+      },
+      "usages": [
+        {
+          "location": {
+            "path": "lib/helpers.js",
+            "line": 4
+          },
+          "snippet": "exports.get = require('lodash').get;"
+        }
+      ],
+      "confidence": "high",
+      "evidence": "require",
+      "dialect": "commonjs",
+      "packagePath": ".",
+      "producedBy": "js-modules@1.4.0"
+    }
+  ]
+}

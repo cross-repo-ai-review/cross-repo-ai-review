@@ -1,0 +1,138 @@
+{
+  "exposes": [],
+  "consumes": [
+    {
+      "kind": "http-endpoint",
+      "reference": {
+        "specifier": "http://invoices.internal/health",
+        "name": "GET"
+      },
+      "usages": [
+        {
+          "location": {
+            "path": "client.py",
+            "line": 36
+          },
+          "snippet": "return requests.get(f\"{BASE}/health\").text",
+          "details": {
+            "client": "requests"
+          }
+        }
+      ],
+      "confidence": "high",
+      "evidence": "http-call",
+      "dialect": "py-clients",
+      "packagePath": ".",
+      "producedBy": "http-client@1.1.0"
+    },
+    {
+      "kind": "http-endpoint",
+      "reference": {
+        "specifier": "http://invoices.internal/invoices",
+        "name": "POST"
+      },
+      "usages": [
+        {
+          "location": {
+            "path": "client.py",
+            "line": 13
+          },
+          "snippet": "response = requests.post(",
+          "details": {
+            "client": "requests",
+            "sendsHeaders": {
+              "accept": [
+                16
+              ],
+              "x-service-key": [
+                16
+              ]
+            },
+            "sendsFields": {
+              "lines": [
+                12
+              ],
+              "lines[].sku": [
+                8
+              ],
+              "lines[].unitPrice": [
+                8
+              ],
+              "owner": [
+                12
+              ]
+            },
+            "statusChecks": {
+              "409": [
+                18
+              ],
+              "502": [
+                20
+              ],
+              "503": [
+                20
+              ]
+            },
+            "readsFields": {
+              "id": [
+                25
+              ],
+              "lines": [
+                23
+              ],
+              "lines[].total": [
+                24
+              ],
+              "owner": [
+                25
+              ],
+              "owner.name": [
+                25
+              ]
+            }
+          }
+        }
+      ],
+      "confidence": "high",
+      "evidence": "http-call",
+      "dialect": "py-clients",
+      "packagePath": ".",
+      "producedBy": "http-client@1.1.0"
+    },
+    {
+      "kind": "http-endpoint",
+      "reference": {
+        "specifier": "http://invoices.internal/invoices/{invoice_id}",
+        "name": "GET"
+      },
+      "usages": [
+        {
+          "location": {
+            "path": "client.py",
+            "line": 30
+          },
+          "snippet": "r = await client.get(f\"/invoices/{invoice_id}\", headers={**extra, \"X-Trace\": \"1\"})",
+          "details": {
+            "client": "httpx",
+            "sendsHeaders": {
+              "x-trace": [
+                30
+              ]
+            },
+            "spreadsHeaders": true,
+            "readsFields": {
+              "status": [
+                32
+              ]
+            }
+          }
+        }
+      ],
+      "confidence": "high",
+      "evidence": "http-call",
+      "dialect": "py-clients",
+      "packagePath": ".",
+      "producedBy": "http-client@1.1.0"
+    }
+  ]
+}

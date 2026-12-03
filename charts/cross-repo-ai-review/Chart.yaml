@@ -1,0 +1,19 @@
+apiVersion: v2
+name: cross-repo-ai-review
+description: >-
+  Cross-Repo AI Review for Kubernetes: the hub (API), the worker (scans and reviews) and, if you
+  want it, the admin UI. MongoDB and Redis are yours: the chart does not run them.
+type: application
+version: 0.1.0-alpha.1
+appVersion: 0.1.0-alpha.1
+kubeVersion: '>=1.27.0-0'
+home: https://github.com/cross-repo-ai-review/cross-repo-ai-review
+sources:
+  - https://github.com/cross-repo-ai-review/cross-repo-ai-review
+  - https://github.com/cross-repo-ai-review/cross-repo-ai-review-ui
+keywords:
+  - code-review
+  - pull-requests
+  - monorepo
+maintainers:
+  - name: Cross-Repo AI Review contributors

@@ -1,0 +1,38 @@
+{
+  "consumes": [
+    {
+      "confidence": "high",
+      "dialect": "vue3",
+      "evidence": "template-usage",
+      "kind": "component",
+      "packagePath": ".",
+      "producedBy": "vue@1.2.0",
+      "reference": {
+        "name": "default",
+        "specifier": "@acme/select"
+      },
+      "usages": [
+        {
+          "details": {
+            "events": [
+              "select",
+              "update:modelValue"
+            ],
+            "props": [
+              "modelValue",
+              "options",
+              "searchable"
+            ],
+            "slots": []
+          },
+          "location": {
+            "line": 12,
+            "path": "src/App.vue"
+          },
+          "snippet": "<acme-select v-model=\"choice\" :options=\"options\" searchable @select=\"onSelect\" />"
+        }
+      ]
+    }
+  ],
+  "exposes": []
+}

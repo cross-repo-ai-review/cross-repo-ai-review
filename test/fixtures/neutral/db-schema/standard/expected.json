@@ -1,0 +1,65 @@
+{
+  "exposes": [
+    {
+      "kind": "db-column",
+      "name": "Accounts.DisplayName",
+      "location": {
+        "path": "ddl.sql",
+        "line": 4
+      },
+      "signature": {
+        "table": "Accounts",
+        "type": "varchar(80)",
+        "nullable": true,
+        "hasDefault": false
+      },
+      "confidence": "high",
+      "dialect": "standard",
+      "contractId": "conformance:db-column:Accounts.DisplayName",
+      "signatureHash": "sha256:0975a5a9c3434c37a48b6028690af7441cb41de384dcb7664f01335fb6806af2",
+      "packagePath": ".",
+      "producedBy": "db-schema@1.0.0"
+    },
+    {
+      "kind": "db-column",
+      "name": "Accounts.id",
+      "location": {
+        "path": "ddl.sql",
+        "line": 3
+      },
+      "signature": {
+        "table": "Accounts",
+        "type": "integer",
+        "nullable": false,
+        "hasDefault": false,
+        "primaryKey": true
+      },
+      "confidence": "high",
+      "dialect": "standard",
+      "contractId": "conformance:db-column:Accounts.id",
+      "signatureHash": "sha256:2fb3a37d0fcb277af6a366f2bfa43224db695c37031f4f58babeea6b8fd7f4f1",
+      "packagePath": ".",
+      "producedBy": "db-schema@1.0.0"
+    },
+    {
+      "kind": "db-table",
+      "name": "Accounts",
+      "location": {
+        "path": "ddl.sql",
+        "line": 2
+      },
+      "signature": {
+        "primaryKey": [
+          "id"
+        ]
+      },
+      "confidence": "high",
+      "dialect": "standard",
+      "contractId": "conformance:db-table:Accounts",
+      "signatureHash": "sha256:76a2160aaa038fd55e77fac25cbc4dd79520ecb6676d12e4fa2ad5162b282890",
+      "packagePath": ".",
+      "producedBy": "db-schema@1.0.0"
+    }
+  ],
+  "consumes": []
+}

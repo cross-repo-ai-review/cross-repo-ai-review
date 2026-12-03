@@ -1,0 +1,383 @@
+{
+  "consumes": [],
+  "exposes": [
+    {
+      "confidence": "high",
+      "contractId": "conformance:http-endpoint:DELETE /v1/customers/{pk}/",
+      "dialect": "django",
+      "kind": "http-endpoint",
+      "location": {
+        "line": 8,
+        "path": "store/urls.py"
+      },
+      "name": "DELETE /v1/customers/{pk}/",
+      "packagePath": ".",
+      "producedBy": "http-python@1.8.0",
+      "signature": {
+        "method": "DELETE",
+        "params": [
+          "pk"
+        ],
+        "path": "/v1/customers/{pk}/"
+      },
+      "signatureHash": "sha256:0aa41217638efcd42b2a5f6d924a97cadcd962612a34722f6137739d73b618e9"
+    },
+    {
+      "confidence": "high",
+      "contractId": "conformance:http-endpoint:DELETE /v1/exports/{export_id}/",
+      "dialect": "django",
+      "kind": "http-endpoint",
+      "location": {
+        "line": 17,
+        "path": "store/urls.py"
+      },
+      "name": "DELETE /v1/exports/{export_id}/",
+      "packagePath": ".",
+      "producedBy": "http-python@1.8.0",
+      "signature": {
+        "method": "DELETE",
+        "params": [
+          "export_id"
+        ],
+        "path": "/v1/exports/{export_id}/",
+        "statuses": [
+          204
+        ]
+      },
+      "signatureHash": "sha256:bc162c80e4ef78d67b88be4d98eebb3b0c15aed65f20ca7ac5d6dfc6573acc43"
+    },
+    {
+      "confidence": "high",
+      "contractId": "conformance:http-endpoint:DELETE /v1/notes/{pk}/",
+      "dialect": "django",
+      "kind": "http-endpoint",
+      "location": {
+        "line": 10,
+        "path": "store/urls.py"
+      },
+      "name": "DELETE /v1/notes/{pk}/",
+      "packagePath": ".",
+      "producedBy": "http-python@1.8.0",
+      "signature": {
+        "method": "DELETE",
+        "params": [
+          "pk"
+        ],
+        "path": "/v1/notes/{pk}/"
+      },
+      "signatureHash": "sha256:2d6d82f2b1d99f6762333ddeebeb7f0f93c2e978c59929dea3673dcb462dc8e8"
+    },
+    {
+      "confidence": "high",
+      "contractId": "conformance:http-endpoint:GET /v1/customers/",
+      "dialect": "django",
+      "kind": "http-endpoint",
+      "location": {
+        "line": 8,
+        "path": "store/urls.py"
+      },
+      "name": "GET /v1/customers/",
+      "packagePath": ".",
+      "producedBy": "http-python@1.8.0",
+      "signature": {
+        "method": "GET",
+        "params": [],
+        "path": "/v1/customers/"
+      },
+      "signatureHash": "sha256:550fa1ddefb3cd3b4d7980164926a0d316c8928b2dc2aa3f1df5cd84ccfc67e1"
+    },
+    {
+      "confidence": "high",
+      "contractId": "conformance:http-endpoint:GET /v1/customers/recent/",
+      "dialect": "django",
+      "kind": "http-endpoint",
+      "location": {
+        "line": 15,
+        "path": "store/views.py"
+      },
+      "name": "GET /v1/customers/recent/",
+      "packagePath": ".",
+      "producedBy": "http-python@1.8.0",
+      "signature": {
+        "method": "GET",
+        "params": [],
+        "path": "/v1/customers/recent/",
+        "statuses": [
+          200
+        ]
+      },
+      "signatureHash": "sha256:493bcb9d3ad56ec1bddcc4818d935dfa4f44bb1bc2a66d2d80b4bb4356c438c0"
+    },
+    {
+      "confidence": "high",
+      "contractId": "conformance:http-endpoint:GET /v1/customers/{pk}/",
+      "dialect": "django",
+      "kind": "http-endpoint",
+      "location": {
+        "line": 8,
+        "path": "store/urls.py"
+      },
+      "name": "GET /v1/customers/{pk}/",
+      "packagePath": ".",
+      "producedBy": "http-python@1.8.0",
+      "signature": {
+        "method": "GET",
+        "params": [
+          "pk"
+        ],
+        "path": "/v1/customers/{pk}/"
+      },
+      "signatureHash": "sha256:542d2af9aed9c3e94a96c9870294868e86d1df165d1116324617a3c5a3d272f6"
+    },
+    {
+      "confidence": "high",
+      "contractId": "conformance:http-endpoint:GET /v1/exports/{export_id}/",
+      "dialect": "django",
+      "kind": "http-endpoint",
+      "location": {
+        "line": 17,
+        "path": "store/urls.py"
+      },
+      "name": "GET /v1/exports/{export_id}/",
+      "packagePath": ".",
+      "producedBy": "http-python@1.8.0",
+      "signature": {
+        "method": "GET",
+        "params": [
+          "export_id"
+        ],
+        "path": "/v1/exports/{export_id}/",
+        "statuses": [
+          200
+        ]
+      },
+      "signatureHash": "sha256:28dffaaa2f87b6e3d6d3e977767866bad47b482a1fd69b3038740c2a0807940e"
+    },
+    {
+      "confidence": "high",
+      "contractId": "conformance:http-endpoint:GET /v1/invoices/",
+      "dialect": "django",
+      "kind": "http-endpoint",
+      "location": {
+        "line": 9,
+        "path": "store/urls.py"
+      },
+      "name": "GET /v1/invoices/",
+      "packagePath": ".",
+      "producedBy": "http-python@1.8.0",
+      "signature": {
+        "method": "GET",
+        "params": [],
+        "path": "/v1/invoices/"
+      },
+      "signatureHash": "sha256:a349cca64e1fa0a72b11e8619c2be38c4945cf1a0238a67b90f236ef9de665d1"
+    },
+    {
+      "confidence": "high",
+      "contractId": "conformance:http-endpoint:GET /v1/invoices/{number}/",
+      "dialect": "django",
+      "kind": "http-endpoint",
+      "location": {
+        "line": 9,
+        "path": "store/urls.py"
+      },
+      "name": "GET /v1/invoices/{number}/",
+      "packagePath": ".",
+      "producedBy": "http-python@1.8.0",
+      "signature": {
+        "method": "GET",
+        "params": [
+          "number"
+        ],
+        "path": "/v1/invoices/{number}/"
+      },
+      "signatureHash": "sha256:5dbbff355c052da75e47b0cf1093aff0406c528f8f24607b923dcf8dd114885a"
+    },
+    {
+      "confidence": "high",
+      "contractId": "conformance:http-endpoint:GET /v1/ping/",
+      "dialect": "django",
+      "kind": "http-endpoint",
+      "location": {
+        "line": 15,
+        "path": "store/urls.py"
+      },
+      "name": "GET /v1/ping/",
+      "packagePath": ".",
+      "producedBy": "http-python@1.8.0",
+      "signature": {
+        "method": "GET",
+        "params": [],
+        "path": "/v1/ping/",
+        "statuses": [
+          200
+        ]
+      },
+      "signatureHash": "sha256:c9b8e7b3abe6c61959651de62632fa3aa6cdf1034d3140a8594e0d76a5103524"
+    },
+    {
+      "confidence": "high",
+      "contractId": "conformance:http-endpoint:GET /v1/stats/",
+      "dialect": "django",
+      "kind": "http-endpoint",
+      "location": {
+        "line": 16,
+        "path": "store/urls.py"
+      },
+      "name": "GET /v1/stats/",
+      "packagePath": ".",
+      "producedBy": "http-python@1.8.0",
+      "signature": {
+        "method": "GET",
+        "params": [],
+        "path": "/v1/stats/"
+      },
+      "signatureHash": "sha256:2e61716db433c77fdabddc1c974be032156c2859906f3e943f3204f2bb27e735"
+    },
+    {
+      "confidence": "high",
+      "contractId": "conformance:http-endpoint:PATCH /v1/customers/{pk}/",
+      "dialect": "django",
+      "kind": "http-endpoint",
+      "location": {
+        "line": 8,
+        "path": "store/urls.py"
+      },
+      "name": "PATCH /v1/customers/{pk}/",
+      "packagePath": ".",
+      "producedBy": "http-python@1.8.0",
+      "signature": {
+        "method": "PATCH",
+        "params": [
+          "pk"
+        ],
+        "path": "/v1/customers/{pk}/"
+      },
+      "signatureHash": "sha256:779a474485e78e941035531ee33385479bbfed70dd60e574dea002906b877d3e"
+    },
+    {
+      "confidence": "high",
+      "contractId": "conformance:http-endpoint:POST /v1/customers/",
+      "dialect": "django",
+      "kind": "http-endpoint",
+      "location": {
+        "line": 8,
+        "path": "store/urls.py"
+      },
+      "name": "POST /v1/customers/",
+      "packagePath": ".",
+      "producedBy": "http-python@1.8.0",
+      "signature": {
+        "method": "POST",
+        "params": [],
+        "path": "/v1/customers/"
+      },
+      "signatureHash": "sha256:23f97c16d176c2b452261570bbcc97c4873cda088390e1f6fe3343fe4a670829"
+    },
+    {
+      "confidence": "high",
+      "contractId": "conformance:http-endpoint:POST /v1/customers/{pk}/deactivate/",
+      "dialect": "django",
+      "kind": "http-endpoint",
+      "location": {
+        "line": 11,
+        "path": "store/views.py"
+      },
+      "name": "POST /v1/customers/{pk}/deactivate/",
+      "packagePath": ".",
+      "producedBy": "http-python@1.8.0",
+      "signature": {
+        "method": "POST",
+        "params": [
+          "pk"
+        ],
+        "path": "/v1/customers/{pk}/deactivate/",
+        "statuses": [
+          200
+        ]
+      },
+      "signatureHash": "sha256:a8b498bb43dd4aadf9c9e4ee44ce72ec08d83c4d5133db850368db87a3ab4059"
+    },
+    {
+      "confidence": "high",
+      "contractId": "conformance:http-endpoint:POST /v1/notes/",
+      "dialect": "django",
+      "kind": "http-endpoint",
+      "location": {
+        "line": 10,
+        "path": "store/urls.py"
+      },
+      "name": "POST /v1/notes/",
+      "packagePath": ".",
+      "producedBy": "http-python@1.8.0",
+      "signature": {
+        "method": "POST",
+        "params": [],
+        "path": "/v1/notes/"
+      },
+      "signatureHash": "sha256:c8632c1e3d5cddc83813ea4a6afb228f28edb113b381274dcfe8728576ae0403"
+    },
+    {
+      "confidence": "high",
+      "contractId": "conformance:http-endpoint:POST /v1/ping/",
+      "dialect": "django",
+      "kind": "http-endpoint",
+      "location": {
+        "line": 15,
+        "path": "store/urls.py"
+      },
+      "name": "POST /v1/ping/",
+      "packagePath": ".",
+      "producedBy": "http-python@1.8.0",
+      "signature": {
+        "method": "POST",
+        "params": [],
+        "path": "/v1/ping/",
+        "statuses": [
+          200
+        ]
+      },
+      "signatureHash": "sha256:1088e30a3fbd2c65543cb360ea4e6d374f247562fe97cdf870c5365965286dac"
+    },
+    {
+      "confidence": "high",
+      "contractId": "conformance:http-endpoint:POST /v1/token/",
+      "dialect": "django",
+      "kind": "http-endpoint",
+      "location": {
+        "line": 14,
+        "path": "store/urls.py"
+      },
+      "name": "POST /v1/token/",
+      "packagePath": ".",
+      "producedBy": "http-python@1.8.0",
+      "signature": {
+        "method": "POST",
+        "params": [],
+        "path": "/v1/token/"
+      },
+      "signatureHash": "sha256:94402c3960e73c4dc41ed217eb4450306a2da0cd714a427d4ae797c5efa431df"
+    },
+    {
+      "confidence": "high",
+      "contractId": "conformance:http-endpoint:PUT /v1/customers/{pk}/",
+      "dialect": "django",
+      "kind": "http-endpoint",
+      "location": {
+        "line": 8,
+        "path": "store/urls.py"
+      },
+      "name": "PUT /v1/customers/{pk}/",
+      "packagePath": ".",
+      "producedBy": "http-python@1.8.0",
+      "signature": {
+        "method": "PUT",
+        "params": [
+          "pk"
+        ],
+        "path": "/v1/customers/{pk}/"
+      },
+      "signatureHash": "sha256:fa3002798ad9373759ffdc90c98da63aed0c2f4bba702189a0cb2c67f68badd5"
+    }
+  ]
+}

@@ -1,0 +1,20 @@
+# Code owners are requested for review on every pull request that touches their paths. A pull request
+# needs an approval from a code owner to merge (see the branch rules). The last matching pattern wins.
+# Add maintainers here as they join (see MAINTAINERS.md).
+
+*                       @prostil
+
+# Security-sensitive code and policy
+/src/secrets/           @prostil
+/src/auth/              @prostil
+/src/git/               @prostil
+/src/webhooks/          @prostil
+/SECURITY.md            @prostil
+
+# Build, release and deployment
+/.github/               @prostil
+/Dockerfile             @prostil
+/compose.yaml           @prostil
+
+# Public API contract
+/openapi.json           @prostil

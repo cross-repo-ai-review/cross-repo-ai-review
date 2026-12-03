@@ -1,0 +1,85 @@
+{
+  "exposes": [
+    {
+      "kind": "db-column",
+      "name": "notes.body",
+      "location": {
+        "path": "schema.sql",
+        "line": 4
+      },
+      "signature": {
+        "table": "notes",
+        "type": "text",
+        "nullable": false,
+        "hasDefault": false
+      },
+      "confidence": "high",
+      "dialect": "sqlite",
+      "contractId": "conformance:db-column:notes.body",
+      "signatureHash": "sha256:d62e07cfb1f5c3d6da6c9ecc738a4d980c3eb84e1c794af6b0aa612bc415c8ef",
+      "packagePath": ".",
+      "producedBy": "db-schema@1.0.0"
+    },
+    {
+      "kind": "db-column",
+      "name": "notes.id",
+      "location": {
+        "path": "schema.sql",
+        "line": 3
+      },
+      "signature": {
+        "table": "notes",
+        "type": "integer",
+        "nullable": false,
+        "hasDefault": true,
+        "primaryKey": true
+      },
+      "confidence": "high",
+      "dialect": "sqlite",
+      "contractId": "conformance:db-column:notes.id",
+      "signatureHash": "sha256:ec4ec5262b84b19ce0766a42391f1f3477772a8f631845c4eda902094b19ac61",
+      "packagePath": ".",
+      "producedBy": "db-schema@1.0.0"
+    },
+    {
+      "kind": "db-column",
+      "name": "notes.pinned",
+      "location": {
+        "path": "schema.sql",
+        "line": 5
+      },
+      "signature": {
+        "table": "notes",
+        "type": "integer",
+        "nullable": true,
+        "hasDefault": true
+      },
+      "confidence": "high",
+      "dialect": "sqlite",
+      "contractId": "conformance:db-column:notes.pinned",
+      "signatureHash": "sha256:2583a33213f90ae77da17e3ca465c0315fafd2e1633a6b8977614af648c6f089",
+      "packagePath": ".",
+      "producedBy": "db-schema@1.0.0"
+    },
+    {
+      "kind": "db-table",
+      "name": "notes",
+      "location": {
+        "path": "schema.sql",
+        "line": 2
+      },
+      "signature": {
+        "primaryKey": [
+          "id"
+        ]
+      },
+      "confidence": "high",
+      "dialect": "sqlite",
+      "contractId": "conformance:db-table:notes",
+      "signatureHash": "sha256:c2c8df864ab18bb1ca43e98f0ecb6891f55589565810bfbca176ff20c0d1f35f",
+      "packagePath": ".",
+      "producedBy": "db-schema@1.0.0"
+    }
+  ],
+  "consumes": []
+}

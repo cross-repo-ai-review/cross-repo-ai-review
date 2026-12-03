@@ -1,0 +1,61 @@
+{
+  "exposes": [
+    {
+      "kind": "http-endpoint",
+      "name": "GET /users",
+      "location": {
+        "path": "src/app.ts",
+        "line": 16
+      },
+      "signature": {
+        "method": "GET",
+        "path": "/users",
+        "params": [],
+        "queryParams": [
+          "page"
+        ],
+        "requiredQueryParams": [
+          "page"
+        ]
+      },
+      "confidence": "high",
+      "dialect": "hono",
+      "contractId": "conformance:http-endpoint:GET /users",
+      "signatureHash": "sha256:32192672186487e1c4b608408a50464ce0bfd9aebf89ac2a09f0b0df80d301e2",
+      "packagePath": ".",
+      "producedBy": "http-node@1.14.0"
+    },
+    {
+      "kind": "http-endpoint",
+      "name": "POST /users",
+      "location": {
+        "path": "src/app.ts",
+        "line": 15
+      },
+      "signature": {
+        "method": "POST",
+        "path": "/users",
+        "params": [],
+        "statuses": [
+          201
+        ],
+        "requestFields": [
+          "email",
+          "name",
+          "nickname"
+        ],
+        "requiredRequestFields": [
+          "email",
+          "name"
+        ]
+      },
+      "confidence": "high",
+      "dialect": "hono",
+      "contractId": "conformance:http-endpoint:POST /users",
+      "signatureHash": "sha256:847d4dda62f2fb47ae7705eb6cc1d2e2d930b7f74e31428b88e2a2c86560cb15",
+      "packagePath": ".",
+      "producedBy": "http-node@1.14.0"
+    }
+  ],
+  "consumes": []
+}

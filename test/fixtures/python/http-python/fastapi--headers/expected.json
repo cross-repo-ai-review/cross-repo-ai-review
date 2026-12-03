@@ -1,0 +1,105 @@
+{
+  "exposes": [
+    {
+      "kind": "http-endpoint",
+      "name": "GET /items",
+      "location": {
+        "path": "main.py",
+        "line": 8
+      },
+      "signature": {
+        "method": "GET",
+        "path": "/items",
+        "params": [],
+        "statuses": [
+          200
+        ],
+        "requestHeaders": [
+          "user-agent",
+          "x-token"
+        ]
+      },
+      "confidence": "high",
+      "dialect": "fastapi",
+      "contractId": "conformance:http-endpoint:GET /items",
+      "signatureHash": "sha256:5bca76379f30581d2c912de558e4112bfb133396a81dc990393b1ecfcf2a48de",
+      "packagePath": ".",
+      "producedBy": "http-python@1.8.0"
+    },
+    {
+      "kind": "http-endpoint",
+      "name": "GET /none",
+      "location": {
+        "path": "main.py",
+        "line": 24
+      },
+      "signature": {
+        "method": "GET",
+        "path": "/none",
+        "params": [],
+        "statuses": [
+          200
+        ]
+      },
+      "confidence": "high",
+      "dialect": "fastapi",
+      "contractId": "conformance:http-endpoint:GET /none",
+      "signatureHash": "sha256:2051fb4167fffd02cfc3df544f7d80a0de784c8116ca31b4ca2be993109748b5",
+      "packagePath": ".",
+      "producedBy": "http-python@1.8.0"
+    },
+    {
+      "kind": "http-endpoint",
+      "name": "GET /orders",
+      "location": {
+        "path": "main.py",
+        "line": 13
+      },
+      "signature": {
+        "method": "GET",
+        "path": "/orders",
+        "params": [],
+        "statuses": [
+          200
+        ],
+        "requestHeaders": [
+          "raw",
+          "x-trace-id"
+        ]
+      },
+      "confidence": "high",
+      "dialect": "fastapi",
+      "contractId": "conformance:http-endpoint:GET /orders",
+      "signatureHash": "sha256:3f32ad984f2b4f797d6d81be557e0e8bb6cbf1a9fab1d6cefceba78131fcbbbe",
+      "packagePath": ".",
+      "producedBy": "http-python@1.8.0"
+    },
+    {
+      "kind": "http-endpoint",
+      "name": "GET /raw",
+      "location": {
+        "path": "main.py",
+        "line": 18
+      },
+      "signature": {
+        "method": "GET",
+        "path": "/raw",
+        "params": [],
+        "statuses": [
+          200
+        ],
+        "requestHeaders": [
+          "accept-language",
+          "x-tenant"
+        ]
+      },
+      "confidence": "high",
+      "dialect": "fastapi",
+      "contractId": "conformance:http-endpoint:GET /raw",
+      "signatureHash": "sha256:8f29dc30bef44391b0335ee43dacbf9b20c434c54a5ea22e4903f5dcdf9c70d4",
+      "packagePath": ".",
+      "producedBy": "http-python@1.8.0"
+    }
+  ],
+  "consumes": []
+}

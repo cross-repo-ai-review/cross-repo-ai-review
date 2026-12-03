@@ -1,0 +1,170 @@
+{
+  "consumes": [],
+  "exposes": [
+    {
+      "confidence": "high",
+      "contractId": "conformance:http-endpoint:DELETE /users/{userId}",
+      "dialect": "hono",
+      "kind": "http-endpoint",
+      "location": {
+        "line": 7,
+        "path": "src/users.ts"
+      },
+      "name": "DELETE /users/{userId}",
+      "packagePath": ".",
+      "producedBy": "http-node@1.14.0",
+      "signature": {
+        "method": "DELETE",
+        "params": [
+          "userId"
+        ],
+        "path": "/users/{userId}",
+        "statuses": [
+          204
+        ]
+      },
+      "signatureHash": "sha256:ed07d587d838b8811ea3708fec316511e880ebb876baf1eb1ba0fe3233d307da"
+    },
+    {
+      "confidence": "high",
+      "contractId": "conformance:http-endpoint:GET /health",
+      "dialect": "hono",
+      "kind": "http-endpoint",
+      "location": {
+        "line": 7,
+        "path": "src/app.ts"
+      },
+      "name": "GET /health",
+      "packagePath": ".",
+      "producedBy": "http-node@1.14.0",
+      "signature": {
+        "method": "GET",
+        "params": [],
+        "path": "/health"
+      },
+      "signatureHash": "sha256:032d97039e0aaee1c1542fa2b53975941e1acd291f3929a1d866624ef1c0c25b"
+    },
+    {
+      "confidence": "high",
+      "contractId": "conformance:http-endpoint:GET /hooks/{name}",
+      "dialect": "hono",
+      "kind": "http-endpoint",
+      "location": {
+        "line": 9,
+        "path": "src/app.ts"
+      },
+      "name": "GET /hooks/{name}",
+      "packagePath": ".",
+      "producedBy": "http-node@1.14.0",
+      "signature": {
+        "method": "GET",
+        "params": [
+          "name"
+        ],
+        "path": "/hooks/{name}"
+      },
+      "signatureHash": "sha256:623ca20963d1de0dfd453ccb076a5b765fa41a4bec725535fc5625cc0935a51c"
+    },
+    {
+      "confidence": "high",
+      "contractId": "conformance:http-endpoint:GET /users",
+      "dialect": "hono",
+      "kind": "http-endpoint",
+      "location": {
+        "line": 5,
+        "path": "src/users.ts"
+      },
+      "name": "GET /users",
+      "packagePath": ".",
+      "producedBy": "http-node@1.14.0",
+      "signature": {
+        "method": "GET",
+        "params": [],
+        "path": "/users"
+      },
+      "signatureHash": "sha256:3840e979db626e547e29448ad40731ad8e3fe1aaca03f3fdc02401ceaa8312c3"
+    },
+    {
+      "confidence": "high",
+      "contractId": "conformance:http-endpoint:GET /users/{userId}",
+      "dialect": "hono",
+      "kind": "http-endpoint",
+      "location": {
+        "line": 6,
+        "path": "src/users.ts"
+      },
+      "name": "GET /users/{userId}",
+      "packagePath": ".",
+      "producedBy": "http-node@1.14.0",
+      "signature": {
+        "method": "GET",
+        "params": [
+          "userId"
+        ],
+        "path": "/users/{userId}"
+      },
+      "signatureHash": "sha256:f65f917d881a70c9842c623b74baea83cfda14bf058be2aa0899cd2b38766c98"
+    },
+    {
+      "confidence": "high",
+      "contractId": "conformance:http-endpoint:GET /v1/posts/{id}",
+      "dialect": "hono",
+      "kind": "http-endpoint",
+      "location": {
+        "line": 8,
+        "path": "src/app.ts"
+      },
+      "name": "GET /v1/posts/{id}",
+      "packagePath": ".",
+      "producedBy": "http-node@1.14.0",
+      "signature": {
+        "method": "GET",
+        "params": [
+          "id"
+        ],
+        "path": "/v1/posts/{id}"
+      },
+      "signatureHash": "sha256:73f9bb3a6d944abf4d39b8c93b32c342e49c0eff0587eed1dcaca9b86053d7dd"
+    },
+    {
+      "confidence": "high",
+      "contractId": "conformance:http-endpoint:POST /echo",
+      "dialect": "hono",
+      "kind": "http-endpoint",
+      "location": {
+        "line": 7,
+        "path": "src/app.ts"
+      },
+      "name": "POST /echo",
+      "packagePath": ".",
+      "producedBy": "http-node@1.14.0",
+      "signature": {
+        "method": "POST",
+        "params": [],
+        "path": "/echo"
+      },
+      "signatureHash": "sha256:0a96a74919036921aac8a4a55aebf53caca0db592cf834184e7474b7a25ccbf7"
+    },
+    {
+      "confidence": "high",
+      "contractId": "conformance:http-endpoint:POST /hooks/{name}",
+      "dialect": "hono",
+      "kind": "http-endpoint",
+      "location": {
+        "line": 9,
+        "path": "src/app.ts"
+      },
+      "name": "POST /hooks/{name}",
+      "packagePath": ".",
+      "producedBy": "http-node@1.14.0",
+      "signature": {
+        "method": "POST",
+        "params": [
+          "name"
+        ],
+        "path": "/hooks/{name}"
+      },
+      "signatureHash": "sha256:7f7bb4d67cfeef544244dfae445b6dcf235a15f099badbb3928851c912ec3116"
+    }
+  ]
+}

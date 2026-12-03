@@ -1,0 +1,62 @@
+{
+  "consumes": [],
+  "exposes": [
+    {
+      "confidence": "high",
+      "contractId": "conformance:http-endpoint:ALL /.netlify/functions/legacy",
+      "dialect": "netlify-functions",
+      "kind": "http-endpoint",
+      "location": {
+        "line": 1,
+        "path": "netlify/functions/legacy.js"
+      },
+      "name": "ALL /.netlify/functions/legacy",
+      "packagePath": ".",
+      "producedBy": "http-node@1.14.0",
+      "signature": {
+        "method": "ALL",
+        "params": [],
+        "path": "/.netlify/functions/legacy"
+      },
+      "signatureHash": "sha256:e16fc7638537c88179bc6a9970aa4d0731be30c99684dc0cdaf84136578a3a60"
+    },
+    {
+      "confidence": "high",
+      "contractId": "conformance:http-endpoint:ALL /newsletter",
+      "dialect": "netlify-functions",
+      "kind": "http-endpoint",
+      "location": {
+        "line": 1,
+        "path": "netlify/functions/subscribe.ts"
+      },
+      "name": "ALL /newsletter",
+      "packagePath": ".",
+      "producedBy": "http-node@1.14.0",
+      "signature": {
+        "method": "ALL",
+        "params": [],
+        "path": "/newsletter"
+      },
+      "signatureHash": "sha256:66a9354c175a312cdcfc631a773035f228baf665fcb460625355dff61cf5ba1d"
+    },
+    {
+      "confidence": "high",
+      "contractId": "conformance:http-endpoint:ALL /subscribe",
+      "dialect": "netlify-functions",
+      "kind": "http-endpoint",
+      "location": {
+        "line": 1,
+        "path": "netlify/functions/subscribe.ts"
+      },
+      "name": "ALL /subscribe",
+      "packagePath": ".",
+      "producedBy": "http-node@1.14.0",
+      "signature": {
+        "method": "ALL",
+        "params": [],
+        "path": "/subscribe"
+      },
+      "signatureHash": "sha256:ca7f3b4b3fd17ebd8ba8c1c7f1b2da4fe671b669d535404347c2aa9b6ee1a2ac"
+    }
+  ]
+}

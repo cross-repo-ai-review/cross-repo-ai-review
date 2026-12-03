@@ -1,0 +1,16 @@
+diff --git a/src/Multiselect.vue b/src/Multiselect.vue
+index aa8582b..579f3f3 100644
+--- a/src/Multiselect.vue
++++ b/src/Multiselect.vue
+@@ -376,6 +376,11 @@
+         required: false,
+         default: false,
+       },
++      dropdownTitle: {
++        type: String,
++        required: false,
++        default: undefined,
++      },
+       limit: {
+         type: Number,
+         required: false,

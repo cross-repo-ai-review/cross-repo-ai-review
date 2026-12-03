@@ -1,0 +1,11 @@
+node_modules/
+dist/
+coverage/
+*.log
+.DS_Store
+
+.env
+.env.*
+!.env.example
+# Fixture repos need their own .env files; they hold invented test values, never real config.
+!test/fixtures/**/.env*

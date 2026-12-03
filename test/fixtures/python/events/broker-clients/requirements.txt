@@ -1,0 +1,5 @@
+kafka-python
+pika
+boto3
+celery
+redis

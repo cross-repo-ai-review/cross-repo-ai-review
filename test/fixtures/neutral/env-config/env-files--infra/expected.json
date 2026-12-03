@@ -1,0 +1,704 @@
+{
+  "consumes": [],
+  "exposes": [
+    {
+      "confidence": "high",
+      "contractId": "conformance:env-var:API_KEY",
+      "dialect": "env-files",
+      "kind": "env-var",
+      "location": {
+        "line": 10,
+        "path": "infra/main.tf"
+      },
+      "name": "API_KEY",
+      "packagePath": ".",
+      "producedBy": "env-config@1.1.0",
+      "signature": {
+        "definitions": [
+          {
+            "file": "infra/main.tf",
+            "line": 10,
+            "service": "thumbnailer",
+            "source": "terraform"
+          }
+        ]
+      },
+      "signatureHash": "sha256:e3183e9210eec7c70f15e6718ac0eebef9a61909e5f76b8fff7537117906a51f"
+    },
+    {
+      "confidence": "high",
+      "contractId": "conformance:env-var:API_TOKEN",
+      "dialect": "env-files",
+      "kind": "env-var",
+      "location": {
+        "line": 13,
+        "path": "charts/shop/values.yaml"
+      },
+      "name": "API_TOKEN",
+      "packagePath": ".",
+      "producedBy": "env-config@1.1.0",
+      "signature": {
+        "definitions": [
+          {
+            "file": "charts/shop/values.yaml",
+            "line": 13,
+            "service": "api",
+            "source": "helm"
+          }
+        ]
+      },
+      "signatureHash": "sha256:9aff8988cf0e4bb4db6b9d8475d4eb6af4d224ff0e7f66086c678a12418d7078"
+    },
+    {
+      "confidence": "high",
+      "contractId": "conformance:env-var:BILLING_URL",
+      "dialect": "env-files",
+      "kind": "env-var",
+      "location": {
+        "line": 47,
+        "path": "infra/main.tf"
+      },
+      "name": "BILLING_URL",
+      "packagePath": ".",
+      "producedBy": "env-config@1.1.0",
+      "signature": {
+        "definitions": [
+          {
+            "file": "infra/main.tf",
+            "line": 47,
+            "service": "web",
+            "source": "terraform",
+            "value": "https://billing.internal:8443"
+          }
+        ]
+      },
+      "signatureHash": "sha256:b876b5c4b544c2a2135e4282c858ea8881c29b9d7ca75f10b15162230b1522b6"
+    },
+    {
+      "confidence": "high",
+      "contractId": "conformance:env-var:CART_URL",
+      "dialect": "env-files",
+      "kind": "env-var",
+      "location": {
+        "line": 23,
+        "path": "infra/main.tf"
+      },
+      "name": "CART_URL",
+      "packagePath": ".",
+      "producedBy": "env-config@1.1.0",
+      "signature": {
+        "definitions": [
+          {
+            "file": "infra/main.tf",
+            "line": 23,
+            "service": "checkout",
+            "source": "terraform",
+            "value": "http://cart:3000"
+          }
+        ]
+      },
+      "signatureHash": "sha256:bae0f2348c2b5f3779e114753263a936162f771e2c00f925918003871b0ed8e5"
+    },
+    {
+      "confidence": "high",
+      "contractId": "conformance:env-var:CATALOG_URL",
+      "dialect": "env-files",
+      "kind": "env-var",
+      "location": {
+        "line": 5,
+        "path": "charts/shop/values.yaml"
+      },
+      "name": "CATALOG_URL",
+      "packagePath": ".",
+      "producedBy": "env-config@1.1.0",
+      "signature": {
+        "definitions": [
+          {
+            "file": "charts/shop/values.yaml",
+            "line": 5,
+            "service": "shop",
+            "source": "helm",
+            "value": "http://catalog:3000"
+          },
+          {
+            "file": "k8s/orders.yaml",
+            "line": 20,
+            "service": "orders-api",
+            "source": "kubernetes",
+            "value": "http://catalog.default.svc:3000/api"
+          }
+        ]
+      },
+      "signatureHash": "sha256:98d917a4e20a45fcb1f573fa0d956802c20280f404c4dd04b1411768f0109b6f"
+    },
+    {
+      "confidence": "high",
+      "contractId": "conformance:env-var:DATABASE_PASSWORD",
+      "dialect": "env-files",
+      "kind": "env-var",
+      "location": {
+        "line": 22,
+        "path": "k8s/orders.yaml"
+      },
+      "name": "DATABASE_PASSWORD",
+      "packagePath": ".",
+      "producedBy": "env-config@1.1.0",
+      "signature": {
+        "definitions": [
+          {
+            "file": "k8s/orders.yaml",
+            "line": 22,
+            "service": "orders-api",
+            "source": "kubernetes"
+          }
+        ]
+      },
+      "signatureHash": "sha256:c40ccf980ec67aed6b1b7ec0d9cd5d6b3aa795f37ea0597d60917c69f85057fa"
+    },
+    {
+      "confidence": "high",
+      "contractId": "conformance:env-var:DB_HOST",
+      "dialect": "env-files",
+      "kind": "env-var",
+      "location": {
+        "line": 12,
+        "path": "k8s/orders.yaml"
+      },
+      "name": "DB_HOST",
+      "packagePath": ".",
+      "producedBy": "env-config@1.1.0",
+      "signature": {
+        "definitions": [
+          {
+            "file": "k8s/orders.yaml",
+            "line": 12,
+            "service": "orders-api",
+            "source": "kubernetes",
+            "value": "db.default.svc:5432"
+          }
+        ]
+      },
+      "signatureHash": "sha256:d4037a7edf3ceafdcc80311b16d088de2fec63ae70275bc997132f2cc53ad78a"
+    },
+    {
+      "confidence": "high",
+      "contractId": "conformance:env-var:DB_URL",
+      "dialect": "env-files",
+      "kind": "env-var",
+      "location": {
+        "line": 15,
+        "path": "charts/shop/templates/deployment.yaml"
+      },
+      "name": "DB_URL",
+      "packagePath": ".",
+      "producedBy": "env-config@1.1.0",
+      "signature": {
+        "definitions": [
+          {
+            "file": "charts/shop/templates/deployment.yaml",
+            "line": 15,
+            "service": "shop",
+            "source": "helm"
+          }
+        ]
+      },
+      "signatureHash": "sha256:f9c2c994b5ca349c5260a45bb6faa89da83b91e23160b143b9cc0b44d6dd9fc5"
+    },
+    {
+      "confidence": "high",
+      "contractId": "conformance:env-var:DB_USER",
+      "dialect": "env-files",
+      "kind": "env-var",
+      "location": {
+        "line": 49,
+        "path": "k8s/orders.yaml"
+      },
+      "name": "DB_USER",
+      "packagePath": ".",
+      "producedBy": "env-config@1.1.0",
+      "signature": {
+        "definitions": [
+          {
+            "file": "k8s/orders.yaml",
+            "line": 49,
+            "service": "db",
+            "source": "kubernetes"
+          }
+        ]
+      },
+      "signatureHash": "sha256:911bd434416c925b9e6f0e3d0b0da5cb3dd149c8009733454a793f9115049052"
+    },
+    {
+      "confidence": "high",
+      "contractId": "conformance:env-var:FEATURE_URL",
+      "dialect": "env-files",
+      "kind": "env-var",
+      "location": {
+        "line": 6,
+        "path": "charts/shop/templates/configmap.yaml"
+      },
+      "name": "FEATURE_URL",
+      "packagePath": ".",
+      "producedBy": "env-config@1.1.0",
+      "signature": {
+        "definitions": [
+          {
+            "file": "charts/shop/templates/configmap.yaml",
+            "line": 6,
+            "service": "shop",
+            "source": "helm",
+            "value": "http://features:8000"
+          }
+        ]
+      },
+      "signatureHash": "sha256:c15c8cf6c1dcb2bdcf9d7ba19a38c83ee7c27483f5a05aa93183e1df8d9f0fa9"
+    },
+    {
+      "confidence": "high",
+      "contractId": "conformance:env-var:IMAGES_URL",
+      "dialect": "env-files",
+      "kind": "env-var",
+      "location": {
+        "line": 7,
+        "path": "infra/main.tf"
+      },
+      "name": "IMAGES_URL",
+      "packagePath": ".",
+      "producedBy": "env-config@1.1.0",
+      "signature": {
+        "definitions": [
+          {
+            "file": "infra/main.tf",
+            "line": 7,
+            "service": "thumbnailer",
+            "source": "terraform",
+            "value": "https://images.example.com"
+          }
+        ]
+      },
+      "signatureHash": "sha256:3d765ae6a78f02515feb0f0178a1aa975ba8028b4db12adeb5948724031be35f"
+    },
+    {
+      "confidence": "high",
+      "contractId": "conformance:env-var:INTERPOLATED",
+      "dialect": "env-files",
+      "kind": "env-var",
+      "location": {
+        "line": 12,
+        "path": "infra/main.tf"
+      },
+      "name": "INTERPOLATED",
+      "packagePath": ".",
+      "producedBy": "env-config@1.1.0",
+      "signature": {
+        "definitions": [
+          {
+            "file": "infra/main.tf",
+            "line": 12,
+            "service": "thumbnailer",
+            "source": "terraform"
+          }
+        ]
+      },
+      "signatureHash": "sha256:09ab56e7f0bb3f2359e491f61e83b4fb89a2939d41052ed6250c3be4f81e038b"
+    },
+    {
+      "confidence": "high",
+      "contractId": "conformance:env-var:LOG_LEVEL",
+      "dialect": "env-files",
+      "kind": "env-var",
+      "location": {
+        "line": 6,
+        "path": "charts/shop/values.yaml"
+      },
+      "name": "LOG_LEVEL",
+      "packagePath": ".",
+      "producedBy": "env-config@1.1.0",
+      "signature": {
+        "definitions": [
+          {
+            "file": "charts/shop/values.yaml",
+            "line": 6,
+            "service": "shop",
+            "source": "helm"
+          },
+          {
+            "file": "k8s/orders.yaml",
+            "line": 39,
+            "service": "orders-config",
+            "source": "kubernetes"
+          }
+        ]
+      },
+      "signatureHash": "sha256:4e81ec3868ecbdcd9df07873c8f36a9d476352956c0fc62ce16118994e1bbdbb"
+    },
+    {
+      "confidence": "high",
+      "contractId": "conformance:env-var:MODE",
+      "dialect": "env-files",
+      "kind": "env-var",
+      "location": {
+        "line": 7,
+        "path": "charts/shop/templates/configmap.yaml"
+      },
+      "name": "MODE",
+      "packagePath": ".",
+      "producedBy": "env-config@1.1.0",
+      "signature": {
+        "definitions": [
+          {
+            "file": "charts/shop/templates/configmap.yaml",
+            "line": 7,
+            "service": "shop",
+            "source": "helm"
+          },
+          {
+            "file": "infra/main.tf",
+            "line": 55,
+            "service": "local",
+            "source": "terraform"
+          }
+        ]
+      },
+      "signatureHash": "sha256:8519ef51920f52926aaa52efab31579d04dec458d78537a31e6cd7f388bc7446"
+    },
+    {
+      "confidence": "high",
+      "contractId": "conformance:env-var:ORDERS_URL",
+      "dialect": "env-files",
+      "kind": "env-var",
+      "location": {
+        "line": 11,
+        "path": "charts/shop/values.yaml"
+      },
+      "name": "ORDERS_URL",
+      "packagePath": ".",
+      "producedBy": "env-config@1.1.0",
+      "signature": {
+        "definitions": [
+          {
+            "file": "charts/shop/values.yaml",
+            "line": 11,
+            "service": "api",
+            "source": "helm",
+            "value": "http://orders:4000"
+          }
+        ]
+      },
+      "signatureHash": "sha256:4369dfc97a3a59d7a1cadcada741f89bbcc7ab00a705d37803f0eee8d79ee269"
+    },
+    {
+      "confidence": "high",
+      "contractId": "conformance:env-var:PAYMENTS_URL",
+      "dialect": "env-files",
+      "kind": "env-var",
+      "location": {
+        "line": 27,
+        "path": "k8s/orders.yaml"
+      },
+      "name": "PAYMENTS_URL",
+      "packagePath": ".",
+      "producedBy": "env-config@1.1.0",
+      "signature": {
+        "definitions": [
+          {
+            "file": "k8s/orders.yaml",
+            "line": 27,
+            "service": "orders-api",
+            "source": "kubernetes"
+          },
+          {
+            "file": "k8s/orders.yaml",
+            "line": 38,
+            "service": "orders-config",
+            "source": "kubernetes",
+            "value": "https://pay.example.com/v2"
+          }
+        ]
+      },
+      "signatureHash": "sha256:775bcec9c1a5f8ee7591e9eb92b812f174f4895ccd044121c251f85a98c3bd78"
+    },
+    {
+      "confidence": "high",
+      "contractId": "conformance:env-var:PORT",
+      "dialect": "env-files",
+      "kind": "env-var",
+      "location": {
+        "line": 9,
+        "path": "charts/shop/values.yaml"
+      },
+      "name": "PORT",
+      "packagePath": ".",
+      "producedBy": "env-config@1.1.0",
+      "signature": {
+        "definitions": [
+          {
+            "file": "charts/shop/values.yaml",
+            "line": 9,
+            "service": "api",
+            "source": "helm",
+            "value": "8080"
+          },
+          {
+            "file": "k8s/orders.yaml",
+            "line": 18,
+            "service": "orders-api",
+            "source": "kubernetes",
+            "value": "8080"
+          }
+        ]
+      },
+      "signatureHash": "sha256:417349209b060fb7bd6fabef7921ec19ba6aebeb3dc522b96a7bcaf99c682dbf"
+    },
+    {
+      "confidence": "high",
+      "contractId": "conformance:env-var:QUOTED_URL",
+      "dialect": "env-files",
+      "kind": "env-var",
+      "location": {
+        "line": 11,
+        "path": "infra/main.tf"
+      },
+      "name": "QUOTED_URL",
+      "packagePath": ".",
+      "producedBy": "env-config@1.1.0",
+      "signature": {
+        "definitions": [
+          {
+            "file": "infra/main.tf",
+            "line": 11,
+            "service": "thumbnailer",
+            "source": "terraform",
+            "value": "https://quoted.example.com:8443"
+          }
+        ]
+      },
+      "signatureHash": "sha256:f5536c50da428192c4167ff17bd88c72339695f528dd4351843542b651ff753a"
+    },
+    {
+      "confidence": "high",
+      "contractId": "conformance:env-var:REDIS_URL",
+      "dialect": "env-files",
+      "kind": "env-var",
+      "location": {
+        "line": 55,
+        "path": "infra/main.tf"
+      },
+      "name": "REDIS_URL",
+      "packagePath": ".",
+      "producedBy": "env-config@1.1.0",
+      "signature": {
+        "definitions": [
+          {
+            "file": "infra/main.tf",
+            "line": 55,
+            "service": "local",
+            "source": "terraform",
+            "value": "redis://cache:6379"
+          }
+        ]
+      },
+      "signatureHash": "sha256:97d6ef1da57fe09e9995e021c58e3af25f5b6c005aba3e954a584a50ddfc8188"
+    },
+    {
+      "confidence": "high",
+      "contractId": "conformance:env-var:REGION",
+      "dialect": "env-files",
+      "kind": "env-var",
+      "location": {
+        "line": 13,
+        "path": "charts/shop/templates/deployment.yaml"
+      },
+      "name": "REGION",
+      "packagePath": ".",
+      "producedBy": "env-config@1.1.0",
+      "signature": {
+        "definitions": [
+          {
+            "file": "charts/shop/templates/deployment.yaml",
+            "line": 13,
+            "service": "shop",
+            "source": "helm"
+          },
+          {
+            "file": "infra/main.tf",
+            "line": 27,
+            "service": "checkout",
+            "source": "terraform"
+          }
+        ]
+      },
+      "signatureHash": "sha256:f28d946e0446e1766b87a4855efde365d49b00594b57adf23acbd1f766ce5f95"
+    },
+    {
+      "confidence": "high",
+      "contractId": "conformance:env-var:REPORT_URL",
+      "dialect": "env-files",
+      "kind": "env-var",
+      "location": {
+        "line": 63,
+        "path": "k8s/orders.yaml"
+      },
+      "name": "REPORT_URL",
+      "packagePath": ".",
+      "producedBy": "env-config@1.1.0",
+      "signature": {
+        "definitions": [
+          {
+            "file": "k8s/orders.yaml",
+            "line": 63,
+            "service": "nightly",
+            "source": "kubernetes",
+            "value": "https://reports.internal:9000"
+          }
+        ]
+      },
+      "signatureHash": "sha256:e0e72118c91a30b82988e9fef4aa3e0090eed6c56c2c876fe78b455382e2683d"
+    },
+    {
+      "confidence": "high",
+      "contractId": "conformance:env-var:SEARCH_URL",
+      "dialect": "env-files",
+      "kind": "env-var",
+      "location": {
+        "line": 11,
+        "path": "charts/shop/templates/deployment.yaml"
+      },
+      "name": "SEARCH_URL",
+      "packagePath": ".",
+      "producedBy": "env-config@1.1.0",
+      "signature": {
+        "definitions": [
+          {
+            "file": "charts/shop/templates/deployment.yaml",
+            "line": 11,
+            "service": "shop",
+            "source": "helm",
+            "value": "http://search:9200"
+          }
+        ]
+      },
+      "signatureHash": "sha256:6bbab7efc3f57f3d206d76b7f5cb076cfb95ecf47909fcd08173a5690357e4ff"
+    },
+    {
+      "confidence": "high",
+      "contractId": "conformance:env-var:SECRET_NAME",
+      "dialect": "env-files",
+      "kind": "env-var",
+      "location": {
+        "line": 48,
+        "path": "infra/main.tf"
+      },
+      "name": "SECRET_NAME",
+      "packagePath": ".",
+      "producedBy": "env-config@1.1.0",
+      "signature": {
+        "definitions": [
+          {
+            "file": "infra/main.tf",
+            "line": 48,
+            "service": "web",
+            "source": "terraform"
+          }
+        ]
+      },
+      "signatureHash": "sha256:ca6b27c1d542ecaea13c08138571ccdcf560f2284cbefafa0883bae003cda05b"
+    },
+    {
+      "confidence": "high",
+      "contractId": "conformance:env-var:SESSION_URL",
+      "dialect": "env-files",
+      "kind": "env-var",
+      "location": {
+        "line": 6,
+        "path": "charts/shop/templates/secret.yaml"
+      },
+      "name": "SESSION_URL",
+      "packagePath": ".",
+      "producedBy": "env-config@1.1.0",
+      "signature": {
+        "definitions": [
+          {
+            "file": "charts/shop/templates/secret.yaml",
+            "line": 6,
+            "service": "shop",
+            "source": "helm"
+          }
+        ]
+      },
+      "signatureHash": "sha256:d58aad4801df25dbb91d0d9d4a5d3434fdb7f8f9156e7dde7c4676419c8e6b8a"
+    },
+    {
+      "confidence": "high",
+      "contractId": "conformance:env-var:STAGE",
+      "dialect": "env-files",
+      "kind": "env-var",
+      "location": {
+        "line": 9,
+        "path": "infra/main.tf"
+      },
+      "name": "STAGE",
+      "packagePath": ".",
+      "producedBy": "env-config@1.1.0",
+      "signature": {
+        "definitions": [
+          {
+            "file": "infra/main.tf",
+            "line": 9,
+            "service": "thumbnailer",
+            "source": "terraform"
+          }
+        ]
+      },
+      "signatureHash": "sha256:aecc6aed05fd36bee76c2bb9ec36126260a2e52b913321224850e2bfb041ff39"
+    },
+    {
+      "confidence": "high",
+      "contractId": "conformance:env-var:TABLE_NAME",
+      "dialect": "env-files",
+      "kind": "env-var",
+      "location": {
+        "line": 8,
+        "path": "infra/main.tf"
+      },
+      "name": "TABLE_NAME",
+      "packagePath": ".",
+      "producedBy": "env-config@1.1.0",
+      "signature": {
+        "definitions": [
+          {
+            "file": "infra/main.tf",
+            "line": 8,
+            "service": "thumbnailer",
+            "source": "terraform"
+          }
+        ]
+      },
+      "signatureHash": "sha256:e3dce15f8c8df710460326148725661ec2d1ff6d10e5b59ae83534799877c82a"
+    },
+    {
+      "confidence": "high",
+      "contractId": "conformance:env-var:password",
+      "dialect": "env-files",
+      "kind": "env-var",
+      "location": {
+        "line": 48,
+        "path": "k8s/orders.yaml"
+      },
+      "name": "password",
+      "packagePath": ".",
+      "producedBy": "env-config@1.1.0",
+      "signature": {
+        "definitions": [
+          {
+            "file": "k8s/orders.yaml",
+            "line": 48,
+            "service": "db",
+            "source": "kubernetes"
+          }
+        ]
+      },
+      "signatureHash": "sha256:ce9cac166d67c02e2a5e7be7ee71cfd06be8b1986414be207560411af15100d6"
+    }
+  ]
+}

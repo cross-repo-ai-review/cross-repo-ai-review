@@ -1,0 +1,85 @@
+{
+  "exposes": [
+    {
+      "kind": "db-column",
+      "name": "purchases.buyer",
+      "location": {
+        "path": "migrations/002_alter.sql",
+        "line": 1
+      },
+      "signature": {
+        "table": "purchases",
+        "type": "varchar(100)",
+        "nullable": false,
+        "hasDefault": false
+      },
+      "confidence": "high",
+      "dialect": "mysql",
+      "contractId": "conformance:db-column:purchases.buyer",
+      "signatureHash": "sha256:a9448985f58d8b97c476e3545a38033f16bfa6df826896d9f98f131852033bfb",
+      "packagePath": ".",
+      "producedBy": "db-schema@1.0.0"
+    },
+    {
+      "kind": "db-column",
+      "name": "purchases.id",
+      "location": {
+        "path": "migrations/001_create.sql",
+        "line": 3
+      },
+      "signature": {
+        "table": "purchases",
+        "type": "int unsigned",
+        "nullable": false,
+        "hasDefault": true,
+        "primaryKey": true
+      },
+      "confidence": "high",
+      "dialect": "mysql",
+      "contractId": "conformance:db-column:purchases.id",
+      "signatureHash": "sha256:e52ec952714e3990922d44cc5b6d806cc9834869eef80805cb2a05e8f8055e16",
+      "packagePath": ".",
+      "producedBy": "db-schema@1.0.0"
+    },
+    {
+      "kind": "db-column",
+      "name": "purchases.note",
+      "location": {
+        "path": "migrations/002_alter.sql",
+        "line": 1
+      },
+      "signature": {
+        "table": "purchases",
+        "type": "varchar(500)",
+        "nullable": false,
+        "hasDefault": false
+      },
+      "confidence": "high",
+      "dialect": "mysql",
+      "contractId": "conformance:db-column:purchases.note",
+      "signatureHash": "sha256:259a49c72d16c6bfb7b8650f389a01d285d66d01d18a72b310b8ba5051ada1c4",
+      "packagePath": ".",
+      "producedBy": "db-schema@1.0.0"
+    },
+    {
+      "kind": "db-table",
+      "name": "purchases",
+      "location": {
+        "path": "migrations/001_create.sql",
+        "line": 2
+      },
+      "signature": {
+        "primaryKey": [
+          "id"
+        ]
+      },
+      "confidence": "high",
+      "dialect": "mysql",
+      "contractId": "conformance:db-table:purchases",
+      "signatureHash": "sha256:23969f5dad95394028d8cbe666b764d87135e798778bc1673ac4437ce78a6193",
+      "packagePath": ".",
+      "producedBy": "db-schema@1.0.0"
+    }
+  ],
+  "consumes": []
+}

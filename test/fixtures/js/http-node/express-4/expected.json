@@ -1,0 +1,358 @@
+{
+  "exposes": [
+    {
+      "kind": "http-endpoint",
+      "name": "ALL /admin/reindex",
+      "location": {
+        "path": "src/routes/admin.js",
+        "line": 3
+      },
+      "signature": {
+        "method": "ALL",
+        "path": "/admin/reindex",
+        "params": []
+      },
+      "confidence": "high",
+      "dialect": "express-4",
+      "contractId": "conformance:http-endpoint:ALL /admin/reindex",
+      "signatureHash": "sha256:30d5823d8ee823b7d035025bf3a40a50996a7ab0b152d911592fc9cd544f652d",
+      "packagePath": ".",
+      "producedBy": "http-node@1.14.0"
+    },
+    {
+      "kind": "http-endpoint",
+      "name": "DELETE /api/orders/{orderId}",
+      "location": {
+        "path": "src/app.js",
+        "line": 10
+      },
+      "signature": {
+        "method": "DELETE",
+        "path": "/api/orders/{orderId}",
+        "params": [
+          "orderId"
+        ],
+        "statuses": [
+          204
+        ]
+      },
+      "confidence": "high",
+      "dialect": "express-4",
+      "contractId": "conformance:http-endpoint:DELETE /api/orders/{orderId}",
+      "signatureHash": "sha256:675f6ea807b47302643c1ad743f09cfcc56625e15ba2a76b75817a228cc5f9a4",
+      "packagePath": ".",
+      "producedBy": "http-node@1.14.0"
+    },
+    {
+      "kind": "http-endpoint",
+      "name": "DELETE /api/products/{id}",
+      "location": {
+        "path": "src/routes/products.js",
+        "line": 16
+      },
+      "signature": {
+        "method": "DELETE",
+        "path": "/api/products/{id}",
+        "params": [
+          "id"
+        ],
+        "statuses": [
+          204,
+          401,
+          403
+        ],
+        "requestHeaders": [
+          "authorization",
+          "x-api-key",
+          "x-tenant"
+        ]
+      },
+      "confidence": "high",
+      "dialect": "express-4",
+      "contractId": "conformance:http-endpoint:DELETE /api/products/{id}",
+      "signatureHash": "sha256:ab3a40eb18fbd6963fb97e604f13d5210f06d0e5388536a62ce21468961bb15e",
+      "packagePath": ".",
+      "producedBy": "http-node@1.14.0"
+    },
+    {
+      "kind": "http-endpoint",
+      "name": "GET /api/orders/{orderId}",
+      "location": {
+        "path": "src/app.js",
+        "line": 10
+      },
+      "signature": {
+        "method": "GET",
+        "path": "/api/orders/{orderId}",
+        "params": [
+          "orderId"
+        ]
+      },
+      "confidence": "high",
+      "dialect": "express-4",
+      "contractId": "conformance:http-endpoint:GET /api/orders/{orderId}",
+      "signatureHash": "sha256:f970e9450ce7d3aa38e8e25df3480820e708e210233143b4b416cac96bde3351",
+      "packagePath": ".",
+      "producedBy": "http-node@1.14.0"
+    },
+    {
+      "kind": "http-endpoint",
+      "name": "GET /api/products",
+      "location": {
+        "path": "src/routes/products.js",
+        "line": 6
+      },
+      "signature": {
+        "method": "GET",
+        "path": "/api/products",
+        "params": [],
+        "statuses": [
+          401
+        ],
+        "requestHeaders": [
+          "x-api-key",
+          "x-tenant"
+        ]
+      },
+      "confidence": "high",
+      "dialect": "express-4",
+      "contractId": "conformance:http-endpoint:GET /api/products",
+      "signatureHash": "sha256:ac5448b045aa368cb3baae6c5b96192cdd73a98e2d7d61fcace21e0ad157d96f",
+      "packagePath": ".",
+      "producedBy": "http-node@1.14.0"
+    },
+    {
+      "kind": "http-endpoint",
+      "name": "GET /api/products/{id}",
+      "location": {
+        "path": "src/routes/products.js",
+        "line": 7
+      },
+      "signature": {
+        "method": "GET",
+        "path": "/api/products/{id}",
+        "params": [
+          "id"
+        ],
+        "statuses": [
+          401
+        ],
+        "requestHeaders": [
+          "x-api-key",
+          "x-tenant"
+        ]
+      },
+      "confidence": "high",
+      "dialect": "express-4",
+      "contractId": "conformance:http-endpoint:GET /api/products/{id}",
+      "signatureHash": "sha256:3dbb8df8553ac9de67e45b0ca5dabe94a1179e746080d871b83c2ee7d3173ce1",
+      "packagePath": ".",
+      "producedBy": "http-node@1.14.0"
+    },
+    {
+      "kind": "http-endpoint",
+      "name": "GET /api/products/{id}/summary",
+      "location": {
+        "path": "src/routes/products.js",
+        "line": 39
+      },
+      "signature": {
+        "method": "GET",
+        "path": "/api/products/{id}/summary",
+        "params": [
+          "id"
+        ],
+        "statuses": [
+          401,
+          404
+        ],
+        "requestHeaders": [
+          "x-api-key",
+          "x-tenant"
+        ],
+        "responseFields": [
+          "id",
+          "note",
+          "price",
+          "price.amount",
+          "price.currency",
+          "tags",
+          "tags[].name"
+        ]
+      },
+      "confidence": "high",
+      "dialect": "express-4",
+      "contractId": "conformance:http-endpoint:GET /api/products/{id}/summary",
+      "signatureHash": "sha256:528c6e88f4f1bc3332e613efc3e9e51243ef170013583f485b0b4b05d9cd0333",
+      "packagePath": ".",
+      "producedBy": "http-node@1.14.0"
+    },
+    {
+      "kind": "http-endpoint",
+      "name": "GET /health",
+      "location": {
+        "path": "src/app.js",
+        "line": 6
+      },
+      "signature": {
+        "method": "GET",
+        "path": "/health",
+        "params": []
+      },
+      "confidence": "high",
+      "dialect": "express-4",
+      "contractId": "conformance:http-endpoint:GET /health",
+      "signatureHash": "sha256:032d97039e0aaee1c1542fa2b53975941e1acd291f3929a1d866624ef1c0c25b",
+      "packagePath": ".",
+      "producedBy": "http-node@1.14.0"
+    },
+    {
+      "kind": "http-endpoint",
+      "name": "GET /orphan/{x}",
+      "location": {
+        "path": "src/routes/admin.js",
+        "line": 6
+      },
+      "signature": {
+        "method": "GET",
+        "path": "/orphan/{x}",
+        "params": [
+          "x"
+        ]
+      },
+      "confidence": "possible",
+      "dialect": "express-4",
+      "contractId": "conformance:http-endpoint:GET /orphan/{x}",
+      "signatureHash": "sha256:0e9737caa44208b2715cf8894f9436de69a42105edd077a725d6ef556632e7f7",
+      "packagePath": ".",
+      "producedBy": "http-node@1.14.0"
+    },
+    {
+      "kind": "http-endpoint",
+      "name": "POST /api/products",
+      "location": {
+        "path": "src/routes/products.js",
+        "line": 8
+      },
+      "signature": {
+        "method": "POST",
+        "path": "/api/products",
+        "params": [],
+        "statuses": [
+          201,
+          401
+        ],
+        "requestHeaders": [
+          "x-api-key",
+          "x-tenant"
+        ]
+      },
+      "confidence": "high",
+      "dialect": "express-4",
+      "contractId": "conformance:http-endpoint:POST /api/products",
+      "signatureHash": "sha256:5c288a1b0865e4084c06543dccacb0e3d38aaa9a3a5c94ea136a6d6238106d70",
+      "packagePath": ".",
+      "producedBy": "http-node@1.14.0"
+    },
+    {
+      "kind": "http-endpoint",
+      "name": "POST /api/products/bulk",
+      "location": {
+        "path": "src/routes/products.js",
+        "line": 24
+      },
+      "signature": {
+        "method": "POST",
+        "path": "/api/products/bulk",
+        "params": [],
+        "statuses": [
+          400,
+          401
+        ],
+        "requestHeaders": [
+          "x-api-key",
+          "x-tenant"
+        ],
+        "requestFields": [
+          "lines",
+          "lines[].price",
+          "lines[].qty",
+          "lines[].sku",
+          "note",
+          "owner"
+        ]
+      },
+      "confidence": "high",
+      "dialect": "express-4",
+      "contractId": "conformance:http-endpoint:POST /api/products/bulk",
+      "signatureHash": "sha256:dabbd7f0d738765b3a133b32dec7bde82cac2383a8c20e8ca32896e96f22fe26",
+      "packagePath": ".",
+      "producedBy": "http-node@1.14.0"
+    },
+    {
+      "kind": "http-endpoint",
+      "name": "POST /api/products/draft",
+      "location": {
+        "path": "src/routes/products.js",
+        "line": 43
+      },
+      "signature": {
+        "method": "POST",
+        "path": "/api/products/draft",
+        "params": [],
+        "statuses": [
+          201,
+          401
+        ],
+        "requestHeaders": [
+          "x-api-key",
+          "x-tenant"
+        ],
+        "responseFields": [
+          "draftId"
+        ]
+      },
+      "confidence": "high",
+      "dialect": "express-4",
+      "contractId": "conformance:http-endpoint:POST /api/products/draft",
+      "signatureHash": "sha256:578b173930d1dfeb33116e329e4727335e646a834fa53c3dfdfaa16f9296088a",
+      "packagePath": ".",
+      "producedBy": "http-node@1.14.0"
+    },
+    {
+      "kind": "http-endpoint",
+      "name": "POST /api/products/{id}/reserve",
+      "location": {
+        "path": "src/routes/products.js",
+        "line": 15
+      },
+      "signature": {
+        "method": "POST",
+        "path": "/api/products/{id}/reserve",
+        "params": [
+          "id"
+        ],
+        "statuses": [
+          400,
+          401,
+          404,
+          409
+        ],
+        "requestHeaders": [
+          "x-api-key",
+          "x-tenant"
+        ],
+        "requestFields": [
+          "quantity"
+        ]
+      },
+      "confidence": "high",
+      "dialect": "express-4",
+      "contractId": "conformance:http-endpoint:POST /api/products/{id}/reserve",
+      "signatureHash": "sha256:b91922ef6ef820fc534810e2c125055c0b6447ed66ed5a2d4357dcd78ac46cca",
+      "packagePath": ".",
+      "producedBy": "http-node@1.14.0"
+    }
+  ],
+  "consumes": []
+}

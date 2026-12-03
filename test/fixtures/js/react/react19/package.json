@@ -1,0 +1,1 @@
+{ "name": "design-19", "main": "src/index.tsx", "dependencies": { "react": "19.1.0", "forms-19": "1.0.0" } }

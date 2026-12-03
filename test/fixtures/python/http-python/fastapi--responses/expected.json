@@ -1,0 +1,124 @@
+{
+  "exposes": [
+    {
+      "kind": "http-endpoint",
+      "name": "GET /items",
+      "location": {
+        "path": "main.py",
+        "line": 29
+      },
+      "signature": {
+        "method": "GET",
+        "path": "/items",
+        "params": [],
+        "statuses": [
+          200
+        ],
+        "responseFields": [
+          "[].id",
+          "[].owner",
+          "[].owner.name",
+          "[].tags"
+        ]
+      },
+      "confidence": "high",
+      "dialect": "fastapi",
+      "contractId": "conformance:http-endpoint:GET /items",
+      "signatureHash": "sha256:afaf9ecbb2860941f85d731ef8cfe80e314b5b8aa8c163ac4138cb0a41eadca8",
+      "packagePath": ".",
+      "producedBy": "http-python@1.8.0"
+    },
+    {
+      "kind": "http-endpoint",
+      "name": "GET /items/{item_id}",
+      "location": {
+        "path": "main.py",
+        "line": 24
+      },
+      "signature": {
+        "method": "GET",
+        "path": "/items/{item_id}",
+        "params": [
+          "item_id"
+        ],
+        "statuses": [
+          200
+        ],
+        "responseFields": [
+          "id",
+          "owner",
+          "owner.name",
+          "tags"
+        ]
+      },
+      "confidence": "high",
+      "dialect": "fastapi",
+      "contractId": "conformance:http-endpoint:GET /items/{item_id}",
+      "signatureHash": "sha256:2c4a5d666d4acc126a3da2bd79beb0bd88dcf1462879d239bacdb64ee5bcc24f",
+      "packagePath": ".",
+      "producedBy": "http-python@1.8.0"
+    },
+    {
+      "kind": "http-endpoint",
+      "name": "GET /orders/{order_id}",
+      "location": {
+        "path": "main.py",
+        "line": 39
+      },
+      "signature": {
+        "method": "GET",
+        "path": "/orders/{order_id}",
+        "params": [
+          "order_id"
+        ],
+        "statuses": [
+          200,
+          404
+        ],
+        "responseFields": [
+          "id",
+          "lines",
+          "lines[].sku",
+          "total"
+        ]
+      },
+      "confidence": "high",
+      "dialect": "fastapi",
+      "contractId": "conformance:http-endpoint:GET /orders/{order_id}",
+      "signatureHash": "sha256:b939e91c282d205722f14f13e3ffec957c5995bf9eb047e7d9051bd73a002883",
+      "packagePath": ".",
+      "producedBy": "http-python@1.8.0"
+    },
+    {
+      "kind": "http-endpoint",
+      "name": "GET /typed/{item_id}",
+      "location": {
+        "path": "main.py",
+        "line": 34
+      },
+      "signature": {
+        "method": "GET",
+        "path": "/typed/{item_id}",
+        "params": [
+          "item_id"
+        ],
+        "statuses": [
+          200
+        ],
+        "responseFields": [
+          "id",
+          "owner",
+          "owner.name",
+          "tags"
+        ]
+      },
+      "confidence": "high",
+      "dialect": "fastapi",
+      "contractId": "conformance:http-endpoint:GET /typed/{item_id}",
+      "signatureHash": "sha256:9a9d1549d87ff1dc5147f302fb780462e9fe43e1f6046d046ae2475a6e5702f9",
+      "packagePath": ".",
+      "producedBy": "http-python@1.8.0"
+    }
+  ],
+  "consumes": []
+}

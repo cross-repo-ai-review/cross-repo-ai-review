@@ -1,0 +1,78 @@
+{
+  "exposes": [
+    {
+      "kind": "component",
+      "name": "Input",
+      "location": {
+        "path": "src/index.tsx",
+        "line": 4
+      },
+      "signature": {
+        "component": "function",
+        "props": [
+          {
+            "name": "label",
+            "required": true,
+            "type": "string"
+          }
+        ],
+        "acceptsRef": true
+      },
+      "exposedVia": "package:design-19",
+      "confidence": "high",
+      "dialect": "react19",
+      "contractId": "conformance:component:Input",
+      "signatureHash": "sha256:53e4bfa4ef9e2f97ac6736537da9e5059d8de61dcaf2af073195f0924f989503",
+      "packagePath": ".",
+      "producedBy": "react@1.2.0"
+    },
+    {
+      "kind": "component",
+      "name": "ThemeName",
+      "location": {
+        "path": "src/Theme.tsx",
+        "line": 6
+      },
+      "signature": {
+        "component": "function",
+        "props": []
+      },
+      "exposedVia": "package:design-19",
+      "confidence": "high",
+      "dialect": "react19",
+      "contractId": "conformance:component:ThemeName",
+      "signatureHash": "sha256:24129c1008b8e3aa3fb32730d2d636fb74730e69b8b3d166e601d54b4008f3c3",
+      "packagePath": ".",
+      "producedBy": "react@1.2.0"
+    }
+  ],
+  "consumes": [
+    {
+      "kind": "component",
+      "reference": {
+        "specifier": "forms-19",
+        "name": "FormRow"
+      },
+      "usages": [
+        {
+          "location": {
+            "path": "src/Theme.tsx",
+            "line": 8
+          },
+          "snippet": "return <FormRow ref={null} label={theme} />;",
+          "details": {
+            "props": [
+              "label"
+            ],
+            "passesRef": true
+          }
+        }
+      ],
+      "confidence": "high",
+      "evidence": "jsx-usage",
+      "dialect": "react19",
+      "packagePath": ".",
+      "producedBy": "react@1.2.0"
+    }
+  ]
+}

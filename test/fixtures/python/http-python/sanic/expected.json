@@ -1,0 +1,123 @@
+{
+  "consumes": [],
+  "exposes": [
+    {
+      "confidence": "high",
+      "contractId": "conformance:http-endpoint:GET /basket",
+      "dialect": "sanic",
+      "kind": "http-endpoint",
+      "location": {
+        "line": 33,
+        "path": "app/main.py"
+      },
+      "name": "GET /basket",
+      "packagePath": ".",
+      "producedBy": "http-python@1.8.0",
+      "signature": {
+        "method": "GET",
+        "params": [],
+        "path": "/basket"
+      },
+      "signatureHash": "sha256:f5bfdb3465facf6a59c7a4140f0cde2e41d7fde4aaad8b8951ccb7127ce9b5ca"
+    },
+    {
+      "confidence": "high",
+      "contractId": "conformance:http-endpoint:GET /health",
+      "dialect": "sanic",
+      "kind": "http-endpoint",
+      "location": {
+        "line": 10,
+        "path": "app/main.py"
+      },
+      "name": "GET /health",
+      "packagePath": ".",
+      "producedBy": "http-python@1.8.0",
+      "signature": {
+        "method": "GET",
+        "params": [],
+        "path": "/health"
+      },
+      "signatureHash": "sha256:032d97039e0aaee1c1542fa2b53975941e1acd291f3929a1d866624ef1c0c25b"
+    },
+    {
+      "confidence": "high",
+      "contractId": "conformance:http-endpoint:GET /legacy/ping",
+      "dialect": "sanic",
+      "kind": "http-endpoint",
+      "location": {
+        "line": 20,
+        "path": "app/main.py"
+      },
+      "name": "GET /legacy/ping",
+      "packagePath": ".",
+      "producedBy": "http-python@1.8.0",
+      "signature": {
+        "method": "GET",
+        "params": [],
+        "path": "/legacy/ping"
+      },
+      "signatureHash": "sha256:3f6e703562031152d96669634559df86e94dd1c12e2ca5c7341bae8dcb6bf817"
+    },
+    {
+      "confidence": "high",
+      "contractId": "conformance:http-endpoint:GET /v1/users/{user_id}",
+      "dialect": "sanic",
+      "kind": "http-endpoint",
+      "location": {
+        "line": 15,
+        "path": "app/main.py"
+      },
+      "name": "GET /v1/users/{user_id}",
+      "packagePath": ".",
+      "producedBy": "http-python@1.8.0",
+      "signature": {
+        "method": "GET",
+        "params": [
+          "user_id"
+        ],
+        "path": "/v1/users/{user_id}"
+      },
+      "signatureHash": "sha256:2d3853373838965fc739e1a4048a5fc974682f622ae48a1f7f874b90d87b141f"
+    },
+    {
+      "confidence": "high",
+      "contractId": "conformance:http-endpoint:PATCH /v1/users/{user_id}",
+      "dialect": "sanic",
+      "kind": "http-endpoint",
+      "location": {
+        "line": 15,
+        "path": "app/main.py"
+      },
+      "name": "PATCH /v1/users/{user_id}",
+      "packagePath": ".",
+      "producedBy": "http-python@1.8.0",
+      "signature": {
+        "method": "PATCH",
+        "params": [
+          "user_id"
+        ],
+        "path": "/v1/users/{user_id}"
+      },
+      "signatureHash": "sha256:43f0b053f4dd88e7b889a1ba5cbcd7f215d1006dc7ff37583479b289a226489f"
+    },
+    {
+      "confidence": "high",
+      "contractId": "conformance:http-endpoint:POST /basket",
+      "dialect": "sanic",
+      "kind": "http-endpoint",
+      "location": {
+        "line": 33,
+        "path": "app/main.py"
+      },
+      "name": "POST /basket",
+      "packagePath": ".",
+      "producedBy": "http-python@1.8.0",
+      "signature": {
+        "method": "POST",
+        "params": [],
+        "path": "/basket"
+      },
+      "signatureHash": "sha256:27c3938058975bfb546080afe71437abc2cba0d32f4e0d146ddd6f3ae02a2d88"
+    }
+  ]
+}

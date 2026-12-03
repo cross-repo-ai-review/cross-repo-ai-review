@@ -1,0 +1,234 @@
+{
+  "consumes": [
+    {
+      "confidence": "high",
+      "dialect": "runes",
+      "evidence": "template-usage",
+      "kind": "component",
+      "packagePath": ".",
+      "producedBy": "svelte@1.0.0",
+      "reference": {
+        "name": "Card",
+        "specifier": "@acme/cards"
+      },
+      "usages": [
+        {
+          "details": {
+            "events": [],
+            "props": [
+              "onclose",
+              "open",
+              "title",
+              "value"
+            ],
+            "slots": [
+              "default",
+              "header"
+            ],
+            "spreadsProps": true
+          },
+          "location": {
+            "line": 13,
+            "path": "src/App.svelte"
+          },
+          "snippet": "<Card title=\"Hello\" {open} bind:value onclose={reset} {...extra}>"
+        }
+      ]
+    },
+    {
+      "confidence": "high",
+      "dialect": "runes",
+      "evidence": "template-usage",
+      "kind": "component",
+      "packagePath": ".",
+      "producedBy": "svelte@1.0.0",
+      "reference": {
+        "name": "Panel",
+        "specifier": "@acme/cards"
+      },
+      "usages": [
+        {
+          "details": {
+            "events": [],
+            "exposedUsed": [
+              "clear"
+            ],
+            "props": [],
+            "slots": []
+          },
+          "location": {
+            "line": 19,
+            "path": "src/App.svelte"
+          },
+          "snippet": "<Panel bind:this={panel} />"
+        }
+      ]
+    },
+    {
+      "confidence": "high",
+      "dialect": "runes",
+      "evidence": "template-usage",
+      "kind": "component",
+      "packagePath": ".",
+      "producedBy": "svelte@1.0.0",
+      "reference": {
+        "name": "default",
+        "specifier": "@acme/cards/Legacy.svelte"
+      },
+      "usages": [
+        {
+          "details": {
+            "events": [],
+            "props": [],
+            "slots": []
+          },
+          "location": {
+            "line": 21,
+            "path": "src/App.svelte"
+          },
+          "snippet": "<Legacy />"
+        }
+      ]
+    },
+    {
+      "confidence": "high",
+      "dialect": "runes",
+      "evidence": "template-usage",
+      "kind": "component",
+      "packagePath": ".",
+      "producedBy": "svelte@1.0.0",
+      "reference": {
+        "name": "Badge",
+        "specifier": "@acme/cards/ui"
+      },
+      "usages": [
+        {
+          "details": {
+            "events": [],
+            "props": [
+              "count"
+            ],
+            "slots": []
+          },
+          "location": {
+            "line": 20,
+            "path": "src/App.svelte"
+          },
+          "snippet": "<ui.Badge count={3} />"
+        }
+      ]
+    }
+  ],
+  "exposes": [
+    {
+      "confidence": "possible",
+      "contractId": "conformance:component:Button",
+      "dialect": "runes",
+      "exposedVia": "package:@acme/widgets",
+      "kind": "component",
+      "location": {
+        "line": 12,
+        "path": "src/lib/Button.svelte"
+      },
+      "name": "Button",
+      "packagePath": ".",
+      "producedBy": "svelte@1.0.0",
+      "signature": {
+        "acceptsMoreProps": true,
+        "props": [
+          {
+            "name": "label",
+            "required": true,
+            "type": "string"
+          },
+          {
+            "name": "onpress",
+            "required": false,
+            "type": "(event: MouseEvent) => void"
+          },
+          {
+            "default": "'sm'",
+            "name": "size",
+            "required": false,
+            "type": "'sm' | 'lg'"
+          }
+        ],
+        "slots": [
+          {
+            "name": "default"
+          },
+          {
+            "name": "icon"
+          }
+        ]
+      },
+      "signatureHash": "sha256:35ad537fe0dd775f5ba4f7dcdd7eab7f9cb9acac31994713a34558ce44c3f5c0"
+    },
+    {
+      "confidence": "possible",
+      "contractId": "conformance:component:Dialog",
+      "dialect": "runes",
+      "exposedVia": "package:@acme/widgets",
+      "kind": "component",
+      "location": {
+        "line": 4,
+        "path": "src/lib/Dialog.svelte"
+      },
+      "name": "Dialog",
+      "packagePath": ".",
+      "producedBy": "svelte@1.0.0",
+      "signature": {
+        "exposed": [
+          "show",
+          "version"
+        ],
+        "props": [
+          {
+            "default": "false",
+            "name": "open",
+            "required": false,
+            "type": "boolean"
+          },
+          {
+            "name": "title",
+            "required": true,
+            "type": "string"
+          }
+        ],
+        "slots": [
+          {
+            "name": "header"
+          }
+        ]
+      },
+      "signatureHash": "sha256:00768ddd9e1df629f9f8883aa90ec20831511c09704ab89cf1f612abfac66cba"
+    },
+    {
+      "confidence": "possible",
+      "contractId": "conformance:component:List",
+      "dialect": "runes",
+      "exposedVia": "package:@acme/widgets",
+      "kind": "component",
+      "location": {
+        "line": 2,
+        "path": "src/lib/List.svelte"
+      },
+      "name": "List",
+      "packagePath": ".",
+      "producedBy": "svelte@1.0.0",
+      "signature": {
+        "props": [
+          {
+            "default": "[]",
+            "name": "items",
+            "required": false
+          },
+          {
+            "name": "onselect"
+          }
+        ]
+      },
+      "signatureHash": "sha256:834dc71fadcdaa1601ff497e204be405af1f1ae57e5e221064a0ac77faba8221"
+    }
+  ]
+}

@@ -1,0 +1,1 @@
+{ "name": "@acme/stencil-ui", "main": "src/index.ts", "dependencies": { "@stencil/core": "^4.0.0", "@acme/shared": "1.0.0" } }

@@ -1,0 +1,6 @@
+allowBuilds:
+  esbuild: true
+  mongodb-memory-server: false
+  # An optional native speed-up for BullMQ's serialiser; it falls back to JavaScript without it.
+  msgpackr-extract: false
+  simple-git-hooks: true

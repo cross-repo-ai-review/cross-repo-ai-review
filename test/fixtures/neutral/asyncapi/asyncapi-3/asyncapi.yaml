@@ -1,0 +1,54 @@
+asyncapi: 3.0.0
+info:
+  title: Users
+  version: 1.0.0
+servers:
+  broker:
+    host: broker.example.com:5672
+    protocol: amqp
+channels:
+  userSignedUp:
+    address: user.signedup
+    messages:
+      UserSignedUp:
+        payload:
+          type: object
+          properties:
+            userId:
+              type: string
+            email:
+              type: string
+  orderReceived:
+    address: orders.received
+    messages:
+      OrderReceived:
+        $ref: '#/components/messages/OrderReceived'
+  noAddress:
+    messages:
+      Ping:
+        payload:
+          type: object
+          properties:
+            at:
+              type: string
+operations:
+  sendSignedUp:
+    action: send
+    channel:
+      $ref: '#/channels/userSignedUp'
+  onOrderReceived:
+    action: receive
+    channel:
+      $ref: '#/channels/orderReceived'
+  sendPing:
+    action: send
+    channel:
+      $ref: '#/channels/noAddress'
+components:
+  messages:
+    OrderReceived:
+      payload:
+        type: object
+        properties:
+          orderId:
+            type: string

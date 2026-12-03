@@ -1,0 +1,116 @@
+{
+  "consumes": [
+    {
+      "confidence": "high",
+      "dialect": "single-spa",
+      "evidence": "register-application",
+      "kind": "micro-frontend-app",
+      "packagePath": ".",
+      "producedBy": "micro-frontend-runtime@1.0.0",
+      "reference": {
+        "name": "*",
+        "specifier": "@acme/dashboard"
+      },
+      "usages": [
+        {
+          "details": {
+            "activeWhen": "['/dashboard']",
+            "loader": "system-import",
+            "url": "https://cdn.example.com/acme-dashboard.js"
+          },
+          "location": {
+            "line": 3,
+            "path": "src/acme-root-config.js"
+          },
+          "snippet": "registerApplication({"
+        }
+      ]
+    },
+    {
+      "confidence": "high",
+      "dialect": "single-spa",
+      "evidence": "layout",
+      "kind": "micro-frontend-app",
+      "packagePath": ".",
+      "producedBy": "micro-frontend-runtime@1.0.0",
+      "reference": {
+        "name": "*",
+        "specifier": "@acme/navbar"
+      },
+      "usages": [
+        {
+          "details": {
+            "layout": true,
+            "url": "https://cdn.example.com/acme-navbar.js"
+          },
+          "location": {
+            "line": 2,
+            "path": "src/microfrontend-layout.html"
+          },
+          "snippet": "<nav><application name=\"@acme/navbar\"></application></nav>"
+        }
+      ]
+    },
+    {
+      "confidence": "high",
+      "dialect": "single-spa",
+      "evidence": "register-application",
+      "kind": "micro-frontend-app",
+      "packagePath": ".",
+      "producedBy": "micro-frontend-runtime@1.0.0",
+      "reference": {
+        "name": "*",
+        "specifier": "@acme/settings"
+      },
+      "usages": [
+        {
+          "details": {
+            "activeWhen": "(location) => location.pathname.startsWith('/settings')",
+            "loader": "dynamic-import"
+          },
+          "location": {
+            "line": 8,
+            "path": "src/acme-root-config.js"
+          },
+          "snippet": "registerApplication('@acme/settings', () => import('@acme/settings'), (location) => location.pathname.startsWith('/settings'));"
+        },
+        {
+          "details": {
+            "layout": true
+          },
+          "location": {
+            "line": 4,
+            "path": "src/microfrontend-layout.html"
+          },
+          "snippet": "<application name=\"@acme/settings\"></application>"
+        }
+      ]
+    }
+  ],
+  "exposes": [
+    {
+      "confidence": "high",
+      "contractId": "conformance:micro-frontend-app:@acme/navbar",
+      "dialect": "single-spa",
+      "exposedVia": "single-spa:@acme/navbar",
+      "kind": "micro-frontend-app",
+      "location": {
+        "line": 8,
+        "path": "src/acme-navbar.js"
+      },
+      "name": "@acme/navbar",
+      "packagePath": ".",
+      "producedBy": "micro-frontend-runtime@1.0.0",
+      "signature": {
+        "entry": "src/acme-navbar.js",
+        "framework": "react",
+        "lifecycles": [
+          "bootstrap",
+          "mount",
+          "unmount"
+        ]
+      },
+      "signatureHash": "sha256:9158c02ac13b336c390ee883d262daea94cb7089ba0eb8464e26f5b130573947"
+    }
+  ]
+}

@@ -1,0 +1,11 @@
+diff --git a/app/models.py b/app/models.py
+--- a/app/models.py
++++ b/app/models.py
+@@ -16,6 +16,7 @@
+ class OrderIn(BaseModel):
+     owner_id: int
+     lines: List[Line]
++    currency: str
+     note: Optional[str] = None
+ 
+ 

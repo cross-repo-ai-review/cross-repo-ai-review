@@ -1,0 +1,146 @@
+{
+  "consumes": [],
+  "exposes": [
+    {
+      "confidence": "high",
+      "contractId": "conformance:http-endpoint:ALL /echo",
+      "dialect": "aiohttp",
+      "kind": "http-endpoint",
+      "location": {
+        "line": 29,
+        "path": "app/main.py"
+      },
+      "name": "ALL /echo",
+      "packagePath": ".",
+      "producedBy": "http-python@1.8.0",
+      "signature": {
+        "method": "ALL",
+        "params": [],
+        "path": "/echo"
+      },
+      "signatureHash": "sha256:771f64b7b0500f8fa2a19612c4f13652310a8ed2a1c6d26ea4a76906d27e1634"
+    },
+    {
+      "confidence": "high",
+      "contractId": "conformance:http-endpoint:DELETE /items/{item_id}",
+      "dialect": "aiohttp",
+      "kind": "http-endpoint",
+      "location": {
+        "line": 30,
+        "path": "app/main.py"
+      },
+      "name": "DELETE /items/{item_id}",
+      "packagePath": ".",
+      "producedBy": "http-python@1.8.0",
+      "signature": {
+        "method": "DELETE",
+        "params": [
+          "item_id"
+        ],
+        "path": "/items/{item_id}"
+      },
+      "signatureHash": "sha256:2ec1ff14c88656085eb018e40957bc4a7ddeed6de93fe879e2cc1f10715e45e1"
+    },
+    {
+      "confidence": "high",
+      "contractId": "conformance:http-endpoint:GET /admin/stats",
+      "dialect": "aiohttp",
+      "kind": "http-endpoint",
+      "location": {
+        "line": 25,
+        "path": "app/main.py"
+      },
+      "name": "GET /admin/stats",
+      "packagePath": ".",
+      "producedBy": "http-python@1.8.0",
+      "signature": {
+        "method": "GET",
+        "params": [],
+        "path": "/admin/stats"
+      },
+      "signatureHash": "sha256:1abb6f2946d5877cbc688c0ecf20826cf5f220efb7aeeaa4a4762a5dc82c9e0d"
+    },
+    {
+      "confidence": "high",
+      "contractId": "conformance:http-endpoint:GET /carts/{cart_id}",
+      "dialect": "aiohttp",
+      "kind": "http-endpoint",
+      "location": {
+        "line": 11,
+        "path": "app/main.py"
+      },
+      "name": "GET /carts/{cart_id}",
+      "packagePath": ".",
+      "producedBy": "http-python@1.8.0",
+      "signature": {
+        "method": "GET",
+        "params": [
+          "cart_id"
+        ],
+        "path": "/carts/{cart_id}"
+      },
+      "signatureHash": "sha256:c514371bcc0d7e3c1ad995c075c6f36a038f2550b82c6b9fe2f6ad54336821db"
+    },
+    {
+      "confidence": "high",
+      "contractId": "conformance:http-endpoint:GET /items/{item_id}",
+      "dialect": "aiohttp",
+      "kind": "http-endpoint",
+      "location": {
+        "line": 6,
+        "path": "app/main.py"
+      },
+      "name": "GET /items/{item_id}",
+      "packagePath": ".",
+      "producedBy": "http-python@1.8.0",
+      "signature": {
+        "method": "GET",
+        "params": [
+          "item_id"
+        ],
+        "path": "/items/{item_id}"
+      },
+      "signatureHash": "sha256:ccd9b1c94e67c36e82b7f8f1c75c5e5399c97d7a848aa50a6d5265bbe8c33311"
+    },
+    {
+      "confidence": "high",
+      "contractId": "conformance:http-endpoint:POST /items",
+      "dialect": "aiohttp",
+      "kind": "http-endpoint",
+      "location": {
+        "line": 29,
+        "path": "app/main.py"
+      },
+      "name": "POST /items",
+      "packagePath": ".",
+      "producedBy": "http-python@1.8.0",
+      "signature": {
+        "method": "POST",
+        "params": [],
+        "path": "/items"
+      },
+      "signatureHash": "sha256:45485370e4cb363114aeb020b53abe2fed6787b10648ef9141387799ac0c1757"
+    },
+    {
+      "confidence": "high",
+      "contractId": "conformance:http-endpoint:PUT /carts/{cart_id}",
+      "dialect": "aiohttp",
+      "kind": "http-endpoint",
+      "location": {
+        "line": 11,
+        "path": "app/main.py"
+      },
+      "name": "PUT /carts/{cart_id}",
+      "packagePath": ".",
+      "producedBy": "http-python@1.8.0",
+      "signature": {
+        "method": "PUT",
+        "params": [
+          "cart_id"
+        ],
+        "path": "/carts/{cart_id}"
+      },
+      "signatureHash": "sha256:16f2e4cd4238cbec5b65ff3346498f16e43bddea9b5b8f6382203d9730a34b93"
+    }
+  ]
+}

@@ -1,0 +1,124 @@
+{
+  "ref": "refs/heads/feature/rename-label",
+  "before": "9a8b7c6d5e4f30211203f4e5d6c7b8a998877665",
+  "after": "3f1c2a9d4b7e8a60c5d1f2e3a4b5c6d7e8f90a1b",
+  "repository": {
+    "id": 700100,
+    "node_id": "R_kgDOAKrBhA",
+    "name": "host",
+    "full_name": "acme/host",
+    "private": true,
+    "owner": {
+      "login": "acme",
+      "id": 5001,
+      "node_id": "MDQ6VXNlcjE5001",
+      "avatar_url": "https://avatars.githubusercontent.com/u/5001?v=4",
+      "gravatar_id": "",
+      "url": "https://api.github.com/users/acme",
+      "html_url": "https://github.com/acme",
+      "type": "Organization",
+      "site_admin": false
+    },
+    "html_url": "https://github.com/acme/host",
+    "description": "Shared UI components",
+    "fork": false,
+    "url": "https://api.github.com/repos/acme/host",
+    "created_at": "2025-03-02T09:14:00Z",
+    "updated_at": "2026-11-02T10:01:22Z",
+    "pushed_at": "2026-11-02T10:01:20Z",
+    "git_url": "git://github.com/acme/host.git",
+    "ssh_url": "git@github.com:acme/host.git",
+    "clone_url": "https://github.com/acme/host.git",
+    "size": 412,
+    "stargazers_count": 0,
+    "language": "JavaScript",
+    "has_issues": true,
+    "archived": false,
+    "disabled": false,
+    "open_issues_count": 2,
+    "license": null,
+    "allow_forking": true,
+    "visibility": "private",
+    "forks": 0,
+    "open_issues": 2,
+    "watchers": 0,
+    "default_branch": "main",
+    "custom_properties": {}
+  },
+  "pusher": {
+    "name": "dev-one",
+    "email": "dev-one@users.noreply.github.com"
+  },
+  "organization": {
+    "login": "acme",
+    "id": 5001
+  },
+  "sender": {
+    "login": "dev-one",
+    "id": 1001,
+    "node_id": "MDQ6VXNlcjE1001",
+    "avatar_url": "https://avatars.githubusercontent.com/u/1001?v=4",
+    "gravatar_id": "",
+    "url": "https://api.github.com/users/dev-one",
+    "html_url": "https://github.com/dev-one",
+    "type": "User",
+    "site_admin": false
+  },
+  "installation": {
+    "id": 88001122,
+    "node_id": "MDIzOkludGVncmF0aW9uSW5zdGFsbGF0aW9uODgwMDExMjI="
+  },
+  "created": false,
+  "deleted": false,
+  "forced": false,
+  "base_ref": null,
+  "compare": "https://github.com/acme/host/compare/9a8b7c6d5e4f...3f1c2a9d4b7e",
+  "commits": [
+    {
+      "id": "3f1c2a9d4b7e8a60c5d1f2e3a4b5c6d7e8f90a1b",
+      "tree_id": "5e6f708192a3b4c5d6e7f8091a2b3c4d5e6f7081",
+      "distinct": true,
+      "message": "Merge pull request #7 from acme/feature/rename-label",
+      "timestamp": "2026-11-02T10:01:19+00:00",
+      "url": "https://github.com/acme/host/commit/3f1c2a9d4b7e8a60c5d1f2e3a4b5c6d7e8f90a1b",
+      "author": {
+        "name": "Dev One",
+        "email": "dev-one@users.noreply.github.com",
+        "username": "dev-one"
+      },
+      "committer": {
+        "name": "GitHub",
+        "email": "noreply@github.com",
+        "username": "web-flow"
+      },
+      "added": [],
+      "removed": [],
+      "modified": [
+        "src/ui.jsx"
+      ]
+    }
+  ],
+  "head_commit": {
+    "id": "3f1c2a9d4b7e8a60c5d1f2e3a4b5c6d7e8f90a1b",
+    "tree_id": "5e6f708192a3b4c5d6e7f8091a2b3c4d5e6f7081",
+    "distinct": true,
+    "message": "Merge pull request #7 from acme/feature/rename-label",
+    "timestamp": "2026-11-02T10:01:19+00:00",
+    "url": "https://github.com/acme/host/commit/3f1c2a9d4b7e8a60c5d1f2e3a4b5c6d7e8f90a1b",
+    "author": {
+      "name": "Dev One",
+      "email": "dev-one@users.noreply.github.com",
+      "username": "dev-one"
+    },
+    "committer": {
+      "name": "GitHub",
+      "email": "noreply@github.com",
+      "username": "web-flow"
+    },
+    "added": [],
+    "removed": [],
+    "modified": [
+      "src/ui.jsx"
+    ]
+  }
+}

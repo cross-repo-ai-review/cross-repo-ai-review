@@ -1,0 +1,114 @@
+diff --git a/src/Multiselect.d.ts b/src/Multiselect.d.ts
+index a7a2683..9755eab 100644
+--- a/src/Multiselect.d.ts
++++ b/src/Multiselect.d.ts
+@@ -42,7 +42,7 @@ interface MultiselectProps {
+   options?: any[] | object | Function;
+   searchable?: boolean;
+   valueProp?: string;
+-  trackBy?: string | string[];
++  trackByKey?: string | string[];
+   label?: string;
+   placeholder?: string | null;
+   multipleLabel?: any; // Function
+@@ -112,7 +112,7 @@ declare class Multiselect implements ReturnType<typeof defineComponent> {
+   options: MultiselectProps['options'];
+   searchable: MultiselectProps['searchable'];
+   valueProp: MultiselectProps['valueProp'];
+-  trackBy: MultiselectProps['trackBy'];
++  trackByKey: MultiselectProps['trackByKey'];
+   label: MultiselectProps['label'];
+   placeholder: MultiselectProps['placeholder'];
+   multipleLabel: MultiselectProps['multipleLabel'];
+diff --git a/src/Multiselect.vue b/src/Multiselect.vue
+index aa8582b..778d916 100644
+--- a/src/Multiselect.vue
++++ b/src/Multiselect.vue
+@@ -351,7 +351,7 @@
+         required: false,
+         default: 'label',
+       },
+-      trackBy: {
++      trackByKey: {
+         type: [String, Array],
+         required: false,
+         default: undefined,
+diff --git a/src/composables/useOptions.js b/src/composables/useOptions.js
+index da8b003..a8a3532 100644
+--- a/src/composables/useOptions.js
++++ b/src/composables/useOptions.js
+@@ -9,7 +9,7 @@ import toRef from './../utils/toRef'
+ export default function useOptions (props, context, dep)
+ {
+   const { 
+-    options, mode, trackBy: trackBy_, limit, hideSelected, createTag, createOption: createOption_, label,
++    options, mode, trackByKey: trackBy_, limit, hideSelected, createTag, createOption: createOption_, label,
+     appendNewTag, appendNewOption: appendNewOption_, multipleLabel, object, loading, delay, resolveOnLoad,
+     minChars, filterResults, clearOnSearch, clearOnSelect, valueProp, allowAbsent, groupLabel,
+     canDeselect, max, strict, closeOnSelect, closeOnDeselect, groups: groupped, reverse, infinite,
+@@ -225,13 +225,13 @@ export default function useOptions (props, context, dep)
+ 
+     return [{
+       [valueProp.value]: search.value,
+-      [trackBy.value[0]]: search.value,
++      [trackByKey.value[0]]: search.value,
+       [label.value]: search.value,
+       __CREATE__: true,
+     }]
+   })
+ 
+-  const trackBy = computed(() => {
++  const trackByKey = computed(() => {
+     return trackBy_.value ? (Array.isArray(trackBy_.value) ? trackBy_.value : [trackBy_.value]) : [label.value]
+   })
+ 
+@@ -559,7 +559,7 @@ export default function useOptions (props, context, dep)
+   // no export
+   const getOptionByTrackBy = (val) => {
+     return eo.value.findIndex((o) => {
+-      return trackBy.value.some((track) => {
++      return trackByKey.value.some((track) => {
+         return (parseInt(o[track]) == o[track] ? parseInt(o[track]) : o[track]) === (parseInt(val) == val ? parseInt(val) : val)
+       })
+     })
+@@ -598,7 +598,7 @@ export default function useOptions (props, context, dep)
+ 
+       if (!filter) {
+         filter = (option, query, $this) => {
+-          return trackBy.value.some(track => {
++          return trackByKey.value.some(track => {
+             let target = normalize(localize(option[track]), strict.value);
+ 
+             return searchStart.value
+@@ -629,7 +629,7 @@ export default function useOptions (props, context, dep)
+       uo = Object.keys(uo).map((key) => {
+         let val = uo[key]
+ 
+-        return { [valueProp.value]: key, [trackBy.value[0]]: val, [label.value]: val}
++        return { [valueProp.value]: key, [trackByKey.value[0]]: val, [label.value]: val}
+       })
+     }
+ 
+@@ -637,7 +637,7 @@ export default function useOptions (props, context, dep)
+     /* istanbul ignore else */
+     if (uo && Array.isArray(uo)) {
+       uo = uo.map((val) => {
+-        return typeof val === 'object' ? val : { [valueProp.value]: val, [trackBy.value[0]]: val, [label.value]: val}
++        return typeof val === 'object' ? val : { [valueProp.value]: val, [trackByKey.value[0]]: val, [label.value]: val}
+       })
+     } else {
+       uo = []
+@@ -732,11 +732,11 @@ export default function useOptions (props, context, dep)
+     return mode.value === 'single' ? getOption(val) || (allowAbsent.value ? {
+       [label.value]: val,
+       [valueProp.value]: val,
+-      [trackBy.value[0]]: val,
++      [trackByKey.value[0]]: val,
+     } : {}) : val.filter(v => !!getOption(v) || allowAbsent.value).map(v => getOption(v) || {
+       [label.value]: v,
+       [valueProp.value]: v,
+-      [trackBy.value[0]]: v,
++      [trackByKey.value[0]]: v,
+     })
+   }
+ 

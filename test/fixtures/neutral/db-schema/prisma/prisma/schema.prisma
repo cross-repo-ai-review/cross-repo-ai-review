@@ -1,0 +1,52 @@
+// Prisma schema
+datasource db {
+  provider = "postgresql"
+  url      = env("DATABASE_URL") // not a comment: https://example.com
+}
+
+generator client {
+  provider = "prisma-client-js"
+}
+
+enum Role {
+  USER
+  ADMIN
+}
+
+model User {
+  id        Int      @id @default(autoincrement())
+  email     String   @unique @db.VarChar(255)
+  name      String?
+  role      Role     @default(USER)
+  tags      String[]
+  posts     Post[]
+  profile   Profile?
+  createdAt DateTime @default(now()) @map("created_at")
+  updatedAt DateTime @updatedAt @map("updated_at")
+
+  @@map("users")
+}
+
+model Post {
+  id       Int    @id @default(autoincrement())
+  title    String
+  authorId Int    @map("author_id")
+  author   User   @relation(fields: [authorId], references: [id])
+
+  @@index([authorId])
+}
+
+model Profile {
+  userId Int  @id
+  user   User @relation(fields: [userId], references: [id])
+  bio    String?
+}
+
+model Membership {
+  userId Int
+  teamId Int
+
+  @@id([userId, teamId])
+  @@unique([teamId])
+  @@schema("teams")
+}

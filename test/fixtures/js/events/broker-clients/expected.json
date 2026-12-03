@@ -1,0 +1,328 @@
+{
+  "exposes": [
+    {
+      "kind": "event",
+      "name": "amqp:direct-key",
+      "location": {
+        "path": "src/queues.ts",
+        "line": 13
+      },
+      "signature": {
+        "family": "amqp"
+      },
+      "exposedVia": "event:amqp",
+      "confidence": "high",
+      "dialect": "broker-clients",
+      "contractId": "conformance:event:amqp%3Adirect-key",
+      "signatureHash": "sha256:0111045d1e3810449de1d3dbbeb191f3169f64282ab6ea4189b94701022746b1",
+      "packagePath": ".",
+      "producedBy": "events@1.4.0"
+    },
+    {
+      "kind": "event",
+      "name": "amqp:events",
+      "location": {
+        "path": "src/queues.ts",
+        "line": 14
+      },
+      "signature": {
+        "family": "amqp"
+      },
+      "exposedVia": "event:amqp",
+      "confidence": "high",
+      "dialect": "broker-clients",
+      "contractId": "conformance:event:amqp%3Aevents",
+      "signatureHash": "sha256:b4a306f5693dcd1f4068380d3238f77e2e5ceca490edf1262108f2835dbf4006",
+      "packagePath": ".",
+      "producedBy": "events@1.4.0"
+    },
+    {
+      "kind": "event",
+      "name": "amqp:invoices",
+      "location": {
+        "path": "src/queues.ts",
+        "line": 12
+      },
+      "signature": {
+        "family": "amqp"
+      },
+      "exposedVia": "event:amqp",
+      "confidence": "high",
+      "dialect": "broker-clients",
+      "contractId": "conformance:event:amqp%3Ainvoices",
+      "signatureHash": "sha256:69a575f8090141a6c42b4b00d54ca1018192737067ba5a77a34f8a895c5067eb",
+      "packagePath": ".",
+      "producedBy": "events@1.4.0"
+    },
+    {
+      "kind": "event",
+      "name": "bullmq:emails",
+      "location": {
+        "path": "src/queues.ts",
+        "line": 7
+      },
+      "signature": {
+        "family": "bullmq",
+        "payload": {
+          "fields": [
+            "template",
+            "to"
+          ]
+        }
+      },
+      "exposedVia": "event:bullmq",
+      "confidence": "high",
+      "dialect": "broker-clients",
+      "contractId": "conformance:event:bullmq%3Aemails",
+      "signatureHash": "sha256:89c79eb32d71655b40036125ac81d25eb0dbba1a506470c96d9156c2f6ba935b",
+      "packagePath": ".",
+      "producedBy": "events@1.4.0"
+    },
+    {
+      "kind": "event",
+      "name": "kafka:orders.created",
+      "location": {
+        "path": "src/kafka.ts",
+        "line": 9
+      },
+      "signature": {
+        "family": "kafka",
+        "payload": {
+          "fields": [
+            "currency",
+            "id",
+            "total"
+          ]
+        }
+      },
+      "exposedVia": "event:kafka",
+      "confidence": "high",
+      "dialect": "broker-clients",
+      "contractId": "conformance:event:kafka%3Aorders.created",
+      "signatureHash": "sha256:b2e1dbf58aa6955661b6e9e8d1d9df423b84cc699c374e5276003a538302a1de",
+      "packagePath": ".",
+      "producedBy": "events@1.4.0"
+    },
+    {
+      "kind": "event",
+      "name": "kafka:{env:AUDIT_TOPIC}",
+      "location": {
+        "path": "src/kafka.ts",
+        "line": 10
+      },
+      "signature": {
+        "family": "kafka"
+      },
+      "exposedVia": "event:kafka",
+      "confidence": "high",
+      "dialect": "broker-clients",
+      "contractId": "conformance:event:kafka%3A{env%3AAUDIT_TOPIC}",
+      "signatureHash": "sha256:d3cfa91f460b2d40cfb3e478d788c78b624e43adef63e207d4f5fe86d57aab64",
+      "packagePath": ".",
+      "producedBy": "events@1.4.0"
+    },
+    {
+      "kind": "event",
+      "name": "nats:pricing.updated",
+      "location": {
+        "path": "src/queues.ts",
+        "line": 24
+      },
+      "signature": {
+        "family": "nats"
+      },
+      "exposedVia": "event:nats",
+      "confidence": "high",
+      "dialect": "broker-clients",
+      "contractId": "conformance:event:nats%3Apricing.updated",
+      "signatureHash": "sha256:ce22149f88023aadcd9917cfbcd721227351b4438ecc44970ac85f9f32a5da41",
+      "packagePath": ".",
+      "producedBy": "events@1.4.0"
+    },
+    {
+      "kind": "event",
+      "name": "sns:alerts",
+      "location": {
+        "path": "src/queues.ts",
+        "line": 18
+      },
+      "signature": {
+        "family": "sns"
+      },
+      "exposedVia": "event:sns",
+      "confidence": "high",
+      "dialect": "broker-clients",
+      "contractId": "conformance:event:sns%3Aalerts",
+      "signatureHash": "sha256:69e4aab3980b07c17110063225bbf08f62675c2ff96a7fd622fb1450102502be",
+      "packagePath": ".",
+      "producedBy": "events@1.4.0"
+    },
+    {
+      "kind": "event",
+      "name": "sqs:jobs",
+      "location": {
+        "path": "src/queues.ts",
+        "line": 19
+      },
+      "signature": {
+        "family": "sqs"
+      },
+      "exposedVia": "event:sqs",
+      "confidence": "high",
+      "dialect": "broker-clients",
+      "contractId": "conformance:event:sqs%3Ajobs",
+      "signatureHash": "sha256:236040cb6c068196c696c7a993808cf6deddedff70937a7ddea5d72211a615d8",
+      "packagePath": ".",
+      "producedBy": "events@1.4.0"
+    }
+  ],
+  "consumes": [
+    {
+      "kind": "event",
+      "reference": {
+        "specifier": "amqp",
+        "name": "refunds"
+      },
+      "usages": [
+        {
+          "location": {
+            "path": "src/queues.ts",
+            "line": 15
+          },
+          "snippet": "channel.consume('refunds', () => {})"
+        }
+      ],
+      "confidence": "high",
+      "evidence": "event-subscription",
+      "dialect": "broker-clients",
+      "packagePath": ".",
+      "producedBy": "events@1.4.0"
+    },
+    {
+      "kind": "event",
+      "reference": {
+        "specifier": "bullmq",
+        "name": "thumbnails"
+      },
+      "usages": [
+        {
+          "location": {
+            "path": "src/queues.ts",
+            "line": 9
+          },
+          "snippet": "new Worker('thumbnails', async () => {})"
+        }
+      ],
+      "confidence": "high",
+      "evidence": "event-subscription",
+      "dialect": "broker-clients",
+      "packagePath": ".",
+      "producedBy": "events@1.4.0"
+    },
+    {
+      "kind": "event",
+      "reference": {
+        "specifier": "kafka",
+        "name": "payments.settled"
+      },
+      "usages": [
+        {
+          "location": {
+            "path": "src/kafka.ts",
+            "line": 14
+          },
+          "snippet": "consumer.subscribe({ topic: 'payments.settled', fromBeginning: true })"
+        }
+      ],
+      "confidence": "high",
+      "evidence": "event-subscription",
+      "dialect": "broker-clients",
+      "packagePath": ".",
+      "producedBy": "events@1.4.0"
+    },
+    {
+      "kind": "event",
+      "reference": {
+        "specifier": "kafka",
+        "name": "users.created"
+      },
+      "usages": [
+        {
+          "location": {
+            "path": "src/kafka.ts",
+            "line": 15
+          },
+          "snippet": "consumer.subscribe({ topics: ['users.created', 'users.deleted'] })"
+        }
+      ],
+      "confidence": "high",
+      "evidence": "event-subscription",
+      "dialect": "broker-clients",
+      "packagePath": ".",
+      "producedBy": "events@1.4.0"
+    },
+    {
+      "kind": "event",
+      "reference": {
+        "specifier": "kafka",
+        "name": "users.deleted"
+      },
+      "usages": [
+        {
+          "location": {
+            "path": "src/kafka.ts",
+            "line": 15
+          },
+          "snippet": "consumer.subscribe({ topics: ['users.created', 'users.deleted'] })"
+        }
+      ],
+      "confidence": "high",
+      "evidence": "event-subscription",
+      "dialect": "broker-clients",
+      "packagePath": ".",
+      "producedBy": "events@1.4.0"
+    },
+    {
+      "kind": "event",
+      "reference": {
+        "specifier": "nats",
+        "name": "inventory.low"
+      },
+      "usages": [
+        {
+          "location": {
+            "path": "src/queues.ts",
+            "line": 25
+          },
+          "snippet": "nc.subscribe('inventory.low')"
+        }
+      ],
+      "confidence": "high",
+      "evidence": "event-subscription",
+      "dialect": "broker-clients",
+      "packagePath": ".",
+      "producedBy": "events@1.4.0"
+    },
+    {
+      "kind": "event",
+      "reference": {
+        "specifier": "sqs",
+        "name": "{env:RESULTS_QUEUE_URL}"
+      },
+      "usages": [
+        {
+          "location": {
+            "path": "src/queues.ts",
+            "line": 20
+          },
+          "snippet": "new ReceiveMessageCommand({ QueueUrl: process.env.RESULTS_QUEUE_URL })"
+        }
+      ],
+      "confidence": "high",
+      "evidence": "event-subscription",
+      "dialect": "broker-clients",
+      "packagePath": ".",
+      "producedBy": "events@1.4.0"
+    }
+  ]
+}

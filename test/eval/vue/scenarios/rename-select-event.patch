@@ -1,0 +1,39 @@
+diff --git a/src/Multiselect.d.ts b/src/Multiselect.d.ts
+index a7a2683..ae0cc0f 100644
+--- a/src/Multiselect.d.ts
++++ b/src/Multiselect.d.ts
+@@ -177,7 +177,7 @@ declare class Multiselect implements ReturnType<typeof defineComponent> {
+   $props: MultiselectProps;
+ 
+   $emit(eventName: 'change', value: any, instance: this): this | void;
+-  $emit(eventName: 'select', value: any, option: any, instance:this): this | void;
++  $emit(eventName: 'selected', value: any, option: any, instance:this): this | void;
+   $emit(eventName: 'deselect', value: any, option: any, instance:this): this | void;
+   $emit(eventName: 'search-change', query: string, instance: this): this | void;
+   $emit(eventName: 'tag', option: any, instance: this): this | void;
+diff --git a/src/Multiselect.vue b/src/Multiselect.vue
+index aa8582b..c2bbe8c 100644
+--- a/src/Multiselect.vue
++++ b/src/Multiselect.vue
+@@ -315,7 +315,7 @@
+   export default {
+     name: 'Multiselect',
+     emits: [
+-      'paste', 'open', 'close', 'select', 'deselect', 
++      'paste', 'open', 'close', 'selected', 'deselect', 
+       'input', 'search-change', 'tag', 'option', 'update:modelValue',
+       'change', 'clear', 'keydown', 'keyup', 'max', 'create',
+     ],
+diff --git a/src/composables/useOptions.js b/src/composables/useOptions.js
+index da8b003..2f5f969 100644
+--- a/src/composables/useOptions.js
++++ b/src/composables/useOptions.js
+@@ -272,7 +272,7 @@ export default function useOptions (props, context, dep)
+         break
+     }
+ 
+-    context.emit('select', finalValue(option), option, $this)
++    context.emit('selected', finalValue(option), option, $this)
+   }
+ 
+   const deselect = (option) => {

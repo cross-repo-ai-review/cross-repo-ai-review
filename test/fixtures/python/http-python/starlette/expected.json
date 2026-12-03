@@ -1,0 +1,123 @@
+{
+  "consumes": [],
+  "exposes": [
+    {
+      "confidence": "high",
+      "contractId": "conformance:http-endpoint:DELETE /api/v1/users/{user_id}",
+      "dialect": "starlette",
+      "kind": "http-endpoint",
+      "location": {
+        "line": 22,
+        "path": "app/main.py"
+      },
+      "name": "DELETE /api/v1/users/{user_id}",
+      "packagePath": ".",
+      "producedBy": "http-python@1.8.0",
+      "signature": {
+        "method": "DELETE",
+        "params": [
+          "user_id"
+        ],
+        "path": "/api/v1/users/{user_id}"
+      },
+      "signatureHash": "sha256:786cd190c8ab2cce45f2ecc55e9c1f2f9618cb38aee6ef2ebab05cbc3695b5b8"
+    },
+    {
+      "confidence": "high",
+      "contractId": "conformance:http-endpoint:GET /admin/stats",
+      "dialect": "starlette",
+      "kind": "http-endpoint",
+      "location": {
+        "line": 8,
+        "path": "app/admin.py"
+      },
+      "name": "GET /admin/stats",
+      "packagePath": ".",
+      "producedBy": "http-python@1.8.0",
+      "signature": {
+        "method": "GET",
+        "params": [],
+        "path": "/admin/stats"
+      },
+      "signatureHash": "sha256:1abb6f2946d5877cbc688c0ecf20826cf5f220efb7aeeaa4a4762a5dc82c9e0d"
+    },
+    {
+      "confidence": "high",
+      "contractId": "conformance:http-endpoint:GET /api/v1/users",
+      "dialect": "starlette",
+      "kind": "http-endpoint",
+      "location": {
+        "line": 21,
+        "path": "app/main.py"
+      },
+      "name": "GET /api/v1/users",
+      "packagePath": ".",
+      "producedBy": "http-python@1.8.0",
+      "signature": {
+        "method": "GET",
+        "params": [],
+        "path": "/api/v1/users"
+      },
+      "signatureHash": "sha256:b70a2efe0baa895f50e27ccd87d2b0fb94fd50724a9bdf0afc29c61b1a75d39a"
+    },
+    {
+      "confidence": "high",
+      "contractId": "conformance:http-endpoint:GET /api/v1/users/{user_id}",
+      "dialect": "starlette",
+      "kind": "http-endpoint",
+      "location": {
+        "line": 22,
+        "path": "app/main.py"
+      },
+      "name": "GET /api/v1/users/{user_id}",
+      "packagePath": ".",
+      "producedBy": "http-python@1.8.0",
+      "signature": {
+        "method": "GET",
+        "params": [
+          "user_id"
+        ],
+        "path": "/api/v1/users/{user_id}"
+      },
+      "signatureHash": "sha256:f050da652ffa138190c7f7415c14e860cc9f8b9684d323622d03cff2cca1e26c"
+    },
+    {
+      "confidence": "high",
+      "contractId": "conformance:http-endpoint:GET /health",
+      "dialect": "starlette",
+      "kind": "http-endpoint",
+      "location": {
+        "line": 27,
+        "path": "app/main.py"
+      },
+      "name": "GET /health",
+      "packagePath": ".",
+      "producedBy": "http-python@1.8.0",
+      "signature": {
+        "method": "GET",
+        "params": [],
+        "path": "/health"
+      },
+      "signatureHash": "sha256:032d97039e0aaee1c1542fa2b53975941e1acd291f3929a1d866624ef1c0c25b"
+    },
+    {
+      "confidence": "high",
+      "contractId": "conformance:http-endpoint:POST /api/v1/users",
+      "dialect": "starlette",
+      "kind": "http-endpoint",
+      "location": {
+        "line": 21,
+        "path": "app/main.py"
+      },
+      "name": "POST /api/v1/users",
+      "packagePath": ".",
+      "producedBy": "http-python@1.8.0",
+      "signature": {
+        "method": "POST",
+        "params": [],
+        "path": "/api/v1/users"
+      },
+      "signatureHash": "sha256:0312ee8980975945da19b12f1ecb34a27654f0ff7b28fa45a588517ae648c54f"
+    }
+  ]
+}

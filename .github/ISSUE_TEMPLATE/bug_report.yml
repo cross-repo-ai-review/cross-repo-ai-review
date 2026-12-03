@@ -1,0 +1,61 @@
+name: Bug report
+description: Something does not work as documented
+labels: [bug]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for the report. **Do not paste tokens, API keys or private source code.** For a security problem, use the private report form instead (see the links when you choose a template).
+  - type: textarea
+    id: happened
+    attributes:
+      label: What happened
+      description: What you saw, including any error message or code.
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: What you expected
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: Steps to reproduce
+      description: The shortest steps that show it. A small repo or pull request that triggers it helps most.
+      placeholder: |
+        1.
+        2.
+    validations:
+      required: true
+  - type: input
+    id: version
+    attributes:
+      label: Version or commit
+      placeholder: v0.1.0-alpha.1
+    validations:
+      required: true
+  - type: dropdown
+    id: deployment
+    attributes:
+      label: Deployment
+      options: [Docker Compose, Helm (Kubernetes), From source]
+    validations:
+      required: true
+  - type: dropdown
+    id: model
+    attributes:
+      label: Model provider
+      options:
+        [None (scan only), Local (Ollama, vLLM, LM Studio), Anthropic API, Coding-agent CLI, Other]
+    validations:
+      required: false
+  - type: textarea
+    id: logs
+    attributes:
+      label: Logs
+      description: Relevant hub or worker log lines. Check them for secrets first.
+      render: shell
+    validations:
+      required: false

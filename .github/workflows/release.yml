@@ -1,0 +1,55 @@
+name: Release
+
+# Attaches openapi.json to a GitHub Release when a version tag is pushed, so the UI repository can
+# generate its client from a fixed version: https://github.com/<owner>/<repo>/releases/latest/download/openapi.json
+on:
+  push:
+    tags: ['v*']
+
+permissions:
+  contents: read
+
+jobs:
+  openapi:
+    name: Publish openapi.json
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    permissions:
+      contents: write # create the release and attach the file
+      actions: read # find the CI run of this commit
+    env:
+      TAG: ${{ github.ref_name }}
+      GH_TOKEN: ${{ github.token }}
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7
+        with:
+          fetch-depth: 0
+      - name: Require a tag on main that passed CI
+        run: |
+          git merge-base --is-ancestor "$GITHUB_SHA" origin/main || {
+            echo "::error::$TAG is not on main. Tag a commit that was merged."
+            exit 1
+          }
+          passed=$(gh run list --workflow ci.yml --commit "$GITHUB_SHA" --status success --json databaseId --jq length)
+          [ "$passed" -ge 1 ] || {
+            echo "::error::No successful CI run found for $GITHUB_SHA."
+            exit 1
+          }
+      - uses: pnpm/action-setup@73e46992e05b19abd31f2f3c20e0e7370d762115 # v6
+      - uses: actions/setup-node@949feb2413d6458794dcd2491c4babbbce0c15c1 # v7
+        with:
+          node-version-file: .nvmrc
+          cache: pnpm
+      - run: pnpm install --frozen-lockfile
+      - name: Check the tag, the package version and openapi.json
+        run: pnpm release:check "$TAG"
+      - name: Create the release
+        run: |
+          notes="docs/releases/${TAG#v}.md"
+          if [ -f "$notes" ]; then
+            flags=(--title "$TAG" --notes-file "$notes" --verify-tag)
+          else
+            flags=(--title "$TAG" --generate-notes --verify-tag)
+          fi
+          case "$TAG" in *-*) flags+=(--prerelease) ;; esac
+          gh release create "$TAG" openapi.json "${flags[@]}"

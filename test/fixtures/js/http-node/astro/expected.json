@@ -1,0 +1,62 @@
+{
+  "consumes": [],
+  "exposes": [
+    {
+      "confidence": "high",
+      "contractId": "conformance:http-endpoint:ALL /api/posts",
+      "dialect": "astro",
+      "kind": "http-endpoint",
+      "location": {
+        "line": 2,
+        "path": "src/pages/api/posts.ts"
+      },
+      "name": "ALL /api/posts",
+      "packagePath": ".",
+      "producedBy": "http-node@1.14.0",
+      "signature": {
+        "method": "ALL",
+        "params": [],
+        "path": "/api/posts"
+      },
+      "signatureHash": "sha256:2b533186b4007034fb650831a5065b08faca230788c2a3903baf0ccac9372336"
+    },
+    {
+      "confidence": "high",
+      "contractId": "conformance:http-endpoint:GET /api/search.json",
+      "dialect": "astro",
+      "kind": "http-endpoint",
+      "location": {
+        "line": 2,
+        "path": "src/pages/api/search.json.ts"
+      },
+      "name": "GET /api/search.json",
+      "packagePath": ".",
+      "producedBy": "http-node@1.14.0",
+      "signature": {
+        "method": "GET",
+        "params": [],
+        "path": "/api/search.json"
+      },
+      "signatureHash": "sha256:78de8184a92333e3764d724907225b0f3efb6d0cfeb04164893ac5d6cdee695c"
+    },
+    {
+      "confidence": "high",
+      "contractId": "conformance:http-endpoint:POST /api/posts",
+      "dialect": "astro",
+      "kind": "http-endpoint",
+      "location": {
+        "line": 1,
+        "path": "src/pages/api/posts.ts"
+      },
+      "name": "POST /api/posts",
+      "packagePath": ".",
+      "producedBy": "http-node@1.14.0",
+      "signature": {
+        "method": "POST",
+        "params": [],
+        "path": "/api/posts"
+      },
+      "signatureHash": "sha256:9560282e5353009b7e994ebc3eaaa20772ed60b1b3182aefba4d8f8a79e55ebe"
+    }
+  ]
+}

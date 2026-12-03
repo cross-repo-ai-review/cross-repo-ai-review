@@ -1,0 +1,17 @@
+diff --git a/app/main.py b/app/main.py
+--- a/app/main.py
++++ b/app/main.py
+@@ -9,11 +9,11 @@
+     "/orders",
+     response_model=OrderOut,
+     status_code=201,
+-    responses={409: {"description": "duplicate order"}},
++    responses={422: {"description": "duplicate order"}},
+ )
+ def create_order(order: OrderIn, x_service_key: str = Header()):
+     if order.note == "duplicate":
+-        raise HTTPException(status_code=409, detail="duplicate")
++        raise HTTPException(status_code=422, detail="duplicate")
+     return {"id": 1, "status": "new", "owner": {"name": "ada"}, "total": 10}
+ 
+ 

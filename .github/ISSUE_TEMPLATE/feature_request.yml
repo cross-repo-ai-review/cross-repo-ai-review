@@ -1,0 +1,36 @@
+name: Feature request
+description: Suggest a new contract kind, extractor, provider, integration or improvement
+labels: [enhancement]
+body:
+  - type: textarea
+    id: problem
+    attributes:
+      label: The problem
+      description: What breaks or is missing today? A concrete cross-repo example helps most.
+    validations:
+      required: true
+  - type: textarea
+    id: solution
+    attributes:
+      label: Proposed solution
+    validations:
+      required: true
+  - type: textarea
+    id: alternatives
+    attributes:
+      label: Alternatives considered
+    validations:
+      required: false
+  - type: textarea
+    id: measure
+    attributes:
+      label: How would we know it works?
+      description: For a change meant to find more breaks or fewer false alarms, say how it would be measured (see the benchmark page in the docs).
+    validations:
+      required: false
+  - type: checkboxes
+    id: contribute
+    attributes:
+      label: Are you willing to build it?
+      options:
+        - label: I would like to work on this and open a pull request

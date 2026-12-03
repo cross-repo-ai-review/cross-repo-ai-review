@@ -1,0 +1,1 @@
+{ "name": "@mono/a", "version": "1.0.0", "dependencies": { "ms": "^2.1.0", "@mono/b": "*" }, "devDependencies": { "semver": "^7.6.0" } }

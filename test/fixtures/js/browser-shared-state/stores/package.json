@@ -1,0 +1,1 @@
+{ "name": "shell", "dependencies": { "@reduxjs/toolkit": "2.2.0", "react-redux": "9.1.0", "zustand": "4.5.0", "pinia": "2.1.7", "@ngrx/store": "17.0.0", "@shop/state": "1.0.0" } }

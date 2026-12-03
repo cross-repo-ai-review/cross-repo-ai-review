@@ -1,0 +1,166 @@
+{
+  "$comment": "Python services test set, kept with the code (no clones, so it runs offline). Four small services written for this evaluation: orders-api (FastAPI with Pydantic models), iam-api (Flask), checkout (requests) and reports (httpx). The lists were made by writing the consumers: every HTTP call and every field, header and status the code reads or sends, with the line it is on, were decided before the scanner was run. A scenario is a patch to a provider (scenarios/*.patch) and lists the line a human says breaks, or is at risk. Unlike the JS sets these repos are not independent code, so this measures the shapes (status codes, headers, request and response fields, required fields) and the linking, not how the scanner copes with code it has never seen.",
+  "title": "Python services test set (orders-api, iam-api, checkout, reports)",
+  "thresholds": {
+    "minRecall": 1,
+    "maxFalsePositives": 0,
+    "knownFailingScenarios": []
+  },
+  "repos": {
+    "orders-api": {
+      "dir": "repos/orders-api"
+    },
+    "iam-api": {
+      "dir": "repos/iam-api"
+    },
+    "checkout": {
+      "dir": "repos/checkout"
+    },
+    "reports": {
+      "dir": "repos/reports"
+    }
+  },
+  "importLines": {},
+  "usages": [
+    {
+      "consumer": "checkout",
+      "file": "checkout/clients.py",
+      "line": 12,
+      "provider": "orders-api",
+      "module": "POST /orders",
+      "export": "request and response fields"
+    },
+    {
+      "consumer": "checkout",
+      "file": "checkout/clients.py",
+      "line": 20,
+      "provider": "iam-api",
+      "module": "GET /users/{user_id}",
+      "export": "response fields"
+    },
+    {
+      "consumer": "checkout",
+      "file": "checkout/clients.py",
+      "line": 25,
+      "provider": "iam-api",
+      "module": "POST /auth/verify",
+      "export": "header, body and response fields"
+    },
+    {
+      "consumer": "reports",
+      "file": "reports/orders.py",
+      "line": 10,
+      "provider": "orders-api",
+      "module": "GET /orders/{order_id}",
+      "export": "status and response fields"
+    },
+    {
+      "consumer": "reports",
+      "file": "reports/orders.py",
+      "line": 17,
+      "provider": "orders-api",
+      "module": "GET /orders",
+      "export": "response fields"
+    }
+  ],
+  "scenarios": [
+    {
+      "name": "orders-owner-name-renamed",
+      "repo": "orders-api",
+      "patch": "scenarios/orders-owner-name-renamed.patch",
+      "expect": "breaks",
+      "sites": [
+        {
+          "consumer": "checkout",
+          "file": "checkout/clients.py",
+          "line": 16
+        }
+      ]
+    },
+    {
+      "name": "orders-currency-required",
+      "repo": "orders-api",
+      "patch": "scenarios/orders-currency-required.patch",
+      "expect": "breaks",
+      "sites": [
+        {
+          "consumer": "checkout",
+          "file": "checkout/clients.py",
+          "line": 12
+        }
+      ]
+    },
+    {
+      "name": "orders-optional-additions",
+      "repo": "orders-api",
+      "patch": "scenarios/orders-optional-additions.patch",
+      "expect": "safe",
+      "sites": []
+    },
+    {
+      "name": "orders-service-key-header-renamed",
+      "repo": "orders-api",
+      "patch": "scenarios/orders-service-key-header-renamed.patch",
+      "expect": "breaks",
+      "sites": [
+        {
+          "consumer": "checkout",
+          "file": "checkout/clients.py",
+          "line": 12
+        }
+      ]
+    },
+    {
+      "name": "orders-duplicate-becomes-422",
+      "repo": "orders-api",
+      "patch": "scenarios/orders-duplicate-becomes-422.patch",
+      "expect": "at-risk",
+      "sites": [
+        {
+          "consumer": "checkout",
+          "file": "checkout/clients.py",
+          "line": 13
+        }
+      ]
+    },
+    {
+      "name": "orders-list-total-renamed",
+      "repo": "orders-api",
+      "patch": "scenarios/orders-list-total-renamed.patch",
+      "expect": "breaks",
+      "sites": [
+        {
+          "consumer": "reports",
+          "file": "reports/orders.py",
+          "line": 17
+        }
+      ]
+    },
+    {
+      "name": "iam-fullname-renamed",
+      "repo": "iam-api",
+      "patch": "scenarios/iam-fullname-renamed.patch",
+      "expect": "breaks",
+      "sites": [
+        {
+          "consumer": "checkout",
+          "file": "checkout/clients.py",
+          "line": 21
+        }
+      ]
+    },
+    {
+      "name": "iam-verify-token-header-renamed",
+      "repo": "iam-api",
+      "patch": "scenarios/iam-verify-token-header-renamed.patch",
+      "expect": "breaks",
+      "sites": [
+        {
+          "consumer": "checkout",
+          "file": "checkout/clients.py",
+          "line": 26
+        }
+      ]
+    }
+  ]
+}

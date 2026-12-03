@@ -1,0 +1,85 @@
+{
+  "consumes": [],
+  "exposes": [
+    {
+      "confidence": "high",
+      "contractId": "conformance:http-endpoint:ALL /api/health",
+      "dialect": "nextjs-pages",
+      "kind": "http-endpoint",
+      "location": {
+        "line": 1,
+        "path": "pages/api/health.ts"
+      },
+      "name": "ALL /api/health",
+      "packagePath": ".",
+      "producedBy": "http-node@1.14.0",
+      "signature": {
+        "method": "ALL",
+        "params": [],
+        "path": "/api/health"
+      },
+      "signatureHash": "sha256:61f9dc1f0f7bb993f762f86d7f8fa36262ea1c476a172a5ac68697b7cb2e0d6f"
+    },
+    {
+      "confidence": "high",
+      "contractId": "conformance:http-endpoint:ALL /api/orders",
+      "dialect": "nextjs-pages",
+      "kind": "http-endpoint",
+      "location": {
+        "line": 1,
+        "path": "pages/api/orders/index.ts"
+      },
+      "name": "ALL /api/orders",
+      "packagePath": ".",
+      "producedBy": "http-node@1.14.0",
+      "signature": {
+        "method": "ALL",
+        "params": [],
+        "path": "/api/orders"
+      },
+      "signatureHash": "sha256:537b2873df6cd18b43a41d6b73b2817f61c2a707479922252bf0f25b5efd8322"
+    },
+    {
+      "confidence": "high",
+      "contractId": "conformance:http-endpoint:DELETE /api/orders/{orderId}",
+      "dialect": "nextjs-pages",
+      "kind": "http-endpoint",
+      "location": {
+        "line": 1,
+        "path": "pages/api/orders/[orderId].ts"
+      },
+      "name": "DELETE /api/orders/{orderId}",
+      "packagePath": ".",
+      "producedBy": "http-node@1.14.0",
+      "signature": {
+        "method": "DELETE",
+        "params": [
+          "orderId"
+        ],
+        "path": "/api/orders/{orderId}"
+      },
+      "signatureHash": "sha256:c81d7b63e7b0fcbb0cbf67a38c75fc1282d126e144415999be0f09f227ae75eb"
+    },
+    {
+      "confidence": "high",
+      "contractId": "conformance:http-endpoint:GET /api/orders/{orderId}",
+      "dialect": "nextjs-pages",
+      "kind": "http-endpoint",
+      "location": {
+        "line": 1,
+        "path": "pages/api/orders/[orderId].ts"
+      },
+      "name": "GET /api/orders/{orderId}",
+      "packagePath": ".",
+      "producedBy": "http-node@1.14.0",
+      "signature": {
+        "method": "GET",
+        "params": [
+          "orderId"
+        ],
+        "path": "/api/orders/{orderId}"
+      },
+      "signatureHash": "sha256:f970e9450ce7d3aa38e8e25df3480820e708e210233143b4b416cac96bde3351"
+    }
+  ]
+}

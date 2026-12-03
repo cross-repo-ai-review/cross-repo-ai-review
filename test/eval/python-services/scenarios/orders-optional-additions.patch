@@ -1,0 +1,16 @@
+diff --git a/app/models.py b/app/models.py
+--- a/app/models.py
++++ b/app/models.py
+@@ -17,6 +17,7 @@
+     owner_id: int
+     lines: List[Line]
+     note: Optional[str] = None
++    coupon: Optional[str] = None
+ 
+ 
+ class OrderOut(BaseModel):
+@@ -24,3 +25,4 @@
+     status: str
+     owner: Owner
+     total: int
++    currency: str = "EUR"

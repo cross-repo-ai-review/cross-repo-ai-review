@@ -1,0 +1,1169 @@
+{
+  "exposes": [
+    {
+      "kind": "db-column",
+      "name": "Categories.id",
+      "location": {
+        "path": "src/sequelize.ts",
+        "line": 11
+      },
+      "signature": {
+        "table": "Categories",
+        "type": "integer",
+        "nullable": false,
+        "hasDefault": true,
+        "primaryKey": true
+      },
+      "confidence": "possible",
+      "dialect": "orm-models",
+      "contractId": "conformance:db-column:Categories.id",
+      "signatureHash": "sha256:6e9c06bc55f57bc9dd9325d3e552f0bddfad0c900a24587d09d77f9de87354d4",
+      "packagePath": ".",
+      "producedBy": "db-schema@1.1.0"
+    },
+    {
+      "kind": "db-column",
+      "name": "Categories.label",
+      "location": {
+        "path": "src/sequelize.ts",
+        "line": 11
+      },
+      "signature": {
+        "table": "Categories",
+        "type": "text",
+        "nullable": true,
+        "hasDefault": false
+      },
+      "confidence": "possible",
+      "dialect": "orm-models",
+      "contractId": "conformance:db-column:Categories.label",
+      "signatureHash": "sha256:23a4b56ef23571e0aa996cc6a608a7d5ddd335e9f7d2a7627b37d28197aba787",
+      "packagePath": ".",
+      "producedBy": "db-schema@1.1.0"
+    },
+    {
+      "kind": "db-column",
+      "name": "accounts._id",
+      "location": {
+        "path": "src/mongoose.ts",
+        "line": 9
+      },
+      "signature": {
+        "table": "accounts",
+        "type": "objectid",
+        "nullable": false,
+        "hasDefault": true,
+        "primaryKey": true
+      },
+      "confidence": "possible",
+      "dialect": "orm-models",
+      "contractId": "conformance:db-column:accounts._id",
+      "signatureHash": "sha256:4b2d67501fb28f940d64e6386db10b6eaba05f7ecf07e7477b567a6d75f0111c",
+      "packagePath": ".",
+      "producedBy": "db-schema@1.1.0"
+    },
+    {
+      "kind": "db-column",
+      "name": "accounts.age",
+      "location": {
+        "path": "src/mongoose.ts",
+        "line": 5
+      },
+      "signature": {
+        "table": "accounts",
+        "type": "number",
+        "nullable": true,
+        "hasDefault": false
+      },
+      "confidence": "possible",
+      "dialect": "orm-models",
+      "contractId": "conformance:db-column:accounts.age",
+      "signatureHash": "sha256:6505175fcf68d868dde18eed5bd65a713c7f596b7535cea4e1beb93b5b431410",
+      "packagePath": ".",
+      "producedBy": "db-schema@1.1.0"
+    },
+    {
+      "kind": "db-column",
+      "name": "accounts.email",
+      "location": {
+        "path": "src/mongoose.ts",
+        "line": 4
+      },
+      "signature": {
+        "table": "accounts",
+        "type": "string",
+        "nullable": false,
+        "hasDefault": false,
+        "unique": true
+      },
+      "confidence": "possible",
+      "dialect": "orm-models",
+      "contractId": "conformance:db-column:accounts.email",
+      "signatureHash": "sha256:351af8b505ddae9b096b3e0c27e49027d81dbcd1fd56e05ef8a8c2f4ac53ae28",
+      "packagePath": ".",
+      "producedBy": "db-schema@1.1.0"
+    },
+    {
+      "kind": "db-column",
+      "name": "accounts.prefs",
+      "location": {
+        "path": "src/mongoose.ts",
+        "line": 7
+      },
+      "signature": {
+        "table": "accounts",
+        "type": "unknown",
+        "nullable": true,
+        "hasDefault": false
+      },
+      "confidence": "possible",
+      "dialect": "orm-models",
+      "contractId": "conformance:db-column:accounts.prefs",
+      "signatureHash": "sha256:2c9ed534943f457d1738300e127be1907cd538eebf8b39c8943b07811f7ef337",
+      "packagePath": ".",
+      "producedBy": "db-schema@1.1.0"
+    },
+    {
+      "kind": "db-column",
+      "name": "accounts.tags",
+      "location": {
+        "path": "src/mongoose.ts",
+        "line": 6
+      },
+      "signature": {
+        "table": "accounts",
+        "type": "array",
+        "nullable": true,
+        "hasDefault": false
+      },
+      "confidence": "possible",
+      "dialect": "orm-models",
+      "contractId": "conformance:db-column:accounts.tags",
+      "signatureHash": "sha256:123bcbbdb8af775bc985d1bf2139c20e42c5e2e046a84041134eba922c17c11f",
+      "packagePath": ".",
+      "producedBy": "db-schema@1.1.0"
+    },
+    {
+      "kind": "db-column",
+      "name": "audit_log._id",
+      "location": {
+        "path": "src/mongoose.ts",
+        "line": 10
+      },
+      "signature": {
+        "table": "audit_log",
+        "type": "objectid",
+        "nullable": false,
+        "hasDefault": true,
+        "primaryKey": true
+      },
+      "confidence": "high",
+      "dialect": "orm-models",
+      "contractId": "conformance:db-column:audit_log._id",
+      "signatureHash": "sha256:f5b6339239d95509931dba9e1771b9969417c6cc71753df95b292a1875d5a222",
+      "packagePath": ".",
+      "producedBy": "db-schema@1.1.0"
+    },
+    {
+      "kind": "db-column",
+      "name": "audit_log.line",
+      "location": {
+        "path": "src/mongoose.ts",
+        "line": 10
+      },
+      "signature": {
+        "table": "audit_log",
+        "type": "string",
+        "nullable": true,
+        "hasDefault": false
+      },
+      "confidence": "high",
+      "dialect": "orm-models",
+      "contractId": "conformance:db-column:audit_log.line",
+      "signatureHash": "sha256:92fd99fffa8beac29dc1c182a27e0ba2a3be4fd2a5257b4e312874dad7db1ae1",
+      "packagePath": ".",
+      "producedBy": "db-schema@1.1.0"
+    },
+    {
+      "kind": "db-column",
+      "name": "authors.display_name",
+      "location": {
+        "path": "src/mikro.ts",
+        "line": 8
+      },
+      "signature": {
+        "table": "authors",
+        "type": "string(100)",
+        "nullable": false,
+        "hasDefault": false
+      },
+      "confidence": "high",
+      "dialect": "orm-models",
+      "contractId": "conformance:db-column:authors.display_name",
+      "signatureHash": "sha256:6c742bd67681a539858343f727cc30e70f0162cb737e138f0e578bf38973d792",
+      "packagePath": ".",
+      "producedBy": "db-schema@1.1.0"
+    },
+    {
+      "kind": "db-column",
+      "name": "authors.id",
+      "location": {
+        "path": "src/mikro.ts",
+        "line": 5
+      },
+      "signature": {
+        "table": "authors",
+        "type": "number",
+        "nullable": false,
+        "hasDefault": false,
+        "primaryKey": true
+      },
+      "confidence": "high",
+      "dialect": "orm-models",
+      "contractId": "conformance:db-column:authors.id",
+      "signatureHash": "sha256:7c0baa37beb445ee060b8cf1fe3eddee3cf71d4ea3d91a390423d464fc2ae571",
+      "packagePath": ".",
+      "producedBy": "db-schema@1.1.0"
+    },
+    {
+      "kind": "db-column",
+      "name": "book_entry.author_ref_id",
+      "location": {
+        "path": "src/mikro.ts",
+        "line": 20
+      },
+      "signature": {
+        "table": "book_entry",
+        "type": "reference",
+        "nullable": false,
+        "hasDefault": false,
+        "references": "authors.id"
+      },
+      "confidence": "possible",
+      "dialect": "orm-models",
+      "contractId": "conformance:db-column:book_entry.author_ref_id",
+      "signatureHash": "sha256:49a1906a8083b7f8320b3d832e3d9d7f2b17c8b5c9545558d2ff76bae82cf477",
+      "packagePath": ".",
+      "producedBy": "db-schema@1.1.0"
+    },
+    {
+      "kind": "db-column",
+      "name": "book_entry.id",
+      "location": {
+        "path": "src/mikro.ts",
+        "line": 14
+      },
+      "signature": {
+        "table": "book_entry",
+        "type": "number",
+        "nullable": false,
+        "hasDefault": false,
+        "primaryKey": true
+      },
+      "confidence": "possible",
+      "dialect": "orm-models",
+      "contractId": "conformance:db-column:book_entry.id",
+      "signatureHash": "sha256:6ee714dc8164333a48c28ba1b4af9535ba1fa8c04f6e589e3b062bbbaa922957",
+      "packagePath": ".",
+      "producedBy": "db-schema@1.1.0"
+    },
+    {
+      "kind": "db-column",
+      "name": "book_entry.subtitle",
+      "location": {
+        "path": "src/mikro.ts",
+        "line": 17
+      },
+      "signature": {
+        "table": "book_entry",
+        "type": "string",
+        "nullable": true,
+        "hasDefault": false
+      },
+      "confidence": "possible",
+      "dialect": "orm-models",
+      "contractId": "conformance:db-column:book_entry.subtitle",
+      "signatureHash": "sha256:d9072a13acc8eb5290cec199f35afd42b961349257e3e1b7387857cc05701560",
+      "packagePath": ".",
+      "producedBy": "db-schema@1.1.0"
+    },
+    {
+      "kind": "db-column",
+      "name": "invoices.createdAt",
+      "location": {
+        "path": "src/sequelize.ts",
+        "line": 4
+      },
+      "signature": {
+        "table": "invoices",
+        "type": "date",
+        "nullable": false,
+        "hasDefault": false
+      },
+      "confidence": "high",
+      "dialect": "orm-models",
+      "contractId": "conformance:db-column:invoices.createdAt",
+      "signatureHash": "sha256:9b8c463fafb275ad482f689a36c02691d96ae21b58a1b5898ae756f7bf9ef139",
+      "packagePath": ".",
+      "producedBy": "db-schema@1.1.0"
+    },
+    {
+      "kind": "db-column",
+      "name": "invoices.id",
+      "location": {
+        "path": "src/sequelize.ts",
+        "line": 4
+      },
+      "signature": {
+        "table": "invoices",
+        "type": "integer",
+        "nullable": false,
+        "hasDefault": true,
+        "primaryKey": true
+      },
+      "confidence": "high",
+      "dialect": "orm-models",
+      "contractId": "conformance:db-column:invoices.id",
+      "signatureHash": "sha256:e16f6b11bfeccb66b73e0abc93a4016d5e888ee16ea913133fecdf3fe8539670",
+      "packagePath": ".",
+      "producedBy": "db-schema@1.1.0"
+    },
+    {
+      "kind": "db-column",
+      "name": "invoices.number",
+      "location": {
+        "path": "src/sequelize.ts",
+        "line": 5
+      },
+      "signature": {
+        "table": "invoices",
+        "type": "string(20)",
+        "nullable": false,
+        "hasDefault": false,
+        "unique": true
+      },
+      "confidence": "high",
+      "dialect": "orm-models",
+      "contractId": "conformance:db-column:invoices.number",
+      "signatureHash": "sha256:6af425436d1c4dd46962da0be951d77054ba18153d53947ab740fac18d36c37a",
+      "packagePath": ".",
+      "producedBy": "db-schema@1.1.0"
+    },
+    {
+      "kind": "db-column",
+      "name": "invoices.org_id",
+      "location": {
+        "path": "src/sequelize.ts",
+        "line": 7
+      },
+      "signature": {
+        "table": "invoices",
+        "type": "integer",
+        "nullable": true,
+        "hasDefault": false,
+        "references": "organisations.id"
+      },
+      "confidence": "high",
+      "dialect": "orm-models",
+      "contractId": "conformance:db-column:invoices.org_id",
+      "signatureHash": "sha256:a79c1ea2734aeb6a0238d28debac3db434ea04a11c4b05fad38efb8fd4f44d4a",
+      "packagePath": ".",
+      "producedBy": "db-schema@1.1.0"
+    },
+    {
+      "kind": "db-column",
+      "name": "invoices.total",
+      "location": {
+        "path": "src/sequelize.ts",
+        "line": 6
+      },
+      "signature": {
+        "table": "invoices",
+        "type": "decimal",
+        "nullable": true,
+        "hasDefault": true
+      },
+      "confidence": "high",
+      "dialect": "orm-models",
+      "contractId": "conformance:db-column:invoices.total",
+      "signatureHash": "sha256:6b2519f0b0af9061c6ccb40385c0b969be4c033d64421651586e1735552791fd",
+      "packagePath": ".",
+      "producedBy": "db-schema@1.1.0"
+    },
+    {
+      "kind": "db-column",
+      "name": "invoices.updatedAt",
+      "location": {
+        "path": "src/sequelize.ts",
+        "line": 4
+      },
+      "signature": {
+        "table": "invoices",
+        "type": "date",
+        "nullable": false,
+        "hasDefault": false
+      },
+      "confidence": "high",
+      "dialect": "orm-models",
+      "contractId": "conformance:db-column:invoices.updatedAt",
+      "signatureHash": "sha256:6acd48b4a335c4498fc6ae4738b68000ed21eb03ddfac72e44a219b3256ef706",
+      "packagePath": ".",
+      "producedBy": "db-schema@1.1.0"
+    },
+    {
+      "kind": "db-column",
+      "name": "members.email",
+      "location": {
+        "path": "src/drizzle.ts",
+        "line": 11
+      },
+      "signature": {
+        "table": "members",
+        "type": "text",
+        "nullable": true,
+        "hasDefault": false
+      },
+      "confidence": "high",
+      "dialect": "orm-models",
+      "contractId": "conformance:db-column:members.email",
+      "signatureHash": "sha256:02fedb10dc8a246a8eb66308e8ab794cbbddee9fbd49e3cda441c4cdc6bdea54",
+      "packagePath": ".",
+      "producedBy": "db-schema@1.1.0"
+    },
+    {
+      "kind": "db-column",
+      "name": "members.id",
+      "location": {
+        "path": "src/drizzle.ts",
+        "line": 9
+      },
+      "signature": {
+        "table": "members",
+        "type": "serial",
+        "nullable": false,
+        "hasDefault": true,
+        "primaryKey": true
+      },
+      "confidence": "high",
+      "dialect": "orm-models",
+      "contractId": "conformance:db-column:members.id",
+      "signatureHash": "sha256:7439dd04e4629a073dbc20a90991880de8416b6ce8f9153a8a104226193de9d8",
+      "packagePath": ".",
+      "producedBy": "db-schema@1.1.0"
+    },
+    {
+      "kind": "db-column",
+      "name": "members.joined_at",
+      "location": {
+        "path": "src/drizzle.ts",
+        "line": 12
+      },
+      "signature": {
+        "table": "members",
+        "type": "timestamp",
+        "nullable": false,
+        "hasDefault": true
+      },
+      "confidence": "high",
+      "dialect": "orm-models",
+      "contractId": "conformance:db-column:members.joined_at",
+      "signatureHash": "sha256:d7d00dbf582ad0b519835559c79fe60d6e5451eba763a1df274ca8516ee7b7e4",
+      "packagePath": ".",
+      "producedBy": "db-schema@1.1.0"
+    },
+    {
+      "kind": "db-column",
+      "name": "members.nickname",
+      "location": {
+        "path": "src/drizzle.ts",
+        "line": 13
+      },
+      "signature": {
+        "table": "members",
+        "type": "text",
+        "nullable": true,
+        "hasDefault": false
+      },
+      "confidence": "high",
+      "dialect": "orm-models",
+      "contractId": "conformance:db-column:members.nickname",
+      "signatureHash": "sha256:97a126fe3dffc1db4b9b96e706d97b328e3c6b17ce0028f909161d71039dc5b4",
+      "packagePath": ".",
+      "producedBy": "db-schema@1.1.0"
+    },
+    {
+      "kind": "db-column",
+      "name": "members.team_id",
+      "location": {
+        "path": "src/drizzle.ts",
+        "line": 10
+      },
+      "signature": {
+        "table": "members",
+        "type": "integer",
+        "nullable": false,
+        "hasDefault": false,
+        "references": "teams.id"
+      },
+      "confidence": "high",
+      "dialect": "orm-models",
+      "contractId": "conformance:db-column:members.team_id",
+      "signatureHash": "sha256:eb6899c90d5eb460447867fc4cc5d080fc67469d0d2429804bec2fc26f9c90df",
+      "packagePath": ".",
+      "producedBy": "db-schema@1.1.0"
+    },
+    {
+      "kind": "db-column",
+      "name": "organisations.id",
+      "location": {
+        "path": "src/typeorm.ts",
+        "line": 5
+      },
+      "signature": {
+        "table": "organisations",
+        "type": "number",
+        "nullable": false,
+        "hasDefault": true,
+        "primaryKey": true
+      },
+      "confidence": "high",
+      "dialect": "orm-models",
+      "contractId": "conformance:db-column:organisations.id",
+      "signatureHash": "sha256:3891b72e87d3b7b351d1358c7e0883340ef0080ad860f6eaa16465a5f8540fee",
+      "packagePath": ".",
+      "producedBy": "db-schema@1.1.0"
+    },
+    {
+      "kind": "db-column",
+      "name": "organisations.title",
+      "location": {
+        "path": "src/typeorm.ts",
+        "line": 8
+      },
+      "signature": {
+        "table": "organisations",
+        "type": "varchar(200)",
+        "nullable": false,
+        "hasDefault": false,
+        "unique": true
+      },
+      "confidence": "high",
+      "dialect": "orm-models",
+      "contractId": "conformance:db-column:organisations.title",
+      "signatureHash": "sha256:f392de3df1d40f87c0b8ceb67db337efb79b0786466d209dcdb0c0f2fe0fbcd9",
+      "packagePath": ".",
+      "producedBy": "db-schema@1.1.0"
+    },
+    {
+      "kind": "db-column",
+      "name": "person.first_name",
+      "location": {
+        "path": "src/kysely.ts",
+        "line": 5
+      },
+      "signature": {
+        "table": "person",
+        "type": "string",
+        "nullable": false,
+        "hasDefault": false
+      },
+      "confidence": "high",
+      "dialect": "orm-models",
+      "contractId": "conformance:db-column:person.first_name",
+      "signatureHash": "sha256:146b36d6375c825823ad0782a1649cc79b77c73d8417fbc733e9340cfff4e620",
+      "packagePath": ".",
+      "producedBy": "db-schema@1.1.0"
+    },
+    {
+      "kind": "db-column",
+      "name": "person.id",
+      "location": {
+        "path": "src/kysely.ts",
+        "line": 4
+      },
+      "signature": {
+        "table": "person",
+        "type": "number",
+        "nullable": false,
+        "hasDefault": true
+      },
+      "confidence": "high",
+      "dialect": "orm-models",
+      "contractId": "conformance:db-column:person.id",
+      "signatureHash": "sha256:590aa803e9a0b4fd8502f56ed78762de7cd2f1a38c17bad152296d85ddaddbce",
+      "packagePath": ".",
+      "producedBy": "db-schema@1.1.0"
+    },
+    {
+      "kind": "db-column",
+      "name": "person.last_name",
+      "location": {
+        "path": "src/kysely.ts",
+        "line": 6
+      },
+      "signature": {
+        "table": "person",
+        "type": "string",
+        "nullable": true,
+        "hasDefault": false
+      },
+      "confidence": "high",
+      "dialect": "orm-models",
+      "contractId": "conformance:db-column:person.last_name",
+      "signatureHash": "sha256:97cecf1409c0c7945840035a0fbeff8c3d4bdc76d4d1a26f7071c07cb9752dcf",
+      "packagePath": ".",
+      "producedBy": "db-schema@1.1.0"
+    },
+    {
+      "kind": "db-column",
+      "name": "pet.id",
+      "location": {
+        "path": "src/kysely.ts",
+        "line": 10
+      },
+      "signature": {
+        "table": "pet",
+        "type": "number",
+        "nullable": false,
+        "hasDefault": true
+      },
+      "confidence": "high",
+      "dialect": "orm-models",
+      "contractId": "conformance:db-column:pet.id",
+      "signatureHash": "sha256:1aac00edde50e2a0a367964dd944fcc3b83f239e89929dc4832e0cd8b70b584a",
+      "packagePath": ".",
+      "producedBy": "db-schema@1.1.0"
+    },
+    {
+      "kind": "db-column",
+      "name": "pet.name",
+      "location": {
+        "path": "src/kysely.ts",
+        "line": 10
+      },
+      "signature": {
+        "table": "pet",
+        "type": "string",
+        "nullable": false,
+        "hasDefault": false
+      },
+      "confidence": "high",
+      "dialect": "orm-models",
+      "contractId": "conformance:db-column:pet.name",
+      "signatureHash": "sha256:6edd5bc416d08614aa64cb7e0aa56ddc1c898a1ceb48bf7aaa835c4e783ddd09",
+      "packagePath": ".",
+      "producedBy": "db-schema@1.1.0"
+    },
+    {
+      "kind": "db-column",
+      "name": "pet.owner_id",
+      "location": {
+        "path": "src/kysely.ts",
+        "line": 10
+      },
+      "signature": {
+        "table": "pet",
+        "type": "number",
+        "nullable": false,
+        "hasDefault": false
+      },
+      "confidence": "high",
+      "dialect": "orm-models",
+      "contractId": "conformance:db-column:pet.owner_id",
+      "signatureHash": "sha256:2e5a826d7cc7dcb4d8a1ca74b6281430d0475e403ceab8a0694b1d3c87033e18",
+      "packagePath": ".",
+      "producedBy": "db-schema@1.1.0"
+    },
+    {
+      "kind": "db-column",
+      "name": "teams.id",
+      "location": {
+        "path": "src/drizzle.ts",
+        "line": 4
+      },
+      "signature": {
+        "table": "teams",
+        "type": "serial",
+        "nullable": false,
+        "hasDefault": true,
+        "primaryKey": true
+      },
+      "confidence": "high",
+      "dialect": "orm-models",
+      "contractId": "conformance:db-column:teams.id",
+      "signatureHash": "sha256:6be5dba3f3349e231f009bda47b66cc9c7d8b0e0471a32f1e8cd2f28b485b7f5",
+      "packagePath": ".",
+      "producedBy": "db-schema@1.1.0"
+    },
+    {
+      "kind": "db-column",
+      "name": "teams.name",
+      "location": {
+        "path": "src/drizzle.ts",
+        "line": 5
+      },
+      "signature": {
+        "table": "teams",
+        "type": "varchar(120)",
+        "nullable": false,
+        "hasDefault": false,
+        "unique": true
+      },
+      "confidence": "high",
+      "dialect": "orm-models",
+      "contractId": "conformance:db-column:teams.name",
+      "signatureHash": "sha256:06578e83ddc35f4e54452706f930d607064ac1d48c54a692034f7f7454c85f5b",
+      "packagePath": ".",
+      "producedBy": "db-schema@1.1.0"
+    },
+    {
+      "kind": "db-column",
+      "name": "user_profile.bio",
+      "location": {
+        "path": "src/typeorm.ts",
+        "line": 20
+      },
+      "signature": {
+        "table": "user_profile",
+        "type": "text",
+        "nullable": true,
+        "hasDefault": false
+      },
+      "confidence": "possible",
+      "dialect": "orm-models",
+      "contractId": "conformance:db-column:user_profile.bio",
+      "signatureHash": "sha256:b2e3bd19475609c0ba017194148e342a2dfb6ad4e2948b1200ecb96e158b79bf",
+      "packagePath": ".",
+      "producedBy": "db-schema@1.1.0"
+    },
+    {
+      "kind": "db-column",
+      "name": "user_profile.createdAt",
+      "location": {
+        "path": "src/typeorm.ts",
+        "line": 23
+      },
+      "signature": {
+        "table": "user_profile",
+        "type": "date",
+        "nullable": false,
+        "hasDefault": true
+      },
+      "confidence": "possible",
+      "dialect": "orm-models",
+      "contractId": "conformance:db-column:user_profile.createdAt",
+      "signatureHash": "sha256:e3e3ad392a0e5b42d448241745bbc8d972fce6175dfe31ea4c63fdcaa208bfac",
+      "packagePath": ".",
+      "producedBy": "db-schema@1.1.0"
+    },
+    {
+      "kind": "db-column",
+      "name": "user_profile.full_name",
+      "location": {
+        "path": "src/typeorm.ts",
+        "line": 17
+      },
+      "signature": {
+        "table": "user_profile",
+        "type": "string",
+        "nullable": true,
+        "hasDefault": false
+      },
+      "confidence": "possible",
+      "dialect": "orm-models",
+      "contractId": "conformance:db-column:user_profile.full_name",
+      "signatureHash": "sha256:b21f4c2deb2934243c5adc90f0376e00298d8f3460b0c0f236c56fd1d0d76069",
+      "packagePath": ".",
+      "producedBy": "db-schema@1.1.0"
+    },
+    {
+      "kind": "db-column",
+      "name": "user_profile.id",
+      "location": {
+        "path": "src/typeorm.ts",
+        "line": 14
+      },
+      "signature": {
+        "table": "user_profile",
+        "type": "uuid",
+        "nullable": false,
+        "hasDefault": true,
+        "primaryKey": true
+      },
+      "confidence": "possible",
+      "dialect": "orm-models",
+      "contractId": "conformance:db-column:user_profile.id",
+      "signatureHash": "sha256:3f5c44e5e640aa2b2fc5eca8cec6f7c93ab1f3a883bf5520f1a5152bae430fec",
+      "packagePath": ".",
+      "producedBy": "db-schema@1.1.0"
+    },
+    {
+      "kind": "db-column",
+      "name": "user_profile.org_id",
+      "location": {
+        "path": "src/typeorm.ts",
+        "line": 26
+      },
+      "signature": {
+        "table": "user_profile",
+        "type": "reference",
+        "nullable": false,
+        "hasDefault": false,
+        "references": "organisations.id"
+      },
+      "confidence": "possible",
+      "dialect": "orm-models",
+      "contractId": "conformance:db-column:user_profile.org_id",
+      "signatureHash": "sha256:86527842e4aa4298be4f12cf87a78f849dc0a53718b4d40ca6231fc0166c2dec",
+      "packagePath": ".",
+      "producedBy": "db-schema@1.1.0"
+    },
+    {
+      "kind": "db-column",
+      "name": "widgets.active",
+      "location": {
+        "path": "migrations/20240102_alter.js",
+        "line": 3
+      },
+      "signature": {
+        "table": "widgets",
+        "type": "boolean",
+        "nullable": false,
+        "hasDefault": true
+      },
+      "confidence": "high",
+      "dialect": "orm-models",
+      "contractId": "conformance:db-column:widgets.active",
+      "signatureHash": "sha256:ef404063abebfda008b6ddd60f021eb4d06e75703d1e902dd0e3d96937f28580",
+      "packagePath": ".",
+      "producedBy": "db-schema@1.1.0"
+    },
+    {
+      "kind": "db-column",
+      "name": "widgets.code",
+      "location": {
+        "path": "migrations/20240101_init.js",
+        "line": 5
+      },
+      "signature": {
+        "table": "widgets",
+        "type": "string(40)",
+        "nullable": false,
+        "hasDefault": false,
+        "unique": true
+      },
+      "confidence": "high",
+      "dialect": "orm-models",
+      "contractId": "conformance:db-column:widgets.code",
+      "signatureHash": "sha256:b02b00f568471045f12f09d1c7e27a4405d719faf2a94cd4582fd3d4c24cf8a0",
+      "packagePath": ".",
+      "producedBy": "db-schema@1.1.0"
+    },
+    {
+      "kind": "db-column",
+      "name": "widgets.created_at",
+      "location": {
+        "path": "migrations/20240101_init.js",
+        "line": 7
+      },
+      "signature": {
+        "table": "widgets",
+        "type": "timestamp",
+        "nullable": true,
+        "hasDefault": false
+      },
+      "confidence": "high",
+      "dialect": "orm-models",
+      "contractId": "conformance:db-column:widgets.created_at",
+      "signatureHash": "sha256:e3062d0645c91c7dfe4f006c4faf093824465dd291cd35d82eeeb5170bbb292e",
+      "packagePath": ".",
+      "producedBy": "db-schema@1.1.0"
+    },
+    {
+      "kind": "db-column",
+      "name": "widgets.id",
+      "location": {
+        "path": "migrations/20240101_init.js",
+        "line": 4
+      },
+      "signature": {
+        "table": "widgets",
+        "type": "increments",
+        "nullable": false,
+        "hasDefault": true,
+        "primaryKey": true
+      },
+      "confidence": "high",
+      "dialect": "orm-models",
+      "contractId": "conformance:db-column:widgets.id",
+      "signatureHash": "sha256:bc8d526c4839cce34954699b84caaaecc735ff53557d1b4e3ad2cbf544d729a6",
+      "packagePath": ".",
+      "producedBy": "db-schema@1.1.0"
+    },
+    {
+      "kind": "db-column",
+      "name": "widgets.owner_id",
+      "location": {
+        "path": "migrations/20240101_init.js",
+        "line": 6
+      },
+      "signature": {
+        "table": "widgets",
+        "type": "integer",
+        "nullable": true,
+        "hasDefault": false,
+        "references": "teams.id"
+      },
+      "confidence": "high",
+      "dialect": "orm-models",
+      "contractId": "conformance:db-column:widgets.owner_id",
+      "signatureHash": "sha256:cbd355ce0475a04a1a9e7b762450db4663e18da45694797b68dbe541cd9ecbba",
+      "packagePath": ".",
+      "producedBy": "db-schema@1.1.0"
+    },
+    {
+      "kind": "db-table",
+      "name": "Categories",
+      "location": {
+        "path": "src/sequelize.ts",
+        "line": 11
+      },
+      "signature": {
+        "primaryKey": [
+          "id"
+        ]
+      },
+      "confidence": "possible",
+      "dialect": "orm-models",
+      "contractId": "conformance:db-table:Categories",
+      "signatureHash": "sha256:eb7cd7dc8093c4b06307654ae8b52e63f5232c03bd3c9427b925a54bccd6051a",
+      "packagePath": ".",
+      "producedBy": "db-schema@1.1.0"
+    },
+    {
+      "kind": "db-table",
+      "name": "accounts",
+      "location": {
+        "path": "src/mongoose.ts",
+        "line": 9
+      },
+      "signature": {
+        "primaryKey": [
+          "_id"
+        ]
+      },
+      "confidence": "possible",
+      "dialect": "orm-models",
+      "contractId": "conformance:db-table:accounts",
+      "signatureHash": "sha256:ebe1a6b89bf7b8373a65e05fd1227c8832e7d586cf7a96e7b652dcdf9364fd73",
+      "packagePath": ".",
+      "producedBy": "db-schema@1.1.0"
+    },
+    {
+      "kind": "db-table",
+      "name": "audit_log",
+      "location": {
+        "path": "src/mongoose.ts",
+        "line": 10
+      },
+      "signature": {
+        "primaryKey": [
+          "_id"
+        ]
+      },
+      "confidence": "high",
+      "dialect": "orm-models",
+      "contractId": "conformance:db-table:audit_log",
+      "signatureHash": "sha256:34999cae59a7344dbb5d8d428d034f260dce10d336168441db63c781e064698b",
+      "packagePath": ".",
+      "producedBy": "db-schema@1.1.0"
+    },
+    {
+      "kind": "db-table",
+      "name": "authors",
+      "location": {
+        "path": "src/mikro.ts",
+        "line": 3
+      },
+      "signature": {
+        "primaryKey": [
+          "id"
+        ]
+      },
+      "confidence": "high",
+      "dialect": "orm-models",
+      "contractId": "conformance:db-table:authors",
+      "signatureHash": "sha256:1f8332263943a1d9c3a1b3d0df7a49b89ceaf822281ab7e9f082f92f6fbdfad3",
+      "packagePath": ".",
+      "producedBy": "db-schema@1.1.0"
+    },
+    {
+      "kind": "db-table",
+      "name": "book_entry",
+      "location": {
+        "path": "src/mikro.ts",
+        "line": 12
+      },
+      "signature": {
+        "primaryKey": [
+          "id"
+        ]
+      },
+      "confidence": "possible",
+      "dialect": "orm-models",
+      "contractId": "conformance:db-table:book_entry",
+      "signatureHash": "sha256:31b0692fbae45e5a79bc0a31df7d89f3ec3f6984885dd3614408914ac884a2e0",
+      "packagePath": ".",
+      "producedBy": "db-schema@1.1.0"
+    },
+    {
+      "kind": "db-table",
+      "name": "invoices",
+      "location": {
+        "path": "src/sequelize.ts",
+        "line": 4
+      },
+      "signature": {
+        "primaryKey": [
+          "id"
+        ]
+      },
+      "confidence": "high",
+      "dialect": "orm-models",
+      "contractId": "conformance:db-table:invoices",
+      "signatureHash": "sha256:2f61656999edad70211c4a9faaaf278b61ce1ba282eb3f796aaca18bc08a85fa",
+      "packagePath": ".",
+      "producedBy": "db-schema@1.1.0"
+    },
+    {
+      "kind": "db-table",
+      "name": "members",
+      "location": {
+        "path": "src/drizzle.ts",
+        "line": 8
+      },
+      "signature": {
+        "primaryKey": [
+          "id"
+        ]
+      },
+      "confidence": "high",
+      "dialect": "orm-models",
+      "contractId": "conformance:db-table:members",
+      "signatureHash": "sha256:20a298c156b07d4a4f8ad74c5da8c17f382c7fd0bd1ae55962ef9a54bc1de41b",
+      "packagePath": ".",
+      "producedBy": "db-schema@1.1.0"
+    },
+    {
+      "kind": "db-table",
+      "name": "organisations",
+      "location": {
+        "path": "src/typeorm.ts",
+        "line": 3
+      },
+      "signature": {
+        "primaryKey": [
+          "id"
+        ]
+      },
+      "confidence": "high",
+      "dialect": "orm-models",
+      "contractId": "conformance:db-table:organisations",
+      "signatureHash": "sha256:c5ae81d0fa9f4cf8485043366109b5abe38f0694f372717e881716180ab212f7",
+      "packagePath": ".",
+      "producedBy": "db-schema@1.1.0"
+    },
+    {
+      "kind": "db-table",
+      "name": "person",
+      "location": {
+        "path": "src/kysely.ts",
+        "line": 9
+      },
+      "signature": {
+        "primaryKey": []
+      },
+      "confidence": "high",
+      "dialect": "orm-models",
+      "contractId": "conformance:db-table:person",
+      "signatureHash": "sha256:da7a8d4686f2c34b1845ccd7fa39dbb38b3c4f5db2c58b128e0d8485fcdc14a5",
+      "packagePath": ".",
+      "producedBy": "db-schema@1.1.0"
+    },
+    {
+      "kind": "db-table",
+      "name": "pet",
+      "location": {
+        "path": "src/kysely.ts",
+        "line": 10
+      },
+      "signature": {
+        "primaryKey": []
+      },
+      "confidence": "high",
+      "dialect": "orm-models",
+      "contractId": "conformance:db-table:pet",
+      "signatureHash": "sha256:94a934dcbe925ef25d3e8320bb331bf749934e576b5d356f60e6ed4bdd101f8f",
+      "packagePath": ".",
+      "producedBy": "db-schema@1.1.0"
+    },
+    {
+      "kind": "db-table",
+      "name": "teams",
+      "location": {
+        "path": "src/drizzle.ts",
+        "line": 3
+      },
+      "signature": {
+        "primaryKey": [
+          "id"
+        ]
+      },
+      "confidence": "high",
+      "dialect": "orm-models",
+      "contractId": "conformance:db-table:teams",
+      "signatureHash": "sha256:f9eb3245c6b3c57cbc2cc9d3ede35f81a9135b779114eeffd8520fade3df4f70",
+      "packagePath": ".",
+      "producedBy": "db-schema@1.1.0"
+    },
+    {
+      "kind": "db-table",
+      "name": "user_profile",
+      "location": {
+        "path": "src/typeorm.ts",
+        "line": 12
+      },
+      "signature": {
+        "primaryKey": [
+          "id"
+        ]
+      },
+      "confidence": "possible",
+      "dialect": "orm-models",
+      "contractId": "conformance:db-table:user_profile",
+      "signatureHash": "sha256:4afbe5ba87b7237989d8716622fb178c187e2f7c14c0ba8bbc4074c89113dcbf",
+      "packagePath": ".",
+      "producedBy": "db-schema@1.1.0"
+    },
+    {
+      "kind": "db-table",
+      "name": "widgets",
+      "location": {
+        "path": "migrations/20240101_init.js",
+        "line": 2
+      },
+      "signature": {
+        "primaryKey": [
+          "id"
+        ]
+      },
+      "confidence": "high",
+      "dialect": "orm-models",
+      "contractId": "conformance:db-table:widgets",
+      "signatureHash": "sha256:0a4afc5c389f36d7b711e198a1bc9c34f91a96142e8f0f0a339bc7c32d25f9f3",
+      "packagePath": ".",
+      "producedBy": "db-schema@1.1.0"
+    }
+  ],
+  "consumes": []
+}

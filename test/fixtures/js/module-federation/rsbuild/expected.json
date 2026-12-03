@@ -1,0 +1,108 @@
+{
+  "consumes": [
+    {
+      "confidence": "high",
+      "dialect": "rsbuild",
+      "evidence": "config",
+      "kind": "federation-module",
+      "packagePath": ".",
+      "producedBy": "module-federation@1.2.0",
+      "reference": {
+        "name": "*",
+        "specifier": "cart"
+      },
+      "usages": [
+        {
+          "details": {
+            "alias": "cart",
+            "entries": {
+              "development": "http://localhost:3002/mf-manifest.json",
+              "production": "http://localhost:3002/mf-manifest.json"
+            }
+          },
+          "location": {
+            "line": 6,
+            "path": "rsbuild.config.ts"
+          }
+        }
+      ]
+    },
+    {
+      "confidence": "high",
+      "dialect": "rsbuild",
+      "evidence": "static-import",
+      "kind": "federation-module",
+      "packagePath": ".",
+      "producedBy": "module-federation@1.2.0",
+      "reference": {
+        "name": "./Cart",
+        "specifier": "cart"
+      },
+      "usages": [
+        {
+          "details": {
+            "alias": "cart",
+            "members": [
+              "Cart"
+            ]
+          },
+          "location": {
+            "line": 1,
+            "path": "src/App.tsx"
+          },
+          "snippet": "import { Cart } from 'cart/Cart';"
+        }
+      ]
+    }
+  ],
+  "exposes": [
+    {
+      "confidence": "high",
+      "contractId": "conformance:config-key:shared%3Areact",
+      "dialect": "rsbuild",
+      "exposedVia": "module-federation:catalog",
+      "kind": "config-key",
+      "location": {
+        "line": 6,
+        "path": "rsbuild.config.ts"
+      },
+      "name": "shared:react",
+      "packagePath": ".",
+      "producedBy": "module-federation@1.2.0",
+      "signature": {
+        "container": "catalog",
+        "settings": {
+          "requiredVersion": "^19.0.0",
+          "singleton": true
+        }
+      },
+      "signatureHash": "sha256:a36dcfd8e13051829d0f56a37b677849f462fa84be4cf03de3770842b2d38f96"
+    },
+    {
+      "confidence": "high",
+      "contractId": "conformance:federation-module:./Grid",
+      "dialect": "rsbuild",
+      "exposedVia": "module-federation:catalog",
+      "kind": "federation-module",
+      "location": {
+        "line": 6,
+        "path": "rsbuild.config.ts"
+      },
+      "name": "./Grid",
+      "packagePath": ".",
+      "producedBy": "module-federation@1.2.0",
+      "signature": {
+        "container": "catalog",
+        "exports": [
+          "Grid"
+        ],
+        "file": "src/Grid.tsx",
+        "modes": [
+          "development",
+          "production"
+        ]
+      },
+      "signatureHash": "sha256:c657c50f96b6db82d7f0b17717b64bb63f318a812e6fb0905c3f3abfb2fc589c"
+    }
+  ]
+}

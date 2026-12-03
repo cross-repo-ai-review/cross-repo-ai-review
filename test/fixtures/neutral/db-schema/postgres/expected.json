@@ -1,0 +1,228 @@
+{
+  "exposes": [
+    {
+      "kind": "db-column",
+      "name": "billing.invoices.amount_cents",
+      "location": {
+        "path": "db/migrations/V2__changes.sql",
+        "line": 6
+      },
+      "signature": {
+        "table": "billing.invoices",
+        "type": "integer",
+        "nullable": false,
+        "hasDefault": false
+      },
+      "confidence": "high",
+      "dialect": "standard",
+      "contractId": "conformance:db-column:billing.invoices.amount_cents",
+      "signatureHash": "sha256:90e7047d7deff1d98cb7f0a9f98796c95baa8d96a375a762222fdba9c77deb66",
+      "packagePath": ".",
+      "producedBy": "db-schema@1.0.0"
+    },
+    {
+      "kind": "db-column",
+      "name": "billing.invoices.id",
+      "location": {
+        "path": "db/migrations/V1__init.sql",
+        "line": 11
+      },
+      "signature": {
+        "table": "billing.invoices",
+        "type": "bigserial",
+        "nullable": false,
+        "hasDefault": true,
+        "primaryKey": true
+      },
+      "confidence": "high",
+      "dialect": "postgres",
+      "contractId": "conformance:db-column:billing.invoices.id",
+      "signatureHash": "sha256:97a53123b5894b99c05406140420e225ea782ca878dccd0410915f120f0a935a",
+      "packagePath": ".",
+      "producedBy": "db-schema@1.0.0"
+    },
+    {
+      "kind": "db-column",
+      "name": "billing.invoices.user_id",
+      "location": {
+        "path": "db/migrations/V1__init.sql",
+        "line": 12
+      },
+      "signature": {
+        "table": "billing.invoices",
+        "type": "uuid",
+        "nullable": false,
+        "hasDefault": false,
+        "references": "users.id"
+      },
+      "confidence": "high",
+      "dialect": "postgres",
+      "contractId": "conformance:db-column:billing.invoices.user_id",
+      "signatureHash": "sha256:485f5c21a625c14425db0cebce31bd3e81d86c20cfb37b29370e42ac637ad534",
+      "packagePath": ".",
+      "producedBy": "db-schema@1.0.0"
+    },
+    {
+      "kind": "db-column",
+      "name": "users.created_at",
+      "location": {
+        "path": "db/migrations/V1__init.sql",
+        "line": 7
+      },
+      "signature": {
+        "table": "users",
+        "type": "timestamptz",
+        "nullable": false,
+        "hasDefault": true
+      },
+      "confidence": "high",
+      "dialect": "postgres",
+      "contractId": "conformance:db-column:users.created_at",
+      "signatureHash": "sha256:3c157e5adea2bd99fee74f2c6668826db66f90e223bbe7dd977e1f272105faef",
+      "packagePath": ".",
+      "producedBy": "db-schema@1.0.0"
+    },
+    {
+      "kind": "db-column",
+      "name": "users.email",
+      "location": {
+        "path": "db/migrations/V1__init.sql",
+        "line": 5
+      },
+      "signature": {
+        "table": "users",
+        "type": "text",
+        "nullable": false,
+        "hasDefault": false,
+        "unique": true
+      },
+      "confidence": "high",
+      "dialect": "postgres",
+      "contractId": "conformance:db-column:users.email",
+      "signatureHash": "sha256:a145aef09edf5d11b655e9d1f774edab62092b4b413a4cef904e973fa5e7d5c8",
+      "packagePath": ".",
+      "producedBy": "db-schema@1.0.0"
+    },
+    {
+      "kind": "db-column",
+      "name": "users.id",
+      "location": {
+        "path": "db/migrations/V1__init.sql",
+        "line": 4
+      },
+      "signature": {
+        "table": "users",
+        "type": "uuid",
+        "nullable": false,
+        "hasDefault": true,
+        "primaryKey": true,
+        "references": "billing.invoices.user_id"
+      },
+      "confidence": "high",
+      "dialect": "postgres",
+      "contractId": "conformance:db-column:users.id",
+      "signatureHash": "sha256:98f6abbb3f0badd9b25f80c0bb74edd20489acfa6ec066605d8958a4af0b0b27",
+      "packagePath": ".",
+      "producedBy": "db-schema@1.0.0"
+    },
+    {
+      "kind": "db-column",
+      "name": "users.locale",
+      "location": {
+        "path": "db/migrations/V2__changes.sql",
+        "line": 1
+      },
+      "signature": {
+        "table": "users",
+        "type": "varchar(10)",
+        "nullable": false,
+        "hasDefault": true
+      },
+      "confidence": "high",
+      "dialect": "standard",
+      "contractId": "conformance:db-column:users.locale",
+      "signatureHash": "sha256:af987d0a59589277330f9f7fc1f8560d714b6fa7c0030fae0d4ff127813963e7",
+      "packagePath": ".",
+      "producedBy": "db-schema@1.0.0"
+    },
+    {
+      "kind": "db-column",
+      "name": "users.name",
+      "location": {
+        "path": "db/migrations/V2__changes.sql",
+        "line": 3
+      },
+      "signature": {
+        "table": "users",
+        "type": "varchar(200)",
+        "nullable": false,
+        "hasDefault": false
+      },
+      "confidence": "high",
+      "dialect": "standard",
+      "contractId": "conformance:db-column:users.name",
+      "signatureHash": "sha256:ceffda9f897e1fbb9eb8e4a1ebe2b2ce4d2b92e27ed5aa8280228e251e720a5f",
+      "packagePath": ".",
+      "producedBy": "db-schema@1.0.0"
+    },
+    {
+      "kind": "db-column",
+      "name": "users.phone",
+      "location": {
+        "path": "db/migrations/V2__changes.sql",
+        "line": 4
+      },
+      "signature": {
+        "table": "users",
+        "type": "varchar(32)",
+        "nullable": true,
+        "hasDefault": false
+      },
+      "confidence": "high",
+      "dialect": "standard",
+      "contractId": "conformance:db-column:users.phone",
+      "signatureHash": "sha256:e3439b73012bc230109c95ba5748feca3f4978cfcade4ccd9ca3b63f2344272c",
+      "packagePath": ".",
+      "producedBy": "db-schema@1.0.0"
+    },
+    {
+      "kind": "db-table",
+      "name": "billing.invoices",
+      "location": {
+        "path": "db/migrations/V1__init.sql",
+        "line": 10
+      },
+      "signature": {
+        "primaryKey": [
+          "id"
+        ]
+      },
+      "confidence": "high",
+      "dialect": "postgres",
+      "contractId": "conformance:db-table:billing.invoices",
+      "signatureHash": "sha256:5d8e369e02b5d983f30bc03b052dd80c73ad6306dd3009a18567e29567d96114",
+      "packagePath": ".",
+      "producedBy": "db-schema@1.0.0"
+    },
+    {
+      "kind": "db-table",
+      "name": "users",
+      "location": {
+        "path": "db/migrations/V1__init.sql",
+        "line": 3
+      },
+      "signature": {
+        "primaryKey": [
+          "id"
+        ]
+      },
+      "confidence": "high",
+      "dialect": "postgres",
+      "contractId": "conformance:db-table:users",
+      "signatureHash": "sha256:a580b989aa9252b052a9a22d5356c68749ef3688b6d847edf7ddcb511971d97d",
+      "packagePath": ".",
+      "producedBy": "db-schema@1.0.0"
+    }
+  ],
+  "consumes": []
+}

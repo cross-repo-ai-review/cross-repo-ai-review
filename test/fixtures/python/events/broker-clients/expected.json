@@ -1,0 +1,362 @@
+{
+  "exposes": [
+    {
+      "kind": "event",
+      "name": "amqp:events",
+      "location": {
+        "path": "app/messaging.py",
+        "line": 26
+      },
+      "signature": {
+        "family": "amqp"
+      },
+      "exposedVia": "event:amqp",
+      "confidence": "high",
+      "dialect": "broker-clients",
+      "contractId": "conformance:event:amqp%3Aevents",
+      "signatureHash": "sha256:b4a306f5693dcd1f4068380d3238f77e2e5ceca490edf1262108f2835dbf4006",
+      "packagePath": ".",
+      "producedBy": "events@1.2.0"
+    },
+    {
+      "kind": "event",
+      "name": "amqp:invoices",
+      "location": {
+        "path": "app/messaging.py",
+        "line": 25
+      },
+      "signature": {
+        "family": "amqp"
+      },
+      "exposedVia": "event:amqp",
+      "confidence": "high",
+      "dialect": "broker-clients",
+      "contractId": "conformance:event:amqp%3Ainvoices",
+      "signatureHash": "sha256:69a575f8090141a6c42b4b00d54ca1018192737067ba5a77a34f8a895c5067eb",
+      "packagePath": ".",
+      "producedBy": "events@1.2.0"
+    },
+    {
+      "kind": "event",
+      "name": "celery:app.tasks.resize",
+      "location": {
+        "path": "app/tasks.py",
+        "line": 10
+      },
+      "signature": {
+        "family": "celery"
+      },
+      "exposedVia": "event:celery",
+      "confidence": "possible",
+      "dialect": "broker-clients",
+      "contractId": "conformance:event:celery%3Aapp.tasks.resize",
+      "signatureHash": "sha256:3dea2b1deca526557dd8fde6ab8d645983506a8c7d251c0a7b4f1720b4c3b8c3",
+      "packagePath": ".",
+      "producedBy": "events@1.2.0"
+    },
+    {
+      "kind": "event",
+      "name": "celery:mail.send",
+      "location": {
+        "path": "app/tasks.py",
+        "line": 15
+      },
+      "signature": {
+        "family": "celery"
+      },
+      "exposedVia": "event:celery",
+      "confidence": "high",
+      "dialect": "broker-clients",
+      "contractId": "conformance:event:celery%3Amail.send",
+      "signatureHash": "sha256:8b7fcc7ef46b2ac98b58c0e674479ddba345a438e2954d0385a467c395117070",
+      "packagePath": ".",
+      "producedBy": "events@1.2.0"
+    },
+    {
+      "kind": "event",
+      "name": "kafka:orders.created",
+      "location": {
+        "path": "app/messaging.py",
+        "line": 17
+      },
+      "signature": {
+        "family": "kafka"
+      },
+      "exposedVia": "event:kafka",
+      "confidence": "high",
+      "dialect": "broker-clients",
+      "contractId": "conformance:event:kafka%3Aorders.created",
+      "signatureHash": "sha256:9bb2a69517a4eee7bd2008f62576252a995cf50e2a65ac66c0326e74e6583bcd",
+      "packagePath": ".",
+      "producedBy": "events@1.2.0"
+    },
+    {
+      "kind": "event",
+      "name": "kafka:{env:AUDIT_TOPIC}",
+      "location": {
+        "path": "app/messaging.py",
+        "line": 18
+      },
+      "signature": {
+        "family": "kafka"
+      },
+      "exposedVia": "event:kafka",
+      "confidence": "high",
+      "dialect": "broker-clients",
+      "contractId": "conformance:event:kafka%3A{env%3AAUDIT_TOPIC}",
+      "signatureHash": "sha256:d3cfa91f460b2d40cfb3e478d788c78b624e43adef63e207d4f5fe86d57aab64",
+      "packagePath": ".",
+      "producedBy": "events@1.2.0"
+    },
+    {
+      "kind": "event",
+      "name": "redis:cache.flush",
+      "location": {
+        "path": "app/messaging.py",
+        "line": 21
+      },
+      "signature": {
+        "family": "redis"
+      },
+      "exposedVia": "event:redis",
+      "confidence": "high",
+      "dialect": "broker-clients",
+      "contractId": "conformance:event:redis%3Acache.flush",
+      "signatureHash": "sha256:39be4a8d9400edd0a07f6b72c32596c133b4140ede129cff295f210a793e0861",
+      "packagePath": ".",
+      "producedBy": "events@1.2.0"
+    },
+    {
+      "kind": "event",
+      "name": "sns:alerts",
+      "location": {
+        "path": "app/messaging.py",
+        "line": 19
+      },
+      "signature": {
+        "family": "sns",
+        "payload": {
+          "fields": [
+            "level"
+          ]
+        }
+      },
+      "exposedVia": "event:sns",
+      "confidence": "high",
+      "dialect": "broker-clients",
+      "contractId": "conformance:event:sns%3Aalerts",
+      "signatureHash": "sha256:2d4cc4124ac1cbc8ed1493a1374b2150289e847c9482f58cfb3aba1c3ad5ba3d",
+      "packagePath": ".",
+      "producedBy": "events@1.2.0"
+    },
+    {
+      "kind": "event",
+      "name": "sqs:jobs",
+      "location": {
+        "path": "app/messaging.py",
+        "line": 20
+      },
+      "signature": {
+        "family": "sqs"
+      },
+      "exposedVia": "event:sqs",
+      "confidence": "high",
+      "dialect": "broker-clients",
+      "contractId": "conformance:event:sqs%3Ajobs",
+      "signatureHash": "sha256:236040cb6c068196c696c7a993808cf6deddedff70937a7ddea5d72211a615d8",
+      "packagePath": ".",
+      "producedBy": "events@1.2.0"
+    }
+  ],
+  "consumes": [
+    {
+      "kind": "event",
+      "reference": {
+        "specifier": "amqp",
+        "name": "refunds"
+      },
+      "usages": [
+        {
+          "location": {
+            "path": "app/messaging.py",
+            "line": 27
+          },
+          "snippet": "channel.basic_consume(queue=\"refunds\", on_message_callback=print)"
+        }
+      ],
+      "confidence": "high",
+      "evidence": "event-subscription",
+      "dialect": "broker-clients",
+      "packagePath": ".",
+      "producedBy": "events@1.2.0"
+    },
+    {
+      "kind": "event",
+      "reference": {
+        "specifier": "celery",
+        "name": "billing.tasks.charge"
+      },
+      "usages": [
+        {
+          "location": {
+            "path": "app/tasks.py",
+            "line": 20
+          },
+          "snippet": "charge.delay(1)"
+        }
+      ],
+      "confidence": "high",
+      "evidence": "event-subscription",
+      "dialect": "broker-clients",
+      "packagePath": ".",
+      "producedBy": "events@1.2.0"
+    },
+    {
+      "kind": "event",
+      "reference": {
+        "specifier": "celery",
+        "name": "legacy.cleanup"
+      },
+      "usages": [
+        {
+          "location": {
+            "path": "app/tasks.py",
+            "line": 22
+          },
+          "snippet": "app.send_task(\"legacy.cleanup\")"
+        }
+      ],
+      "confidence": "high",
+      "evidence": "event-subscription",
+      "dialect": "broker-clients",
+      "packagePath": ".",
+      "producedBy": "events@1.2.0"
+    },
+    {
+      "kind": "event",
+      "reference": {
+        "specifier": "celery",
+        "name": "reports.build"
+      },
+      "usages": [
+        {
+          "location": {
+            "path": "app/tasks.py",
+            "line": 21
+          },
+          "snippet": "build.apply_async(args=[2])"
+        }
+      ],
+      "confidence": "high",
+      "evidence": "event-subscription",
+      "dialect": "broker-clients",
+      "packagePath": ".",
+      "producedBy": "events@1.2.0"
+    },
+    {
+      "kind": "event",
+      "reference": {
+        "specifier": "kafka",
+        "name": "payments.settled"
+      },
+      "usages": [
+        {
+          "location": {
+            "path": "app/messaging.py",
+            "line": 10
+          },
+          "snippet": "consumer = KafkaConsumer(\"payments.settled\", \"users.created\", bootstrap_servers=\"x\")"
+        }
+      ],
+      "confidence": "high",
+      "evidence": "event-subscription",
+      "dialect": "broker-clients",
+      "packagePath": ".",
+      "producedBy": "events@1.2.0"
+    },
+    {
+      "kind": "event",
+      "reference": {
+        "specifier": "kafka",
+        "name": "users.created"
+      },
+      "usages": [
+        {
+          "location": {
+            "path": "app/messaging.py",
+            "line": 10
+          },
+          "snippet": "consumer = KafkaConsumer(\"payments.settled\", \"users.created\", bootstrap_servers=\"x\")"
+        }
+      ],
+      "confidence": "high",
+      "evidence": "event-subscription",
+      "dialect": "broker-clients",
+      "packagePath": ".",
+      "producedBy": "events@1.2.0"
+    },
+    {
+      "kind": "event",
+      "reference": {
+        "specifier": "redis",
+        "name": "inventory.low"
+      },
+      "usages": [
+        {
+          "location": {
+            "path": "app/messaging.py",
+            "line": 29
+          },
+          "snippet": "pubsub.subscribe(\"inventory.low\", \"pricing.updated\")"
+        }
+      ],
+      "confidence": "high",
+      "evidence": "event-subscription",
+      "dialect": "broker-clients",
+      "packagePath": ".",
+      "producedBy": "events@1.2.0"
+    },
+    {
+      "kind": "event",
+      "reference": {
+        "specifier": "redis",
+        "name": "pricing.updated"
+      },
+      "usages": [
+        {
+          "location": {
+            "path": "app/messaging.py",
+            "line": 29
+          },
+          "snippet": "pubsub.subscribe(\"inventory.low\", \"pricing.updated\")"
+        }
+      ],
+      "confidence": "high",
+      "evidence": "event-subscription",
+      "dialect": "broker-clients",
+      "packagePath": ".",
+      "producedBy": "events@1.2.0"
+    },
+    {
+      "kind": "event",
+      "reference": {
+        "specifier": "sqs",
+        "name": "{env:RESULTS_QUEUE_URL}"
+      },
+      "usages": [
+        {
+          "location": {
+            "path": "app/messaging.py",
+            "line": 28
+          },
+          "snippet": "sqs.receive_message(QueueUrl=os.environ[\"RESULTS_QUEUE_URL\"])"
+        }
+      ],
+      "confidence": "high",
+      "evidence": "event-subscription",
+      "dialect": "broker-clients",
+      "packagePath": ".",
+      "producedBy": "events@1.2.0"
+    }
+  ]
+}

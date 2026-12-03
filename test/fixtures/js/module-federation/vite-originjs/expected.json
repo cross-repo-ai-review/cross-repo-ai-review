@@ -1,0 +1,105 @@
+{
+  "consumes": [
+    {
+      "confidence": "high",
+      "dialect": "vite-originjs",
+      "evidence": "config",
+      "kind": "federation-module",
+      "packagePath": ".",
+      "producedBy": "module-federation@1.2.0",
+      "reference": {
+        "name": "*",
+        "specifier": "main"
+      },
+      "usages": [
+        {
+          "details": {
+            "alias": "main",
+            "entries": {
+              "development": "http://localhost:5000/assets/remoteEntry.js",
+              "production": "http://localhost:5000/assets/remoteEntry.js"
+            }
+          },
+          "location": {
+            "line": 6,
+            "path": "vite.config.ts"
+          }
+        }
+      ]
+    },
+    {
+      "confidence": "high",
+      "dialect": "vite-originjs",
+      "evidence": "static-import",
+      "kind": "federation-module",
+      "packagePath": ".",
+      "producedBy": "module-federation@1.2.0",
+      "reference": {
+        "name": "./events",
+        "specifier": "main"
+      },
+      "usages": [
+        {
+          "details": {
+            "alias": "main",
+            "members": [
+              "bus"
+            ]
+          },
+          "location": {
+            "line": 1,
+            "path": "src/use.ts"
+          },
+          "snippet": "import { bus } from 'main/events';"
+        }
+      ]
+    }
+  ],
+  "exposes": [
+    {
+      "confidence": "high",
+      "contractId": "conformance:config-key:shared%3Avue",
+      "dialect": "vite-originjs",
+      "exposedVia": "module-federation:legacyPanel",
+      "kind": "config-key",
+      "location": {
+        "line": 6,
+        "path": "vite.config.ts"
+      },
+      "name": "shared:vue",
+      "packagePath": ".",
+      "producedBy": "module-federation@1.2.0",
+      "signature": {
+        "container": "legacyPanel",
+        "settings": {}
+      },
+      "signatureHash": "sha256:1d5edc1c52f6213bed065cf21307435a0d382d80a2995abb7f27ff05c84a3269"
+    },
+    {
+      "confidence": "high",
+      "contractId": "conformance:federation-module:./Widget",
+      "dialect": "vite-originjs",
+      "exposedVia": "module-federation:legacyPanel",
+      "kind": "federation-module",
+      "location": {
+        "line": 6,
+        "path": "vite.config.ts"
+      },
+      "name": "./Widget",
+      "packagePath": ".",
+      "producedBy": "module-federation@1.2.0",
+      "signature": {
+        "container": "legacyPanel",
+        "exports": [
+          "mountWidget"
+        ],
+        "file": "src/widget.ts",
+        "modes": [
+          "development",
+          "production"
+        ]
+      },
+      "signatureHash": "sha256:03166eae430a2d39a6de3b95670b4d8c098c069fb8e9c94d5ca5e23447c7e062"
+    }
+  ]
+}

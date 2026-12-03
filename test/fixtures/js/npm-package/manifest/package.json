@@ -1,0 +1,21 @@
+{
+  "name": "@acme/table",
+  "version": "4.2.0",
+  "main": "./dist/index.cjs",
+  "module": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "exports": {
+    ".": { "types": "./dist/index.d.ts", "default": "./dist/index.js" },
+    "./styles.css": "./dist/styles.css",
+    "./internal": null
+  },
+  "bin": { "acme-table": "./bin/cli.js", "acme-table-migrate": "./bin/migrate.js" },
+  "engines": { "node": ">=20" },
+  "peerDependencies": { "react": ">=18 <20" },
+  "dependencies": {
+    "clsx": "^2.1.0",
+    "@acme/tokens": "workspace:*"
+  },
+  "devDependencies": { "vitest": "5.0.5" },
+  "optionalDependencies": { "fsevents": "2.3.3" }
+}

@@ -1,0 +1,111 @@
+{
+  "consumes": [
+    {
+      "confidence": "possible",
+      "dialect": "vite-mf",
+      "evidence": "config",
+      "kind": "federation-module",
+      "packagePath": ".",
+      "producedBy": "module-federation@1.2.0",
+      "reference": {
+        "name": "*",
+        "specifier": "shopContainer"
+      },
+      "usages": [
+        {
+          "details": {
+            "alias": "shop",
+            "entries": {
+              "development": "http://localhost:5180/remoteEntry.js"
+            },
+            "unknownEntries": {
+              "development": "property VITE_SHOP_ENTRY of a runtime value",
+              "production": "property VITE_SHOP_ENTRY of a runtime value"
+            }
+          },
+          "location": {
+            "line": 8,
+            "path": "vite.config.js"
+          }
+        }
+      ]
+    },
+    {
+      "confidence": "high",
+      "dialect": "vite-mf",
+      "evidence": "static-import",
+      "kind": "federation-module",
+      "packagePath": ".",
+      "producedBy": "module-federation@1.2.0",
+      "reference": {
+        "name": "./Products",
+        "specifier": "shopContainer"
+      },
+      "usages": [
+        {
+          "details": {
+            "alias": "shop",
+            "members": [
+              "list"
+            ]
+          },
+          "location": {
+            "line": 1,
+            "path": "src/main.js"
+          },
+          "snippet": "import * as shop from 'shop/Products';"
+        }
+      ]
+    }
+  ],
+  "exposes": [
+    {
+      "confidence": "high",
+      "contractId": "conformance:config-key:shared%3Areact",
+      "dialect": "vite-mf",
+      "exposedVia": "module-federation:storefront",
+      "kind": "config-key",
+      "location": {
+        "line": 8,
+        "path": "vite.config.js"
+      },
+      "name": "shared:react",
+      "packagePath": ".",
+      "producedBy": "module-federation@1.2.0",
+      "signature": {
+        "container": "storefront",
+        "settings": {
+          "singleton": true
+        }
+      },
+      "signatureHash": "sha256:430f5378379e42cc296cd17cd46ee2c2b3dfdf95bd01fc9b77539f91c5a520a4"
+    },
+    {
+      "confidence": "high",
+      "contractId": "conformance:federation-module:./Header",
+      "dialect": "vite-mf",
+      "exposedVia": "module-federation:storefront",
+      "kind": "federation-module",
+      "location": {
+        "line": 8,
+        "path": "vite.config.js"
+      },
+      "name": "./Header",
+      "packagePath": ".",
+      "producedBy": "module-federation@1.2.0",
+      "signature": {
+        "container": "storefront",
+        "exports": [
+          "Header",
+          "default"
+        ],
+        "file": "src/Header.js",
+        "modes": [
+          "development",
+          "production"
+        ]
+      },
+      "signatureHash": "sha256:c13d25849f1aa5d7c6374523c1e2f80ad11537bfca5639e42bfbf32202d6f558"
+    }
+  ]
+}

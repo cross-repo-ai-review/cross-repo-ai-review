@@ -1,0 +1,1 @@
+{ "name": "@acme/legacy-widgets", "main": "src/index.js", "dependencies": { "svelte": "^4.2.0", "grid-lib": "1.4.0" } }

@@ -1,0 +1,609 @@
+{
+  "exposes": [
+    {
+      "kind": "class",
+      "name": "Client",
+      "location": {
+        "path": "src/acme/models.py",
+        "line": 24
+      },
+      "signature": {
+        "constructor": [
+          {
+            "name": "base_url",
+            "kind": "positional",
+            "optional": false,
+            "type": "str"
+          },
+          {
+            "name": "retries",
+            "kind": "positional",
+            "optional": true,
+            "default": "3",
+            "type": "int"
+          }
+        ],
+        "members": [
+          {
+            "name": "get",
+            "kind": "method",
+            "params": [
+              {
+                "name": "path",
+                "kind": "positional",
+                "optional": false
+              },
+              {
+                "name": "timeout",
+                "kind": "keyword-only",
+                "optional": true,
+                "default": "1",
+                "type": "float"
+              }
+            ],
+            "returns": "bytes"
+          }
+        ]
+      },
+      "exposedVia": "python:acme.models",
+      "confidence": "high",
+      "dialect": "python-modules",
+      "contractId": "conformance:class:Client",
+      "signatureHash": "sha256:58fcf29a635056701e2233e6e364ec1168d84915b11a32e691be2969b39638df",
+      "packagePath": ".",
+      "producedBy": "python-modules@1.0.0"
+    },
+    {
+      "kind": "class",
+      "name": "Order",
+      "location": {
+        "path": "src/acme/models.py",
+        "line": 8
+      },
+      "signature": {
+        "constructor": [
+          {
+            "name": "id",
+            "kind": "positional",
+            "optional": false,
+            "type": "int"
+          },
+          {
+            "name": "note",
+            "kind": "positional",
+            "optional": true,
+            "default": "None",
+            "type": "Optional[str]"
+          },
+          {
+            "name": "tags",
+            "kind": "positional",
+            "optional": true,
+            "default": "list",
+            "type": "list[str]"
+          }
+        ],
+        "members": [
+          {
+            "name": "id",
+            "kind": "field",
+            "required": true,
+            "type": "int"
+          },
+          {
+            "name": "note",
+            "kind": "field",
+            "required": false,
+            "type": "Optional[str]",
+            "default": "None"
+          },
+          {
+            "name": "tags",
+            "kind": "field",
+            "required": false,
+            "type": "list[str]",
+            "default": "list"
+          }
+        ]
+      },
+      "exposedVia": "python:acme",
+      "confidence": "high",
+      "dialect": "python-modules",
+      "contractId": "conformance:class:Order",
+      "signatureHash": "sha256:0db9cae3fd823131112f4f70e761ff6f0eec3a5e1058384b2b30f1e35a45f125",
+      "packagePath": ".",
+      "producedBy": "python-modules@1.0.0"
+    },
+    {
+      "kind": "class",
+      "name": "Order",
+      "location": {
+        "path": "src/acme/models.py",
+        "line": 8
+      },
+      "signature": {
+        "constructor": [
+          {
+            "name": "id",
+            "kind": "positional",
+            "optional": false,
+            "type": "int"
+          },
+          {
+            "name": "note",
+            "kind": "positional",
+            "optional": true,
+            "default": "None",
+            "type": "Optional[str]"
+          },
+          {
+            "name": "tags",
+            "kind": "positional",
+            "optional": true,
+            "default": "list",
+            "type": "list[str]"
+          }
+        ],
+        "members": [
+          {
+            "name": "id",
+            "kind": "field",
+            "required": true,
+            "type": "int"
+          },
+          {
+            "name": "note",
+            "kind": "field",
+            "required": false,
+            "type": "Optional[str]",
+            "default": "None"
+          },
+          {
+            "name": "tags",
+            "kind": "field",
+            "required": false,
+            "type": "list[str]",
+            "default": "list"
+          }
+        ]
+      },
+      "exposedVia": "python:acme.models",
+      "confidence": "high",
+      "dialect": "python-modules",
+      "contractId": "conformance:class:Order",
+      "signatureHash": "sha256:0db9cae3fd823131112f4f70e761ff6f0eec3a5e1058384b2b30f1e35a45f125",
+      "packagePath": ".",
+      "producedBy": "python-modules@1.0.0"
+    },
+    {
+      "kind": "class",
+      "name": "Settings",
+      "location": {
+        "path": "src/acme/models.py",
+        "line": 19
+      },
+      "signature": {
+        "bases": [
+          "BaseModel"
+        ],
+        "constructor": [
+          {
+            "name": "name",
+            "kind": "positional",
+            "optional": true,
+            "default": "\"x\"",
+            "type": "str"
+          },
+          {
+            "name": "retries",
+            "kind": "positional",
+            "optional": false,
+            "type": "int"
+          }
+        ],
+        "members": [
+          {
+            "name": "name",
+            "kind": "field",
+            "required": false,
+            "type": "str",
+            "default": "\"x\""
+          },
+          {
+            "name": "retries",
+            "kind": "field",
+            "required": true,
+            "type": "int"
+          }
+        ]
+      },
+      "exposedVia": "python:acme.models",
+      "confidence": "high",
+      "dialect": "python-modules",
+      "contractId": "conformance:class:Settings",
+      "signatureHash": "sha256:6a31c92c97403a3f6f52ebe8ea8f4379b72ff4b7dc421cef0848fd95176ddbad",
+      "packagePath": ".",
+      "producedBy": "python-modules@1.0.0"
+    },
+    {
+      "kind": "function",
+      "name": "fetch",
+      "location": {
+        "path": "src/acme/utils.py",
+        "line": 5
+      },
+      "signature": {
+        "params": [
+          {
+            "name": "url",
+            "kind": "positional-only",
+            "optional": false
+          },
+          {
+            "name": "timeout",
+            "kind": "positional",
+            "optional": true,
+            "default": "5"
+          },
+          {
+            "name": "args",
+            "kind": "var-positional",
+            "optional": true,
+            "rest": true
+          },
+          {
+            "name": "kwargs",
+            "kind": "var-keyword",
+            "optional": true,
+            "rest": true
+          }
+        ],
+        "async": true
+      },
+      "exposedVia": "python:acme.utils",
+      "confidence": "high",
+      "dialect": "python-modules",
+      "contractId": "conformance:function:fetch",
+      "signatureHash": "sha256:83002b3cbd7199620e6d410f96f87a7c265311131680e9008a47f5bfe87b8472",
+      "packagePath": ".",
+      "producedBy": "python-modules@1.0.0"
+    },
+    {
+      "kind": "function",
+      "name": "helper",
+      "location": {
+        "path": "src/acme/internal.py",
+        "line": 1
+      },
+      "signature": {
+        "params": []
+      },
+      "exposedVia": "python:acme.internal",
+      "confidence": "high",
+      "dialect": "python-modules",
+      "contractId": "conformance:function:helper",
+      "signatureHash": "sha256:bff03528e4e01ea2a3f8bc057155d10fa9faac5fe04841468328ba72b20d9d3b",
+      "packagePath": ".",
+      "producedBy": "python-modules@1.0.0"
+    },
+    {
+      "kind": "function",
+      "name": "parse",
+      "location": {
+        "path": "src/acme/utils.py",
+        "line": 1
+      },
+      "signature": {
+        "params": [
+          {
+            "name": "text",
+            "kind": "positional",
+            "optional": false,
+            "type": "str"
+          },
+          {
+            "name": "strict",
+            "kind": "keyword-only",
+            "optional": true,
+            "default": "False",
+            "type": "bool"
+          }
+        ],
+        "returns": "dict"
+      },
+      "exposedVia": "python:acme",
+      "confidence": "high",
+      "dialect": "python-modules",
+      "contractId": "conformance:function:parse",
+      "signatureHash": "sha256:715a73f08fbfbfae2b4563691054da143a74ec3a75248acdeaf9c62a1cf1ede9",
+      "packagePath": ".",
+      "producedBy": "python-modules@1.0.0"
+    },
+    {
+      "kind": "function",
+      "name": "parse",
+      "location": {
+        "path": "src/acme/utils.py",
+        "line": 1
+      },
+      "signature": {
+        "params": [
+          {
+            "name": "text",
+            "kind": "positional",
+            "optional": false,
+            "type": "str"
+          },
+          {
+            "name": "strict",
+            "kind": "keyword-only",
+            "optional": true,
+            "default": "False",
+            "type": "bool"
+          }
+        ],
+        "returns": "dict"
+      },
+      "exposedVia": "python:acme.utils",
+      "confidence": "high",
+      "dialect": "python-modules",
+      "contractId": "conformance:function:parse",
+      "signatureHash": "sha256:715a73f08fbfbfae2b4563691054da143a74ec3a75248acdeaf9c62a1cf1ede9",
+      "packagePath": ".",
+      "producedBy": "python-modules@1.0.0"
+    },
+    {
+      "kind": "type",
+      "name": "Point",
+      "location": {
+        "path": "src/acme/models.py",
+        "line": 14
+      },
+      "signature": {
+        "bases": [
+          "TypedDict"
+        ],
+        "constructor": [
+          {
+            "name": "x",
+            "kind": "keyword-only",
+            "optional": false,
+            "type": "int"
+          },
+          {
+            "name": "y",
+            "kind": "keyword-only",
+            "optional": false,
+            "type": "int"
+          }
+        ],
+        "members": [
+          {
+            "name": "x",
+            "kind": "field",
+            "required": true,
+            "type": "int"
+          },
+          {
+            "name": "y",
+            "kind": "field",
+            "required": true,
+            "type": "int"
+          }
+        ]
+      },
+      "exposedVia": "python:acme",
+      "confidence": "high",
+      "dialect": "python-modules",
+      "contractId": "conformance:type:Point",
+      "signatureHash": "sha256:8ff6aac2920aa82916e0a2f7f9f27ced394e43ecba8486eb200a24c9dfcdd885",
+      "packagePath": ".",
+      "producedBy": "python-modules@1.0.0"
+    },
+    {
+      "kind": "type",
+      "name": "Point",
+      "location": {
+        "path": "src/acme/models.py",
+        "line": 14
+      },
+      "signature": {
+        "bases": [
+          "TypedDict"
+        ],
+        "constructor": [
+          {
+            "name": "x",
+            "kind": "keyword-only",
+            "optional": false,
+            "type": "int"
+          },
+          {
+            "name": "y",
+            "kind": "keyword-only",
+            "optional": false,
+            "type": "int"
+          }
+        ],
+        "members": [
+          {
+            "name": "x",
+            "kind": "field",
+            "required": true,
+            "type": "int"
+          },
+          {
+            "name": "y",
+            "kind": "field",
+            "required": true,
+            "type": "int"
+          }
+        ]
+      },
+      "exposedVia": "python:acme.models",
+      "confidence": "high",
+      "dialect": "python-modules",
+      "contractId": "conformance:type:Point",
+      "signatureHash": "sha256:8ff6aac2920aa82916e0a2f7f9f27ced394e43ecba8486eb200a24c9dfcdd885",
+      "packagePath": ".",
+      "producedBy": "python-modules@1.0.0"
+    }
+  ],
+  "consumes": [
+    {
+      "kind": "value",
+      "reference": {
+        "specifier": "pydantic",
+        "name": "BaseModel"
+      },
+      "usages": [
+        {
+          "location": {
+            "path": "src/acme/models.py",
+            "line": 4
+          }
+        },
+        {
+          "location": {
+            "path": "src/acme/service.py",
+            "line": 6
+          }
+        }
+      ],
+      "confidence": "high",
+      "evidence": "python-import",
+      "dialect": "python-modules",
+      "packagePath": ".",
+      "producedBy": "python-modules@1.0.0"
+    },
+    {
+      "kind": "value",
+      "reference": {
+        "specifier": "pydantic",
+        "name": "Field"
+      },
+      "usages": [
+        {
+          "location": {
+            "path": "src/acme/service.py",
+            "line": 6
+          }
+        }
+      ],
+      "confidence": "high",
+      "evidence": "python-import",
+      "dialect": "python-modules",
+      "packagePath": ".",
+      "producedBy": "python-modules@1.0.0"
+    },
+    {
+      "kind": "value",
+      "reference": {
+        "specifier": "requests",
+        "name": "Session"
+      },
+      "usages": [
+        {
+          "location": {
+            "path": "src/acme/service.py",
+            "line": 7
+          }
+        },
+        {
+          "location": {
+            "path": "src/acme/service.py",
+            "line": 12
+          },
+          "details": {
+            "positional": 0,
+            "keywords": [
+              "max_retries"
+            ]
+          }
+        }
+      ],
+      "confidence": "high",
+      "evidence": "python-import",
+      "dialect": "python-modules",
+      "packagePath": ".",
+      "producedBy": "python-modules@1.0.0"
+    },
+    {
+      "kind": "value",
+      "reference": {
+        "specifier": "requests",
+        "name": "get"
+      },
+      "usages": [
+        {
+          "location": {
+            "path": "src/acme/service.py",
+            "line": 14
+          },
+          "details": {
+            "positional": 1,
+            "keywords": [
+              "timeout"
+            ]
+          }
+        }
+      ],
+      "confidence": "high",
+      "evidence": "python-import",
+      "dialect": "python-modules",
+      "packagePath": ".",
+      "producedBy": "python-modules@1.0.0"
+    },
+    {
+      "kind": "value",
+      "reference": {
+        "specifier": "requests",
+        "name": "post"
+      },
+      "usages": [
+        {
+          "location": {
+            "path": "src/acme/service.py",
+            "line": 15
+          },
+          "details": {
+            "positional": 1,
+            "keywords": [
+              "headers",
+              "json"
+            ]
+          }
+        }
+      ],
+      "confidence": "high",
+      "evidence": "python-import",
+      "dialect": "python-modules",
+      "packagePath": ".",
+      "producedBy": "python-modules@1.0.0"
+    },
+    {
+      "kind": "value",
+      "reference": {
+        "specifier": "yaml",
+        "name": "safe_load"
+      },
+      "usages": [
+        {
+          "location": {
+            "path": "src/acme/service.py",
+            "line": 13
+          },
+          "details": {
+            "positional": 1,
+            "keywords": []
+          }
+        }
+      ],
+      "confidence": "high",
+      "evidence": "python-import",
+      "dialect": "python-modules",
+      "packagePath": ".",
+      "producedBy": "python-modules@1.0.0"
+    }
+  ]
+}

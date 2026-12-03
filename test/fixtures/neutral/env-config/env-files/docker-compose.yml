@@ -1,0 +1,19 @@
+services:
+  web:
+    build:
+      context: ./web
+      args:
+        NODE_VERSION: "24"
+    environment:
+      CATALOG_URL: http://catalog:4002
+      PAYMENTS_HOST: payments:8443
+      JWT_SECRET: change-me
+      FROM_SHELL:
+    ports:
+      - "3000:3000"
+  catalog:
+    environment:
+      - PORT=4002
+      - ORDERS_URL=${ORDERS_URL:-http://orders:4003}
+      - SENTRY_DSN=https://abc@o1.ingest.sentry.io/1
+      - PASSTHROUGH

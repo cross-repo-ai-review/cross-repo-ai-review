@@ -1,0 +1,52 @@
+{
+  "exposes": [
+    {
+      "kind": "package",
+      "name": "orders-cli",
+      "location": {
+        "path": "package.json",
+        "line": 2
+      },
+      "signature": {
+        "private": true,
+        "bin": [
+          "orders-cli"
+        ]
+      },
+      "exposedVia": "npm:orders-cli",
+      "confidence": "high",
+      "dialect": "manifest",
+      "contractId": "conformance:package:orders-cli",
+      "signatureHash": "sha256:d1a3a6f3020e56dd26f18b176d78f804cf72cfeb13e04caa71fa023d26bb52ee",
+      "packagePath": ".",
+      "producedBy": "npm-package@1.1.0"
+    }
+  ],
+  "consumes": [
+    {
+      "kind": "package",
+      "reference": {
+        "specifier": "commander",
+        "name": "*"
+      },
+      "usages": [
+        {
+          "location": {
+            "path": "package.json",
+            "line": 5
+          },
+          "snippet": "\"commander\": \"^12.1.0\"",
+          "details": {
+            "group": "dependencies",
+            "range": "^12.1.0"
+          }
+        }
+      ],
+      "confidence": "high",
+      "evidence": "manifest",
+      "dialect": "manifest",
+      "packagePath": ".",
+      "producedBy": "npm-package@1.1.0"
+    }
+  ]
+}

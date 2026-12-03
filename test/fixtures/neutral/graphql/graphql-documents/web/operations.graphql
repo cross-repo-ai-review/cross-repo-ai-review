@@ -1,0 +1,24 @@
+query UserPage($id: ID!) {
+  user(id: $id) {
+    ...UserFields
+    posts(first: 5) {
+      title
+      author { email }
+    }
+  }
+  me { id }
+}
+
+fragment UserFields on User {
+  id
+  email
+  alias: role
+  __typename
+}
+
+mutation Create($input: NewUser!) {
+  createUser(input: $input) { id }
+}
+
+this is not graphql
+query Late { search(term: "x") { ... on User { id } } }

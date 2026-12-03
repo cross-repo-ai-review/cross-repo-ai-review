@@ -1,0 +1,86 @@
+{
+  "exposes": [
+    {
+      "kind": "http-endpoint",
+      "name": "GET /items",
+      "location": {
+        "path": "app.py",
+        "line": 7
+      },
+      "signature": {
+        "method": "GET",
+        "path": "/items",
+        "params": [],
+        "statuses": [
+          200
+        ],
+        "requestHeaders": [
+          "x-token"
+        ],
+        "responseFields": [
+          "token"
+        ]
+      },
+      "confidence": "high",
+      "dialect": "flask",
+      "contractId": "conformance:http-endpoint:GET /items",
+      "signatureHash": "sha256:11210434195158d79dabf9281315df24b5370acaa74716d1ca4c543ca00f5495",
+      "packagePath": ".",
+      "producedBy": "http-python@1.8.0"
+    },
+    {
+      "kind": "http-endpoint",
+      "name": "GET /none",
+      "location": {
+        "path": "app.py",
+        "line": 18
+      },
+      "signature": {
+        "method": "GET",
+        "path": "/none",
+        "params": [],
+        "statuses": [
+          200
+        ],
+        "responseFields": [
+          "ok"
+        ]
+      },
+      "confidence": "high",
+      "dialect": "flask",
+      "contractId": "conformance:http-endpoint:GET /none",
+      "signatureHash": "sha256:5e6ef275f46f5dfe386ce0ccbea194bce8f6989b7d9c5441facea69d7b23b6e9",
+      "packagePath": ".",
+      "producedBy": "http-python@1.8.0"
+    },
+    {
+      "kind": "http-endpoint",
+      "name": "GET /orders",
+      "location": {
+        "path": "app.py",
+        "line": 13
+      },
+      "signature": {
+        "method": "GET",
+        "path": "/orders",
+        "params": [],
+        "statuses": [
+          200
+        ],
+        "requestHeaders": [
+          "accept-language"
+        ],
+        "responseFields": [
+          "lang"
+        ]
+      },
+      "confidence": "high",
+      "dialect": "flask",
+      "contractId": "conformance:http-endpoint:GET /orders",
+      "signatureHash": "sha256:3526d9e3a61741a04dd1afcd5c297588f46606b2d9ef0a36c89014975e7d78bf",
+      "packagePath": ".",
+      "producedBy": "http-python@1.8.0"
+    }
+  ],
+  "consumes": []
+}

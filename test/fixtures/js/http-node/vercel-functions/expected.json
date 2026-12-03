@@ -1,0 +1,43 @@
+{
+  "consumes": [],
+  "exposes": [
+    {
+      "confidence": "high",
+      "contractId": "conformance:http-endpoint:ALL /api/ping",
+      "dialect": "vercel-functions",
+      "kind": "http-endpoint",
+      "location": {
+        "line": 1,
+        "path": "api/ping.js"
+      },
+      "name": "ALL /api/ping",
+      "packagePath": ".",
+      "producedBy": "http-node@1.14.0",
+      "signature": {
+        "method": "ALL",
+        "params": [],
+        "path": "/api/ping"
+      },
+      "signatureHash": "sha256:5e0e9be8cb9c442b2e6afe8781eb4f14e2aa85b00535a6e7d83a2e1efa2e3188"
+    },
+    {
+      "confidence": "high",
+      "contractId": "conformance:http-endpoint:POST /api/hooks/stripe",
+      "dialect": "vercel-functions",
+      "kind": "http-endpoint",
+      "location": {
+        "line": 1,
+        "path": "api/hooks/stripe.ts"
+      },
+      "name": "POST /api/hooks/stripe",
+      "packagePath": ".",
+      "producedBy": "http-node@1.14.0",
+      "signature": {
+        "method": "POST",
+        "params": [],
+        "path": "/api/hooks/stripe"
+      },
+      "signatureHash": "sha256:0219c966bba72204434dd0f4fc9762e0bdcb782512de6d09c02008ace7ff329b"
+    }
+  ]
+}

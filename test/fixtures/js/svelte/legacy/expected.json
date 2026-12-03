@@ -1,0 +1,163 @@
+{
+  "consumes": [
+    {
+      "confidence": "high",
+      "dialect": "legacy",
+      "evidence": "template-usage",
+      "kind": "component",
+      "packagePath": ".",
+      "producedBy": "svelte@1.0.0",
+      "reference": {
+        "name": "DataTable",
+        "specifier": "grid-lib"
+      },
+      "usages": [
+        {
+          "details": {
+            "events": [
+              "load",
+              "rowclick"
+            ],
+            "exposedUsed": [
+              "reload"
+            ],
+            "props": [
+              "columns"
+            ],
+            "slotProps": {
+              "cell": [
+                "index"
+              ],
+              "default": [
+                "row"
+              ]
+            },
+            "slots": [
+              "cell",
+              "default",
+              "footer"
+            ]
+          },
+          "location": {
+            "line": 9,
+            "path": "src/App.svelte"
+          },
+          "snippet": "<DataTable bind:this={table} columns={cols} on:rowclick={pick} on:load let:row>"
+        }
+      ]
+    }
+  ],
+  "exposes": [
+    {
+      "confidence": "high",
+      "contractId": "conformance:component:Field",
+      "dialect": "legacy",
+      "exposedVia": "package:@acme/legacy-widgets",
+      "kind": "component",
+      "location": {
+        "line": 2,
+        "path": "src/Field.svelte"
+      },
+      "name": "Field",
+      "packagePath": ".",
+      "producedBy": "svelte@1.0.0",
+      "signature": {
+        "acceptsMoreProps": true,
+        "props": [
+          {
+            "name": "hint",
+            "required": true
+          },
+          {
+            "name": "name",
+            "required": true
+          },
+          {
+            "default": "''",
+            "name": "value",
+            "required": false
+          }
+        ],
+        "slots": [
+          {
+            "name": "label",
+            "props": [
+              {
+                "name": "text"
+              }
+            ]
+          }
+        ]
+      },
+      "signatureHash": "sha256:4a4a804acdea178c27b7b933a5e187ed858f8a556b8e0c22475fa6103f3203e4"
+    },
+    {
+      "confidence": "high",
+      "contractId": "conformance:component:Tabs",
+      "dialect": "legacy",
+      "exposedVia": "package:@acme/legacy-widgets",
+      "kind": "component",
+      "location": {
+        "line": 4,
+        "path": "src/Tabs.svelte"
+      },
+      "name": "Tabs",
+      "packagePath": ".",
+      "producedBy": "svelte@1.0.0",
+      "signature": {
+        "emits": [
+          {
+            "name": "change",
+            "payload": "string"
+          },
+          {
+            "name": "click"
+          },
+          {
+            "name": "close"
+          }
+        ],
+        "exposed": [
+          "select"
+        ],
+        "props": [
+          {
+            "name": "active",
+            "required": true,
+            "type": "string"
+          },
+          {
+            "default": "'top'",
+            "name": "direction",
+            "required": false,
+            "type": "'top' | 'bottom'"
+          },
+          {
+            "default": "false",
+            "name": "lazy",
+            "required": false
+          }
+        ],
+        "slots": [
+          {
+            "name": "default",
+            "props": [
+              {
+                "name": "lazy"
+              }
+            ]
+          },
+          {
+            "name": "tab",
+            "props": [
+              {
+                "name": "active"
+              }
+            ]
+          }
+        ]
+      },
+      "signatureHash": "sha256:739dc9d91f62928377391fa231927ebd7846dace855b0f1c2dede9a4248aa981"
+    }
+  ]
+}

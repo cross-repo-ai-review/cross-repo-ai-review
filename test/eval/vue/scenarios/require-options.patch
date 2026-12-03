@@ -1,0 +1,14 @@
+diff --git a/src/Multiselect.vue b/src/Multiselect.vue
+index aa8582b..6dd85cd 100644
+--- a/src/Multiselect.vue
++++ b/src/Multiselect.vue
+@@ -328,8 +328,7 @@
+       },
+       options: {
+         type: [Array, Object, Function],
+-        required: false,
+-        default: () => ([])
++        required: true,
+       },
+       id: {
+         type: [String, Number],

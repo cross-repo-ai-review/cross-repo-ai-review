@@ -1,0 +1,17 @@
+Cross-Repo AI Review {{ .Chart.AppVersion }} is installed as {{ .Release.Name }}.
+
+Open {{ .Values.publicUrl }} and sign in as `admin` with the password `admin`. You must choose a
+new password at once: do it before the address is reachable from outside your network.
+
+Check that every part is up (Settings, System in the UI), in particular the worker: a hub with no
+worker looks healthy and scans nothing.
+  kubectl --namespace {{ .Release.Namespace }} get pods -l app.kubernetes.io/instance={{ .Release.Name }}
+  kubectl --namespace {{ .Release.Namespace }} logs deploy/{{ include "crr.fullname" . }}-worker
+
+Next: connect GitHub (docs/admin/github-app-setup.md). GitHub must reach
+{{ .Values.publicUrl }}/webhooks/github; without that the hub finds pushes by polling.
+{{- if not .Values.ingress.enabled }}
+
+No ingress was made. Reach the hub from your own ingress or gateway: service/{{ include "crr.fullname" . }}-hub
+port {{ .Values.service.hubPort }}{{ if .Values.ui.enabled }}, and service/{{ include "crr.fullname" . }}-ui port {{ .Values.service.uiPort }}{{ end }}.
+{{- end }}

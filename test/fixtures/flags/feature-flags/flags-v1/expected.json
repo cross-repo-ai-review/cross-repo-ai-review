@@ -1,0 +1,58 @@
+{
+  "exposes": [
+    {
+      "kind": "config-key",
+      "name": "flag:banner-text",
+      "location": {
+        "path": "flags.json",
+        "line": 4
+      },
+      "signature": {
+        "type": "string",
+        "default": "Welcome"
+      },
+      "confidence": "high",
+      "dialect": "flags-v1",
+      "contractId": "conformance:config-key:flag%3Abanner-text",
+      "signatureHash": "sha256:c171ee9dad039fae91a83d91dc979c475612ffcd989d763148a0ab548e6c4ead",
+      "packagePath": ".",
+      "producedBy": "feature-flags@1.0.0"
+    },
+    {
+      "kind": "config-key",
+      "name": "flag:max-items",
+      "location": {
+        "path": "flags.json",
+        "line": 5
+      },
+      "signature": {
+        "type": "number"
+      },
+      "confidence": "high",
+      "dialect": "flags-v1",
+      "contractId": "conformance:config-key:flag%3Amax-items",
+      "signatureHash": "sha256:19f876594ac143b2859c3a40b0166b5a48c9fe5be0a7f10f6679b0480e105923",
+      "packagePath": ".",
+      "producedBy": "feature-flags@1.0.0"
+    },
+    {
+      "kind": "config-key",
+      "name": "flag:new-checkout",
+      "location": {
+        "path": "flags.json",
+        "line": 3
+      },
+      "signature": {
+        "type": "boolean",
+        "default": false
+      },
+      "confidence": "high",
+      "dialect": "flags-v1",
+      "contractId": "conformance:config-key:flag%3Anew-checkout",
+      "signatureHash": "sha256:90c26cb839eb082bbce83990ac714b5e06e7debb1dd1834c8dfbc3e8f87804b7",
+      "packagePath": ".",
+      "producedBy": "feature-flags@1.0.0"
+    }
+  ],
+  "consumes": []
+}

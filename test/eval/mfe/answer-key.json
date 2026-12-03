@@ -1,0 +1,662 @@
+{
+  "$comment": "Hand-written answer key for the Module Federation test set. Usages were listed by reading the source, not from scanner output. A usage is a JSX element, hook call or function call of another repo's export; import statements are listed under importLines and are neither required nor counted as false positives. Each scenario lists the consumer call sites it should flag, from its commit message and the code.",
+  "repos": {
+    "host": {
+      "url": "https://github.com/fisrtstep/host.git",
+      "main": "2e1fcdc3f4a401983c81debb36d3e130f25abb6d"
+    },
+    "cart": {
+      "url": "https://github.com/fisrtstep/cart.git",
+      "main": "493a51e9c17f5ddb736fa7121c7efe073e06011c"
+    },
+    "catalog": {
+      "url": "https://github.com/fisrtstep/catalog.git",
+      "main": "c35c1ccc2687dc542d7a50c0b3ec32046f419c01"
+    },
+    "account": {
+      "url": "https://github.com/fisrtstep/account.git",
+      "main": "9cda48a11cdb7ea6334e1a32722e0c87a3f00327"
+    }
+  },
+  "importLines": {
+    "cart": {
+      "src/Page.jsx": [[2, 15]],
+      "src/main.jsx": [[2, 2]]
+    },
+    "catalog": {
+      "src/Page.jsx": [[2, 14]],
+      "src/main.jsx": [[2, 2]]
+    },
+    "account": {
+      "src/Page.jsx": [[2, 2]],
+      "src/main.jsx": [[2, 2]]
+    },
+    "host": {
+      "src/App.jsx": [[10, 18]]
+    }
+  },
+  "usages": [
+    {
+      "consumer": "cart",
+      "file": "src/Page.jsx",
+      "line": 27,
+      "provider": "host",
+      "module": "host/ui",
+      "export": "PageHeader"
+    },
+    {
+      "consumer": "cart",
+      "file": "src/Page.jsx",
+      "line": 43,
+      "provider": "host",
+      "module": "host/ui",
+      "export": "useCart"
+    },
+    {
+      "consumer": "cart",
+      "file": "src/Page.jsx",
+      "line": 62,
+      "provider": "host",
+      "module": "host/ui",
+      "export": "toast"
+    },
+    {
+      "consumer": "cart",
+      "file": "src/Page.jsx",
+      "line": 64,
+      "provider": "host",
+      "module": "host/ui",
+      "export": "toast"
+    },
+    {
+      "consumer": "cart",
+      "file": "src/Page.jsx",
+      "line": 71,
+      "provider": "host",
+      "module": "host/ui",
+      "export": "Badge"
+    },
+    {
+      "consumer": "cart",
+      "file": "src/Page.jsx",
+      "line": 75,
+      "provider": "host",
+      "module": "host/ui",
+      "export": "EmptyState"
+    },
+    {
+      "consumer": "cart",
+      "file": "src/Page.jsx",
+      "line": 213,
+      "provider": "host",
+      "module": "host/ui",
+      "export": "EmptyState"
+    },
+    {
+      "consumer": "cart",
+      "file": "src/Page.jsx",
+      "line": 81,
+      "provider": "host",
+      "module": "host/ui",
+      "export": "Card"
+    },
+    {
+      "consumer": "cart",
+      "file": "src/Page.jsx",
+      "line": 218,
+      "provider": "host",
+      "module": "host/ui",
+      "export": "Card"
+    },
+    {
+      "consumer": "cart",
+      "file": "src/Page.jsx",
+      "line": 90,
+      "provider": "host",
+      "module": "host/ui",
+      "export": "formatPrice"
+    },
+    {
+      "consumer": "cart",
+      "file": "src/Page.jsx",
+      "line": 229,
+      "provider": "host",
+      "module": "host/ui",
+      "export": "formatPrice"
+    },
+    {
+      "consumer": "cart",
+      "file": "src/Page.jsx",
+      "line": 93,
+      "provider": "host",
+      "module": "host/ui",
+      "export": "QuantityStepper"
+    },
+    {
+      "consumer": "cart",
+      "file": "src/Page.jsx",
+      "line": 97,
+      "provider": "host",
+      "module": "host/ui",
+      "export": "Price"
+    },
+    {
+      "consumer": "cart",
+      "file": "src/Page.jsx",
+      "line": 114,
+      "provider": "host",
+      "module": "host/ui",
+      "export": "Price"
+    },
+    {
+      "consumer": "cart",
+      "file": "src/Page.jsx",
+      "line": 234,
+      "provider": "host",
+      "module": "host/ui",
+      "export": "Price"
+    },
+    {
+      "consumer": "cart",
+      "file": "src/Page.jsx",
+      "line": 243,
+      "provider": "host",
+      "module": "host/ui",
+      "export": "Price"
+    },
+    {
+      "consumer": "cart",
+      "file": "src/Page.jsx",
+      "line": 101,
+      "provider": "host",
+      "module": "host/ui",
+      "export": "Button"
+    },
+    {
+      "consumer": "cart",
+      "file": "src/Page.jsx",
+      "line": 116,
+      "provider": "host",
+      "module": "host/ui",
+      "export": "Button"
+    },
+    {
+      "consumer": "cart",
+      "file": "src/Page.jsx",
+      "line": 119,
+      "provider": "host",
+      "module": "host/ui",
+      "export": "Button"
+    },
+    {
+      "consumer": "cart",
+      "file": "src/Page.jsx",
+      "line": 202,
+      "provider": "host",
+      "module": "host/ui",
+      "export": "Alert"
+    },
+    {
+      "consumer": "cart",
+      "file": "src/Page.jsx",
+      "line": 210,
+      "provider": "host",
+      "module": "host/ui",
+      "export": "Alert"
+    },
+    {
+      "consumer": "cart",
+      "file": "src/Page.jsx",
+      "line": 208,
+      "provider": "host",
+      "module": "host/ui",
+      "export": "Spinner"
+    },
+    {
+      "consumer": "cart",
+      "file": "src/main.jsx",
+      "line": 9,
+      "provider": "host",
+      "module": "host/ui",
+      "export": "Toaster"
+    },
+    {
+      "consumer": "catalog",
+      "file": "src/Page.jsx",
+      "line": 30,
+      "provider": "host",
+      "module": "host/ui",
+      "export": "useCart"
+    },
+    {
+      "consumer": "catalog",
+      "file": "src/Page.jsx",
+      "line": 77,
+      "provider": "host",
+      "module": "host/ui",
+      "export": "toast"
+    },
+    {
+      "consumer": "catalog",
+      "file": "src/Page.jsx",
+      "line": 82,
+      "provider": "host",
+      "module": "host/ui",
+      "export": "PageHeader"
+    },
+    {
+      "consumer": "catalog",
+      "file": "src/Page.jsx",
+      "line": 92,
+      "provider": "host",
+      "module": "host/ui",
+      "export": "Spinner"
+    },
+    {
+      "consumer": "catalog",
+      "file": "src/Page.jsx",
+      "line": 94,
+      "provider": "host",
+      "module": "host/ui",
+      "export": "Alert"
+    },
+    {
+      "consumer": "catalog",
+      "file": "src/Page.jsx",
+      "line": 99,
+      "provider": "host",
+      "module": "host/ui",
+      "export": "Input"
+    },
+    {
+      "consumer": "catalog",
+      "file": "src/Page.jsx",
+      "line": 108,
+      "provider": "host",
+      "module": "host/ui",
+      "export": "Button"
+    },
+    {
+      "consumer": "catalog",
+      "file": "src/Page.jsx",
+      "line": 126,
+      "provider": "host",
+      "module": "host/ui",
+      "export": "Button"
+    },
+    {
+      "consumer": "catalog",
+      "file": "src/Page.jsx",
+      "line": 162,
+      "provider": "host",
+      "module": "host/ui",
+      "export": "Button"
+    },
+    {
+      "consumer": "catalog",
+      "file": "src/Page.jsx",
+      "line": 122,
+      "provider": "host",
+      "module": "host/ui",
+      "export": "EmptyState"
+    },
+    {
+      "consumer": "catalog",
+      "file": "src/Page.jsx",
+      "line": 140,
+      "provider": "host",
+      "module": "host/ui",
+      "export": "Card"
+    },
+    {
+      "consumer": "catalog",
+      "file": "src/Page.jsx",
+      "line": 150,
+      "provider": "host",
+      "module": "host/ui",
+      "export": "Badge"
+    },
+    {
+      "consumer": "catalog",
+      "file": "src/Page.jsx",
+      "line": 152,
+      "provider": "host",
+      "module": "host/ui",
+      "export": "Badge"
+    },
+    {
+      "consumer": "catalog",
+      "file": "src/Page.jsx",
+      "line": 161,
+      "provider": "host",
+      "module": "host/ui",
+      "export": "Price"
+    },
+    {
+      "consumer": "catalog",
+      "file": "src/main.jsx",
+      "line": 9,
+      "provider": "host",
+      "module": "host/ui",
+      "export": "Toaster"
+    },
+    {
+      "consumer": "account",
+      "file": "src/Page.jsx",
+      "line": 50,
+      "provider": "host",
+      "module": "host/ui",
+      "export": "PageHeader"
+    },
+    {
+      "consumer": "account",
+      "file": "src/Page.jsx",
+      "line": 59,
+      "provider": "host",
+      "module": "host/ui",
+      "export": "Button"
+    },
+    {
+      "consumer": "account",
+      "file": "src/Page.jsx",
+      "line": 175,
+      "provider": "host",
+      "module": "host/ui",
+      "export": "Button"
+    },
+    {
+      "consumer": "account",
+      "file": "src/Page.jsx",
+      "line": 178,
+      "provider": "host",
+      "module": "host/ui",
+      "export": "Button"
+    },
+    {
+      "consumer": "account",
+      "file": "src/Page.jsx",
+      "line": 67,
+      "provider": "host",
+      "module": "host/ui",
+      "export": "Alert"
+    },
+    {
+      "consumer": "account",
+      "file": "src/Page.jsx",
+      "line": 75,
+      "provider": "host",
+      "module": "host/ui",
+      "export": "Alert"
+    },
+    {
+      "consumer": "account",
+      "file": "src/Page.jsx",
+      "line": 164,
+      "provider": "host",
+      "module": "host/ui",
+      "export": "Alert"
+    },
+    {
+      "consumer": "account",
+      "file": "src/Page.jsx",
+      "line": 73,
+      "provider": "host",
+      "module": "host/ui",
+      "export": "Spinner"
+    },
+    {
+      "consumer": "account",
+      "file": "src/Page.jsx",
+      "line": 78,
+      "provider": "host",
+      "module": "host/ui",
+      "export": "Card"
+    },
+    {
+      "consumer": "account",
+      "file": "src/Page.jsx",
+      "line": 163,
+      "provider": "host",
+      "module": "host/ui",
+      "export": "Card"
+    },
+    {
+      "consumer": "account",
+      "file": "src/Page.jsx",
+      "line": 156,
+      "provider": "host",
+      "module": "host/ui",
+      "export": "toast"
+    },
+    {
+      "consumer": "account",
+      "file": "src/Page.jsx",
+      "line": 166,
+      "provider": "host",
+      "module": "host/ui",
+      "export": "Input"
+    },
+    {
+      "consumer": "account",
+      "file": "src/Page.jsx",
+      "line": 167,
+      "provider": "host",
+      "module": "host/ui",
+      "export": "Input"
+    },
+    {
+      "consumer": "account",
+      "file": "src/Page.jsx",
+      "line": 168,
+      "provider": "host",
+      "module": "host/ui",
+      "export": "Input"
+    },
+    {
+      "consumer": "account",
+      "file": "src/Page.jsx",
+      "line": 169,
+      "provider": "host",
+      "module": "host/ui",
+      "export": "Input"
+    },
+    {
+      "consumer": "account",
+      "file": "src/Page.jsx",
+      "line": 170,
+      "provider": "host",
+      "module": "host/ui",
+      "export": "Input"
+    },
+    {
+      "consumer": "account",
+      "file": "src/Page.jsx",
+      "line": 171,
+      "provider": "host",
+      "module": "host/ui",
+      "export": "Input"
+    },
+    {
+      "consumer": "account",
+      "file": "src/Page.jsx",
+      "line": 172,
+      "provider": "host",
+      "module": "host/ui",
+      "export": "Input"
+    },
+    {
+      "consumer": "account",
+      "file": "src/main.jsx",
+      "line": 9,
+      "provider": "host",
+      "module": "host/ui",
+      "export": "Toaster"
+    },
+    {
+      "consumer": "host",
+      "file": "src/App.jsx",
+      "line": 36,
+      "provider": "catalog",
+      "module": "remote/Catalog",
+      "export": "Page"
+    },
+    {
+      "consumer": "host",
+      "file": "src/App.jsx",
+      "line": 40,
+      "provider": "cart",
+      "module": "cart/Cart",
+      "export": "Page"
+    },
+    {
+      "consumer": "host",
+      "file": "src/App.jsx",
+      "line": 44,
+      "provider": "account",
+      "module": "account/Account",
+      "export": "Page"
+    }
+  ],
+  "scenarios": [
+    {
+      "name": "host-remove-format-price",
+      "repo": "host",
+      "commit": "b8ff4abb584c70a94e13cbd20588ac4e0554db50",
+      "expect": "breaks",
+      "sites": [
+        {
+          "consumer": "cart",
+          "file": "src/Page.jsx",
+          "line": 90
+        },
+        {
+          "consumer": "cart",
+          "file": "src/Page.jsx",
+          "line": 229
+        }
+      ]
+    },
+    {
+      "name": "host-button-loading-rename",
+      "repo": "host",
+      "commit": "5d3f0f0dbabb1695e7d5a4539906c71ea9ec9149",
+      "expect": "at-risk",
+      "sites": [
+        {
+          "consumer": "cart",
+          "file": "src/Page.jsx",
+          "line": 119
+        },
+        {
+          "consumer": "account",
+          "file": "src/Page.jsx",
+          "line": 178
+        }
+      ]
+    },
+    {
+      "name": "host-usecart-items-to-lines",
+      "repo": "host",
+      "commit": "f424ed37731ea4210493b88e4231336a2af67780",
+      "expect": "breaks",
+      "sites": [
+        {
+          "consumer": "cart",
+          "file": "src/Page.jsx",
+          "line": 43
+        },
+        {
+          "consumer": "catalog",
+          "file": "src/Page.jsx",
+          "line": 30
+        }
+      ]
+    },
+    {
+      "name": "host-cart-item-title-to-name",
+      "repo": "host",
+      "commit": "b01795b278adfd8e72314d83a949b08b0afe9ce1",
+      "expect": "breaks",
+      "sites": [
+        {
+          "consumer": "cart",
+          "file": "src/Page.jsx",
+          "line": 84
+        },
+        {
+          "consumer": "cart",
+          "file": "src/Page.jsx",
+          "line": 87
+        },
+        {
+          "consumer": "cart",
+          "file": "src/Page.jsx",
+          "line": 104
+        }
+      ]
+    },
+    {
+      "name": "host-additive-safe",
+      "repo": "host",
+      "commit": "0384edeb481aae0e0549883294089dda3509936f",
+      "expect": "safe",
+      "sites": []
+    },
+    {
+      "name": "catalog-page-userid-to-customerid",
+      "repo": "catalog",
+      "commit": "93cf12f2ff203943565f90ce9e86bacfac5bc27b",
+      "expect": "breaks",
+      "sites": [
+        {
+          "consumer": "host",
+          "file": "src/App.jsx",
+          "line": 36
+        }
+      ]
+    },
+    {
+      "name": "catalog-remove-deprecated-alias",
+      "repo": "catalog",
+      "commit": "ba5b4fbd82aec1fe9fe7d4401a4c70cac00ef61d",
+      "expect": "safe",
+      "sites": []
+    },
+    {
+      "name": "cart-remove-page-export",
+      "repo": "cart",
+      "commit": "49c1baa5ec3df11f9c9489b406a89ce7eda75118",
+      "expect": "breaks",
+      "sites": [
+        {
+          "consumer": "host",
+          "file": "src/App.jsx",
+          "line": 14
+        },
+        {
+          "consumer": "host",
+          "file": "src/App.jsx",
+          "line": 40
+        }
+      ]
+    },
+    {
+      "name": "account-rename-expose-key",
+      "repo": "account",
+      "commit": "cb239e3106683800784123ce6395192ea5676f0a",
+      "expect": "breaks",
+      "sites": [
+        {
+          "consumer": "host",
+          "file": "src/App.jsx",
+          "line": 17
+        },
+        {
+          "consumer": "host",
+          "file": "src/App.jsx",
+          "line": 44
+        }
+      ]
+    }
+  ]
+}

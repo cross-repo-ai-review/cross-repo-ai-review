@@ -1,0 +1,5 @@
+{
+  "name": "shop-app",
+  "private": true,
+  "dependencies": { "@acme/select": "1.2.0", "vue": "3.5.0" }
+}

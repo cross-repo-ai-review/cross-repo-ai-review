@@ -1,0 +1,172 @@
+{
+  "exposes": [
+    {
+      "kind": "http-endpoint",
+      "name": "DELETE /orphans/{id}",
+      "location": {
+        "path": "app/routes/items.py",
+        "line": 12
+      },
+      "signature": {
+        "method": "DELETE",
+        "path": "/orphans/{id}",
+        "params": [
+          "id"
+        ],
+        "statuses": [
+          200
+        ]
+      },
+      "confidence": "possible",
+      "dialect": "fastapi",
+      "contractId": "conformance:http-endpoint:DELETE /orphans/{id}",
+      "signatureHash": "sha256:be6a1dd7ae1670164b343a48af05c6ea6666b8701fcc35df9dcfabc98cd0ebf3",
+      "packagePath": ".",
+      "producedBy": "http-python@1.8.0"
+    },
+    {
+      "kind": "http-endpoint",
+      "name": "GET /api/users",
+      "location": {
+        "path": "app/routes/users.py",
+        "line": 6
+      },
+      "signature": {
+        "method": "GET",
+        "path": "/api/users",
+        "params": [],
+        "statuses": [
+          200
+        ]
+      },
+      "confidence": "high",
+      "dialect": "fastapi",
+      "contractId": "conformance:http-endpoint:GET /api/users",
+      "signatureHash": "sha256:58674a4aed0294a0f75eb394d73267ffe98d46ae3f3439bb6803341534a21099",
+      "packagePath": ".",
+      "producedBy": "http-python@1.8.0"
+    },
+    {
+      "kind": "http-endpoint",
+      "name": "GET /api/users/{user_id}",
+      "location": {
+        "path": "app/routes/users.py",
+        "line": 11
+      },
+      "signature": {
+        "method": "GET",
+        "path": "/api/users/{user_id}",
+        "params": [
+          "user_id"
+        ],
+        "statuses": [
+          200
+        ]
+      },
+      "confidence": "high",
+      "dialect": "fastapi",
+      "contractId": "conformance:http-endpoint:GET /api/users/{user_id}",
+      "signatureHash": "sha256:6598eecfa701bf952618e9924d194322d0cc1d5649af7eb42be7837a32cae8a0",
+      "packagePath": ".",
+      "producedBy": "http-python@1.8.0"
+    },
+    {
+      "kind": "http-endpoint",
+      "name": "GET /health",
+      "location": {
+        "path": "app/main.py",
+        "line": 8
+      },
+      "signature": {
+        "method": "GET",
+        "path": "/health",
+        "params": [],
+        "statuses": [
+          200
+        ],
+        "responseFields": [
+          "ok"
+        ]
+      },
+      "confidence": "high",
+      "dialect": "fastapi",
+      "contractId": "conformance:http-endpoint:GET /health",
+      "signatureHash": "sha256:14c86a718741d31fe072dae75bc5cd7480d2b6298b52f9cb181db04e349cc281",
+      "packagePath": ".",
+      "producedBy": "http-python@1.8.0"
+    },
+    {
+      "kind": "http-endpoint",
+      "name": "POST /api/users/{user_id}/avatar/{file_path}",
+      "location": {
+        "path": "app/routes/users.py",
+        "line": 16
+      },
+      "signature": {
+        "method": "POST",
+        "path": "/api/users/{user_id}/avatar/{file_path}",
+        "params": [
+          "user_id",
+          "file_path"
+        ],
+        "statuses": [
+          200
+        ]
+      },
+      "confidence": "high",
+      "dialect": "fastapi",
+      "contractId": "conformance:http-endpoint:POST /api/users/{user_id}/avatar/{file_path}",
+      "signatureHash": "sha256:e2a1ca7e944430a00693806f2b248dcd359279ad7fe837fbc87047abd8df35a4",
+      "packagePath": ".",
+      "producedBy": "http-python@1.8.0"
+    },
+    {
+      "kind": "http-endpoint",
+      "name": "POST /api/v2/items",
+      "location": {
+        "path": "app/routes/items.py",
+        "line": 7
+      },
+      "signature": {
+        "method": "POST",
+        "path": "/api/v2/items",
+        "params": [],
+        "statuses": [
+          200
+        ]
+      },
+      "confidence": "high",
+      "dialect": "fastapi",
+      "contractId": "conformance:http-endpoint:POST /api/v2/items",
+      "signatureHash": "sha256:df23898fede571ed52ce0621996ca1c84c6b60b9cf7a5f087a71c9b35780b981",
+      "packagePath": ".",
+      "producedBy": "http-python@1.8.0"
+    },
+    {
+      "kind": "http-endpoint",
+      "name": "PUT /api/users/{user_id}/avatar/{file_path}",
+      "location": {
+        "path": "app/routes/users.py",
+        "line": 16
+      },
+      "signature": {
+        "method": "PUT",
+        "path": "/api/users/{user_id}/avatar/{file_path}",
+        "params": [
+          "user_id",
+          "file_path"
+        ],
+        "statuses": [
+          200
+        ]
+      },
+      "confidence": "high",
+      "dialect": "fastapi",
+      "contractId": "conformance:http-endpoint:PUT /api/users/{user_id}/avatar/{file_path}",
+      "signatureHash": "sha256:aa791a8a61cbee32bbe2276e0396507f9a02099f3869d62807fd28af185d795b",
+      "packagePath": ".",
+      "producedBy": "http-python@1.8.0"
+    }
+  ],
+  "consumes": []
+}

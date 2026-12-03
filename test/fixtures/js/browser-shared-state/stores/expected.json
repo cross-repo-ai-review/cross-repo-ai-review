@@ -1,0 +1,338 @@
+{
+  "consumes": [
+    {
+      "confidence": "high",
+      "dialect": "stores",
+      "evidence": "browser-state-use",
+      "kind": "browser-state",
+      "packagePath": ".",
+      "producedBy": "browser-shared-state@1.1.0",
+      "reference": {
+        "name": "auth",
+        "specifier": "ngrx"
+      },
+      "usages": [
+        {
+          "location": {
+            "line": 11,
+            "path": "src/ngrx.ts"
+          },
+          "snippet": "createFeatureSelector<{ user: string; roles: string[] }>('auth')"
+        },
+        {
+          "details": {
+            "fieldsRead": [
+              "roles"
+            ]
+          },
+          "location": {
+            "line": 12,
+            "path": "src/ngrx.ts"
+          },
+          "snippet": "(auth) => auth.roles"
+        }
+      ]
+    },
+    {
+      "confidence": "high",
+      "dialect": "stores",
+      "evidence": "browser-state-use",
+      "kind": "browser-state",
+      "packagePath": ".",
+      "producedBy": "browser-shared-state@1.1.0",
+      "reference": {
+        "name": "orders",
+        "specifier": "ngrx"
+      },
+      "usages": [
+        {
+          "details": {
+            "fieldsRead": [
+              "loading"
+            ]
+          },
+          "location": {
+            "line": 16,
+            "path": "src/ngrx.ts"
+          },
+          "snippet": "this.store.select('orders', 'loading')"
+        }
+      ]
+    },
+    {
+      "confidence": "high",
+      "dialect": "stores",
+      "evidence": "browser-state-use",
+      "kind": "browser-state",
+      "packagePath": ".",
+      "producedBy": "browser-shared-state@1.1.0",
+      "reference": {
+        "name": "cart",
+        "specifier": "redux"
+      },
+      "usages": [
+        {
+          "details": {
+            "fieldsRead": [
+              "coupon"
+            ]
+          },
+          "location": {
+            "line": 4,
+            "path": "src/cart-badge.tsx"
+          },
+          "snippet": "(state: RootState) => state.cart.coupon"
+        },
+        {
+          "details": {
+            "fieldsRead": [
+              "items"
+            ]
+          },
+          "location": {
+            "line": 7,
+            "path": "src/cart-badge.tsx"
+          },
+          "snippet": "(s: RootState) => s.cart.items.length"
+        }
+      ]
+    },
+    {
+      "confidence": "high",
+      "dialect": "stores",
+      "evidence": "browser-state-use",
+      "kind": "browser-state",
+      "packagePath": ".",
+      "producedBy": "browser-shared-state@1.1.0",
+      "reference": {
+        "name": "user",
+        "specifier": "redux"
+      },
+      "usages": [
+        {
+          "details": {
+            "fieldsRead": [
+              "name"
+            ]
+          },
+          "location": {
+            "line": 8,
+            "path": "src/cart-badge.tsx"
+          },
+          "snippet": "({ user }: RootState) => ({ name: user.name })"
+        }
+      ]
+    },
+    {
+      "confidence": "high",
+      "dialect": "stores",
+      "evidence": "browser-state-use",
+      "kind": "browser-state",
+      "packagePath": ".",
+      "producedBy": "browser-shared-state@1.1.0",
+      "reference": {
+        "name": "useCartStore",
+        "specifier": "store"
+      },
+      "usages": [
+        {
+          "details": {
+            "fieldsRead": [
+              "lines"
+            ]
+          },
+          "location": {
+            "line": 5,
+            "path": "src/uses-shared.ts"
+          },
+          "snippet": "useCartStore((s) => s.lines)"
+        },
+        {
+          "details": {
+            "fieldsRead": [
+              "clear",
+              "currency"
+            ]
+          },
+          "location": {
+            "line": 6,
+            "path": "src/uses-shared.ts"
+          },
+          "snippet": "useCartStore()"
+        },
+        {
+          "details": {
+            "fieldsRead": [
+              "total"
+            ]
+          },
+          "location": {
+            "line": 9,
+            "path": "src/uses-shared.ts"
+          },
+          "snippet": "useCartStore.getState"
+        }
+      ]
+    }
+  ],
+  "exposes": [
+    {
+      "confidence": "high",
+      "contractId": "conformance:browser-state:ngrx%3Acatalog",
+      "dialect": "stores",
+      "exposedVia": "browser:ngrx",
+      "kind": "browser-state",
+      "location": {
+        "line": 9,
+        "path": "src/ngrx.ts"
+      },
+      "name": "ngrx:catalog",
+      "packagePath": ".",
+      "producedBy": "browser-shared-state@1.1.0",
+      "signature": {
+        "family": "ngrx",
+        "fields": [
+          "page",
+          "products"
+        ]
+      },
+      "signatureHash": "sha256:4554ed23b0be1ee72dcffdc7553799a98f05221c4640e75df3ede82a3116ffde"
+    },
+    {
+      "confidence": "high",
+      "contractId": "conformance:browser-state:ngrx%3Aorders",
+      "dialect": "stores",
+      "exposedVia": "browser:ngrx",
+      "kind": "browser-state",
+      "location": {
+        "line": 7,
+        "path": "src/ngrx.ts"
+      },
+      "name": "ngrx:orders",
+      "packagePath": ".",
+      "producedBy": "browser-shared-state@1.1.0",
+      "signature": {
+        "family": "ngrx",
+        "fields": [
+          "list",
+          "loading"
+        ]
+      },
+      "signatureHash": "sha256:3747531f1a39b1722f2245bec27a2782ce54e1ab53bfbd10fe006d64a5d9fe75"
+    },
+    {
+      "confidence": "high",
+      "contractId": "conformance:browser-state:redux%3Acart",
+      "dialect": "stores",
+      "exposedVia": "browser:redux",
+      "kind": "browser-state",
+      "location": {
+        "line": 5,
+        "path": "src/cart-slice.ts"
+      },
+      "name": "redux:cart",
+      "packagePath": ".",
+      "producedBy": "browser-shared-state@1.1.0",
+      "signature": {
+        "family": "redux",
+        "fields": [
+          "coupon",
+          "items"
+        ]
+      },
+      "signatureHash": "sha256:9d85d14d44d745eab64095cce79cb84ef7f1743c649e4634ed5eb30f3a9afcaa"
+    },
+    {
+      "confidence": "high",
+      "contractId": "conformance:browser-state:redux%3Auser",
+      "dialect": "stores",
+      "exposedVia": "browser:redux",
+      "kind": "browser-state",
+      "location": {
+        "line": 15,
+        "path": "src/cart-slice.ts"
+      },
+      "name": "redux:user",
+      "packagePath": ".",
+      "producedBy": "browser-shared-state@1.1.0",
+      "signature": {
+        "family": "redux",
+        "fields": [
+          "id",
+          "name"
+        ]
+      },
+      "signatureHash": "sha256:85bdae43575b231f2ef69c029eb54aaa9ba936c201d4630611d38a69ee4c1535"
+    },
+    {
+      "confidence": "high",
+      "contractId": "conformance:browser-state:store%3AusePrefsStore",
+      "dialect": "stores",
+      "exposedVia": "browser:store",
+      "kind": "browser-state",
+      "location": {
+        "line": 6,
+        "path": "src/zustand-store.ts"
+      },
+      "name": "store:usePrefsStore",
+      "packagePath": ".",
+      "producedBy": "browser-shared-state@1.1.0",
+      "signature": {
+        "family": "store",
+        "fields": [
+          "locale",
+          "setTheme",
+          "theme"
+        ]
+      },
+      "signatureHash": "sha256:f7a7a1710b425e3d3f6e026a33dfa9c82c2977f9071bcf393220d606d5097803"
+    },
+    {
+      "confidence": "high",
+      "contractId": "conformance:browser-state:store%3AuseSessionStore",
+      "dialect": "stores",
+      "exposedVia": "browser:store",
+      "kind": "browser-state",
+      "location": {
+        "line": 10,
+        "path": "src/pinia-store.ts"
+      },
+      "name": "store:useSessionStore",
+      "packagePath": ".",
+      "producedBy": "browser-shared-state@1.1.0",
+      "signature": {
+        "family": "store",
+        "fields": [
+          "signOut",
+          "signedIn",
+          "token"
+        ]
+      },
+      "signatureHash": "sha256:c8831ebbb18bc458b415bd1ceb55241227cddcd467d1a87757ec51ffa1b98335"
+    },
+    {
+      "confidence": "high",
+      "contractId": "conformance:browser-state:store%3AuseWishlistStore",
+      "dialect": "stores",
+      "exposedVia": "browser:store",
+      "kind": "browser-state",
+      "location": {
+        "line": 4,
+        "path": "src/pinia-store.ts"
+      },
+      "name": "store:useWishlistStore",
+      "packagePath": ".",
+      "producedBy": "browser-shared-state@1.1.0",
+      "signature": {
+        "family": "store",
+        "fields": [
+          "add",
+          "owner",
+          "size",
+          "skus"
+        ]
+      },
+      "signatureHash": "sha256:c25b692c1c32beca01427684da96cb3b2c55939c5edf405c6e79d5c21980d970"
+    }
+  ]
+}

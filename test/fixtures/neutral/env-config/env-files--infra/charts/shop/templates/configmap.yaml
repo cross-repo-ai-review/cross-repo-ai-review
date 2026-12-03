@@ -1,0 +1,7 @@
+apiVersion: v1
+kind: ConfigMap
+metadata:
+  name: shop-config
+data:
+  FEATURE_URL: "http://features:8000"
+  MODE: {{ .Values.mode }}

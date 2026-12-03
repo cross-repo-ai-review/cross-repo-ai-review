@@ -1,0 +1,388 @@
+{
+  "consumes": [
+    {
+      "confidence": "high",
+      "dialect": "vue3",
+      "evidence": "template-usage",
+      "kind": "component",
+      "packagePath": ".",
+      "producedBy": "vue@1.2.0",
+      "reference": {
+        "name": "Card",
+        "specifier": "@acme/cards"
+      },
+      "usages": [
+        {
+          "details": {
+            "events": [
+              "select",
+              "update-size",
+              "update:modelValue",
+              "update:open",
+              "updateSize"
+            ],
+            "exposedUsed": [
+              "focus",
+              "reset"
+            ],
+            "props": [
+              "itemId",
+              "modelValue",
+              "open",
+              "title"
+            ],
+            "slotProps": {
+              "header": [
+                "level",
+                "title"
+              ]
+            },
+            "slots": [
+              "footer",
+              "header"
+            ]
+          },
+          "location": {
+            "line": 16,
+            "path": "src/App.vue"
+          },
+          "snippet": "<Card ref=\"dialog\" title=\"Hello\" :item-id=\"3\" v-model=\"items\" v-model:open=\"isOpen\" @select=\"add\" @update-size=\"open\">"
+        }
+      ]
+    },
+    {
+      "confidence": "high",
+      "dialect": "vue3",
+      "evidence": "template-usage",
+      "kind": "component",
+      "packagePath": ".",
+      "producedBy": "vue@1.2.0",
+      "reference": {
+        "name": "CardList",
+        "specifier": "@acme/cards"
+      },
+      "usages": [
+        {
+          "details": {
+            "events": [],
+            "props": [],
+            "slots": [
+              "default"
+            ],
+            "spreadsEvents": true,
+            "spreadsProps": true
+          },
+          "location": {
+            "line": 20,
+            "path": "src/App.vue"
+          },
+          "snippet": "<card-list v-bind=\"extra\" v-on=\"handlers\">plain content</card-list>"
+        }
+      ]
+    },
+    {
+      "confidence": "high",
+      "dialect": "vue3",
+      "evidence": "template-usage",
+      "kind": "component",
+      "packagePath": ".",
+      "producedBy": "vue@1.2.0",
+      "reference": {
+        "name": "default",
+        "specifier": "@acme/cards/Legacy.vue"
+      },
+      "usages": [
+        {
+          "details": {
+            "dynamicSlots": true,
+            "events": [],
+            "props": [],
+            "slots": [],
+            "spreadsProps": true
+          },
+          "location": {
+            "line": 21,
+            "path": "src/App.vue"
+          },
+          "snippet": "<Legacy :[dynamic]=\"1\">"
+        }
+      ]
+    },
+    {
+      "confidence": "high",
+      "dialect": "vue3",
+      "evidence": "composable-call",
+      "kind": "function",
+      "packagePath": ".",
+      "producedBy": "vue@1.2.0",
+      "reference": {
+        "name": "useCards",
+        "specifier": "@acme/cards"
+      },
+      "usages": [
+        {
+          "details": {
+            "fieldsRead": [
+              "add",
+              "items"
+            ]
+          },
+          "location": {
+            "line": 6,
+            "path": "src/App.vue"
+          },
+          "snippet": "const { items, add } = useCards();"
+        }
+      ]
+    }
+  ],
+  "exposes": [
+    {
+      "confidence": "high",
+      "contractId": "conformance:component:Button",
+      "dialect": "vue3",
+      "exposedVia": "package:@acme/ui",
+      "kind": "component",
+      "location": {
+        "line": 7,
+        "path": "src/Button.vue"
+      },
+      "name": "Button",
+      "packagePath": ".",
+      "producedBy": "vue@1.2.0",
+      "signature": {
+        "emits": [
+          {
+            "name": "hover"
+          },
+          {
+            "name": "press",
+            "payload": "event: MouseEvent"
+          }
+        ],
+        "props": [
+          {
+            "name": "disabled",
+            "required": false,
+            "type": "boolean"
+          },
+          {
+            "name": "label",
+            "required": true,
+            "type": "string"
+          },
+          {
+            "default": "'sm'",
+            "name": "size",
+            "required": false,
+            "type": "'sm' | 'lg'"
+          }
+        ],
+        "slots": [
+          {
+            "name": "default",
+            "props": [
+              {
+                "name": "pressed",
+                "type": "boolean"
+              }
+            ]
+          },
+          {
+            "name": "icon"
+          }
+        ]
+      },
+      "signatureHash": "sha256:323b0d5f91b7a1ce3064e68f3ccf1b43c38732eb2156e074602acf919512a4bc"
+    },
+    {
+      "confidence": "high",
+      "contractId": "conformance:component:Field",
+      "dialect": "vue3",
+      "exposedVia": "package:@acme/ui",
+      "kind": "component",
+      "location": {
+        "line": 4,
+        "path": "src/Field.vue"
+      },
+      "name": "Field",
+      "packagePath": ".",
+      "producedBy": "vue@1.2.0",
+      "signature": {
+        "emits": [
+          {
+            "name": "blur"
+          },
+          {
+            "name": "change"
+          }
+        ],
+        "props": [
+          {
+            "name": "hint",
+            "required": false,
+            "type": "String"
+          },
+          {
+            "name": "name",
+            "required": true,
+            "type": "String"
+          },
+          {
+            "default": "() => []",
+            "name": "rules",
+            "required": false,
+            "type": "string[]"
+          },
+          {
+            "default": "''",
+            "name": "value",
+            "required": false,
+            "type": "String | Number"
+          }
+        ],
+        "slots": [
+          {
+            "name": "label",
+            "props": [
+              {
+                "name": "text"
+              }
+            ]
+          }
+        ]
+      },
+      "signatureHash": "sha256:da66e264829d2cb6ada4c8ab26afd25460fe785964a149ce139c99b4349ef6a2"
+    },
+    {
+      "confidence": "high",
+      "contractId": "conformance:component:Modal",
+      "dialect": "vue3",
+      "exposedVia": "package:@acme/ui",
+      "kind": "component",
+      "location": {
+        "line": 2,
+        "path": "src/Modal.vue"
+      },
+      "name": "Modal",
+      "packagePath": ".",
+      "producedBy": "vue@1.2.0",
+      "signature": {
+        "emits": [
+          {
+            "name": "dismissed"
+          },
+          {
+            "name": "update:open",
+            "payload": "boolean"
+          }
+        ],
+        "exposed": [
+          "hide",
+          "show"
+        ],
+        "props": [
+          {
+            "name": "open",
+            "required": true,
+            "type": "boolean"
+          },
+          {
+            "default": "'Dialog'",
+            "name": "title",
+            "required": false,
+            "type": "string"
+          },
+          {
+            "name": "width",
+            "required": true,
+            "type": "number"
+          }
+        ],
+        "slots": [
+          {
+            "name": "default"
+          },
+          {
+            "name": "header",
+            "props": [
+              {
+                "name": "closeLabel"
+              },
+              {
+                "name": "title"
+              }
+            ]
+          }
+        ]
+      },
+      "signatureHash": "sha256:3cf02b6d366813dd7706093cb5666375228d3b08e2998036db600c759dd23764"
+    },
+    {
+      "confidence": "high",
+      "contractId": "conformance:component:Panel",
+      "dialect": "vue3",
+      "exposedVia": "package:@acme/ui",
+      "kind": "component",
+      "location": {
+        "line": 3,
+        "path": "src/Panel.ts"
+      },
+      "name": "Panel",
+      "packagePath": ".",
+      "producedBy": "vue@1.2.0",
+      "signature": {
+        "emits": [
+          {
+            "name": "toggle"
+          }
+        ],
+        "exposed": [
+          "reset"
+        ],
+        "props": [
+          {
+            "name": "collapsed",
+            "required": false
+          },
+          {
+            "name": "title",
+            "required": false
+          }
+        ]
+      },
+      "signatureHash": "sha256:b59a94aea3490ffbb4091a9977457300978f7264e5cb1ebbfa0c5256cf16511e"
+    },
+    {
+      "confidence": "high",
+      "contractId": "conformance:function:useCounter",
+      "dialect": "vue3",
+      "exposedVia": "package:@acme/ui",
+      "kind": "function",
+      "location": {
+        "line": 3,
+        "path": "src/useCounter.ts"
+      },
+      "name": "useCounter",
+      "packagePath": ".",
+      "producedBy": "vue@1.2.0",
+      "signature": {
+        "hook": true,
+        "params": [
+          {
+            "default": "0",
+            "name": "start",
+            "optional": true
+          }
+        ],
+        "returns": {
+          "fields": [
+            "count",
+            "increment"
+          ]
+        }
+      },
+      "signatureHash": "sha256:f4ad49d5c5f437e24a22da780b59da07df15609ed965dfc6094a9b32c77bfc29"
+    }
+  ]
+}

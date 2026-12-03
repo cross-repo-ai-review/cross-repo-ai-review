@@ -1,0 +1,1 @@
+{ "name": "@acme/kit", "exports": { ".": "./src/index.ts" }, "dependencies": { "react": "^18.3.1", "grid-lib": "2.0.0" } }

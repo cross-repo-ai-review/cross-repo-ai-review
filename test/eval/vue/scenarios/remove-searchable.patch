@@ -1,0 +1,16 @@
+diff --git a/src/Multiselect.vue b/src/Multiselect.vue
+index aa8582b..76fe93b 100644
+--- a/src/Multiselect.vue
++++ b/src/Multiselect.vue
+@@ -371,11 +371,6 @@
+         required: false,
+         default: 'single', // single|multiple|tags
+       },
+-      searchable: {
+-        type: Boolean,
+-        required: false,
+-        default: false,
+-      },
+       limit: {
+         type: Number,
+         required: false,

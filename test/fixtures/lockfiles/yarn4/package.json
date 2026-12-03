@@ -1,0 +1,12 @@
+{
+  "name": "mono",
+  "private": true,
+  "version": "0.0.0",
+  "workspaces": [
+    "packages/*"
+  ],
+  "devDependencies": {
+    "semver": "^7.5.0"
+  },
+  "packageManager": "yarn@4.5.3"
+}

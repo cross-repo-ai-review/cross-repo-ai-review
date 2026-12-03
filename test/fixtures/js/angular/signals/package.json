@@ -1,0 +1,1 @@
+{ "name": "@acme/ng-signals", "exports": { ".": "./src/index.ts" }, "dependencies": { "@angular/core": "^19.0.0" } }

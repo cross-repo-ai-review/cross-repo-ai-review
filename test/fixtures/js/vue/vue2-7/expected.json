@@ -1,0 +1,91 @@
+{
+  "consumes": [
+    {
+      "confidence": "high",
+      "dialect": "vue2-7",
+      "evidence": "template-usage",
+      "kind": "component",
+      "packagePath": ".",
+      "producedBy": "vue@1.2.0",
+      "reference": {
+        "name": "DataTable",
+        "specifier": "grid-lib"
+      },
+      "usages": [
+        {
+          "details": {
+            "events": [
+              "input",
+              "load"
+            ],
+            "exposedUsed": [
+              "refresh"
+            ],
+            "props": [
+              "striped",
+              "value"
+            ],
+            "slots": []
+          },
+          "location": {
+            "line": 13,
+            "path": "src/Form.vue"
+          },
+          "snippet": "<DataTable ref=\"table\" v-model=\"rows\" :striped=\"true\" @load=\"reload\" />"
+        }
+      ]
+    }
+  ],
+  "exposes": [
+    {
+      "confidence": "high",
+      "contractId": "conformance:component:Toggle",
+      "dialect": "vue2-7",
+      "exposedVia": "package:@acme/forms",
+      "kind": "component",
+      "location": {
+        "line": 2,
+        "path": "src/Toggle.vue"
+      },
+      "name": "Toggle",
+      "packagePath": ".",
+      "producedBy": "vue@1.2.0",
+      "signature": {
+        "emits": [
+          {
+            "name": "focus"
+          },
+          {
+            "name": "input"
+          }
+        ],
+        "exposed": [
+          "flip"
+        ],
+        "props": [
+          {
+            "name": "label",
+            "required": true,
+            "type": "String"
+          },
+          {
+            "name": "value",
+            "required": false,
+            "type": "Boolean"
+          }
+        ],
+        "slots": [
+          {
+            "name": "label",
+            "props": [
+              {
+                "name": "text"
+              }
+            ]
+          }
+        ]
+      },
+      "signatureHash": "sha256:8d7913a02aec1d6fcd229c5f81dae8f2e6352cc56aaeb85178703c868cb0b9e2"
+    }
+  ]
+}

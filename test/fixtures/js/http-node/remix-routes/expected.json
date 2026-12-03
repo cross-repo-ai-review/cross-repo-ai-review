@@ -1,0 +1,129 @@
+{
+  "consumes": [],
+  "exposes": [
+    {
+      "confidence": "high",
+      "contractId": "conformance:http-endpoint:DELETE /api/users/{userId}",
+      "dialect": "remix-routes",
+      "kind": "http-endpoint",
+      "location": {
+        "line": 7,
+        "path": "app/routes/api.users.$userId.ts"
+      },
+      "name": "DELETE /api/users/{userId}",
+      "packagePath": ".",
+      "producedBy": "http-node@1.14.0",
+      "signature": {
+        "method": "DELETE",
+        "params": [
+          "userId"
+        ],
+        "path": "/api/users/{userId}"
+      },
+      "signatureHash": "sha256:b105fab634811a1cdaf8686512a6e696fc365a65711404278f1093425a9cde50"
+    },
+    {
+      "confidence": "high",
+      "contractId": "conformance:http-endpoint:GET /api/users/{userId}",
+      "dialect": "remix-routes",
+      "kind": "http-endpoint",
+      "location": {
+        "line": 3,
+        "path": "app/routes/api.users.$userId.ts"
+      },
+      "name": "GET /api/users/{userId}",
+      "packagePath": ".",
+      "producedBy": "http-node@1.14.0",
+      "signature": {
+        "method": "GET",
+        "params": [
+          "userId"
+        ],
+        "path": "/api/users/{userId}"
+      },
+      "signatureHash": "sha256:b4ac40657a8a800fb626d2e2650a856be86bc680763d7ddb967637749fef6ff9"
+    },
+    {
+      "confidence": "high",
+      "contractId": "conformance:http-endpoint:GET /healthz",
+      "dialect": "remix-routes",
+      "kind": "http-endpoint",
+      "location": {
+        "line": 1,
+        "path": "app/routes/healthz.ts"
+      },
+      "name": "GET /healthz",
+      "packagePath": ".",
+      "producedBy": "http-node@1.14.0",
+      "signature": {
+        "method": "GET",
+        "params": [],
+        "path": "/healthz"
+      },
+      "signatureHash": "sha256:5d6ba20cdf9e36b72bc1bdab6882edaded2a8770c43642c38679b781dc24d6f2"
+    },
+    {
+      "confidence": "high",
+      "contractId": "conformance:http-endpoint:PATCH /api/users/{userId}",
+      "dialect": "remix-routes",
+      "kind": "http-endpoint",
+      "location": {
+        "line": 7,
+        "path": "app/routes/api.users.$userId.ts"
+      },
+      "name": "PATCH /api/users/{userId}",
+      "packagePath": ".",
+      "producedBy": "http-node@1.14.0",
+      "signature": {
+        "method": "PATCH",
+        "params": [
+          "userId"
+        ],
+        "path": "/api/users/{userId}"
+      },
+      "signatureHash": "sha256:b8d6430bcd4f17d7c6caf6b166d8fa06d1236a3a797813b95c69c3f77b3a5718"
+    },
+    {
+      "confidence": "high",
+      "contractId": "conformance:http-endpoint:POST /api/users/{userId}",
+      "dialect": "remix-routes",
+      "kind": "http-endpoint",
+      "location": {
+        "line": 7,
+        "path": "app/routes/api.users.$userId.ts"
+      },
+      "name": "POST /api/users/{userId}",
+      "packagePath": ".",
+      "producedBy": "http-node@1.14.0",
+      "signature": {
+        "method": "POST",
+        "params": [
+          "userId"
+        ],
+        "path": "/api/users/{userId}"
+      },
+      "signatureHash": "sha256:0e2058cb9b6341fbfdbb963bc411a9badf204497bc9baa6d8ae3126bda9b84e8"
+    },
+    {
+      "confidence": "high",
+      "contractId": "conformance:http-endpoint:PUT /api/users/{userId}",
+      "dialect": "remix-routes",
+      "kind": "http-endpoint",
+      "location": {
+        "line": 7,
+        "path": "app/routes/api.users.$userId.ts"
+      },
+      "name": "PUT /api/users/{userId}",
+      "packagePath": ".",
+      "producedBy": "http-node@1.14.0",
+      "signature": {
+        "method": "PUT",
+        "params": [
+          "userId"
+        ],
+        "path": "/api/users/{userId}"
+      },
+      "signatureHash": "sha256:66e1aa7e17c1f01f600ab10640c0a68185f0fb179905041126c089a52869f42d"
+    }
+  ]
+}

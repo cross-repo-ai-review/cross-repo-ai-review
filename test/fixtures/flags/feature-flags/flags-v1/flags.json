@@ -1,0 +1,7 @@
+{
+  "flags": {
+    "new-checkout": { "type": "boolean", "default": false },
+    "banner-text": { "type": "string", "default": "Welcome" },
+    "max-items": { "type": "number" }
+  }
+}

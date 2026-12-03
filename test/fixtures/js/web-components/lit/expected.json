@@ -1,0 +1,155 @@
+{
+  "consumes": [
+    {
+      "confidence": "high",
+      "dialect": "lit",
+      "evidence": "template-usage",
+      "kind": "component",
+      "packagePath": ".",
+      "producedBy": "web-components@1.1.0",
+      "reference": {
+        "name": "*",
+        "specifier": "selector:acme-shared-list"
+      },
+      "usages": [
+        {
+          "details": {
+            "events": [],
+            "props": [],
+            "slots": []
+          },
+          "location": {
+            "line": 11,
+            "path": "src/app-shell.ts"
+          },
+          "snippet": "<acme-shared-list></acme-shared-list>"
+        }
+      ]
+    },
+    {
+      "confidence": "high",
+      "dialect": "lit",
+      "evidence": "template-usage",
+      "kind": "component",
+      "packagePath": ".",
+      "producedBy": "web-components@1.1.0",
+      "reference": {
+        "name": "*",
+        "specifier": "selector:shared-card"
+      },
+      "usages": [
+        {
+          "details": {
+            "events": [
+              "selected"
+            ],
+            "props": [
+              "items",
+              "open",
+              "title"
+            ],
+            "slots": [
+              "default",
+              "header"
+            ]
+          },
+          "location": {
+            "line": 7,
+            "path": "src/app-shell.ts"
+          },
+          "snippet": "<shared-card title=\"Hi\" .items=${this.items} ?open=${this.open} @selected=${this.pick}>"
+        }
+      ]
+    }
+  ],
+  "exposes": [
+    {
+      "confidence": "high",
+      "contractId": "conformance:component:AcmeButton",
+      "dialect": "lit",
+      "exposedVia": "package:@acme/lit-ui",
+      "kind": "component",
+      "location": {
+        "line": 4,
+        "path": "src/acme-button.ts"
+      },
+      "name": "AcmeButton",
+      "packagePath": ".",
+      "producedBy": "web-components@1.1.0",
+      "signature": {
+        "emits": [
+          {
+            "name": "closed"
+          },
+          {
+            "name": "pressed",
+            "payload": "number"
+          }
+        ],
+        "props": [
+          {
+            "default": "'primary'",
+            "name": "button-kind",
+            "required": false,
+            "type": "'primary' | 'ghost'"
+          },
+          {
+            "default": "false",
+            "name": "disabled",
+            "required": false
+          },
+          {
+            "default": "'Click'",
+            "name": "label",
+            "required": false
+          }
+        ],
+        "selector": "acme-button",
+        "slots": [
+          {
+            "name": "default"
+          },
+          {
+            "name": "icon"
+          }
+        ]
+      },
+      "signatureHash": "sha256:233651a2228edf41b83f85932908da94ddb48b5fa3e89be4206d269917c3dc40"
+    },
+    {
+      "confidence": "high",
+      "contractId": "conformance:component:AcmeTabs",
+      "dialect": "lit",
+      "exposedVia": "package:@acme/lit-ui",
+      "kind": "component",
+      "location": {
+        "line": 3,
+        "path": "src/acme-tabs.ts"
+      },
+      "name": "AcmeTabs",
+      "packagePath": ".",
+      "producedBy": "web-components@1.1.0",
+      "signature": {
+        "props": [
+          {
+            "name": "active",
+            "required": false,
+            "type": "String"
+          },
+          {
+            "name": "tab-count",
+            "required": false,
+            "type": "Number"
+          }
+        ],
+        "selector": "acme-tabs",
+        "slots": [
+          {
+            "name": "tab"
+          }
+        ]
+      },
+      "signatureHash": "sha256:a345158d6a32fe741af36df3b0d414fd1f637a3aeadb8149c61f1463239f8abf"
+    }
+  ]
+}

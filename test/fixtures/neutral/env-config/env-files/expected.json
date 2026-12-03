@@ -1,0 +1,387 @@
+{
+  "exposes": [
+    {
+      "kind": "env-var",
+      "name": "API_TOKEN",
+      "location": {
+        "path": ".env.example",
+        "line": 6
+      },
+      "signature": {
+        "definitions": [
+          {
+            "source": "dotenv",
+            "file": ".env.example",
+            "line": 6
+          }
+        ]
+      },
+      "confidence": "high",
+      "dialect": "env-files",
+      "contractId": "conformance:env-var:API_TOKEN",
+      "signatureHash": "sha256:f424108541c8bc00e4b77ec57d096ac94a407fc7f6effab0030d62bf8f3ea4a8",
+      "packagePath": ".",
+      "producedBy": "env-config@1.1.0"
+    },
+    {
+      "kind": "env-var",
+      "name": "CATALOG_URL",
+      "location": {
+        "path": ".env.example",
+        "line": 2
+      },
+      "signature": {
+        "definitions": [
+          {
+            "source": "dotenv",
+            "file": ".env.example",
+            "line": 2,
+            "value": "http://catalog:4002"
+          },
+          {
+            "source": "compose",
+            "file": "docker-compose.yml",
+            "line": 8,
+            "service": "web",
+            "value": "http://catalog:4002"
+          },
+          {
+            "source": "dockerfile",
+            "file": "web/Dockerfile",
+            "line": 3,
+            "value": "http://catalog:4002"
+          }
+        ]
+      },
+      "confidence": "high",
+      "dialect": "env-files",
+      "contractId": "conformance:env-var:CATALOG_URL",
+      "signatureHash": "sha256:4bbf85137c0a6612cd2f9c7dccb626429eb83a76262ccc4c3879dc50ba3a1ba2",
+      "packagePath": ".",
+      "producedBy": "env-config@1.1.0"
+    },
+    {
+      "kind": "env-var",
+      "name": "DATABASE_URL",
+      "location": {
+        "path": ".env.example",
+        "line": 4
+      },
+      "signature": {
+        "definitions": [
+          {
+            "source": "dotenv",
+            "file": ".env.example",
+            "line": 4,
+            "value": "postgres://db:5432/shop"
+          }
+        ]
+      },
+      "confidence": "high",
+      "dialect": "env-files",
+      "contractId": "conformance:env-var:DATABASE_URL",
+      "signatureHash": "sha256:889220402373cb66583c70f22d40bfa6616bc3c7a18e39da0f887f6bd7906c2d",
+      "packagePath": ".",
+      "producedBy": "env-config@1.1.0"
+    },
+    {
+      "kind": "env-var",
+      "name": "FROM_SHELL",
+      "location": {
+        "path": "docker-compose.yml",
+        "line": 11
+      },
+      "signature": {
+        "definitions": [
+          {
+            "source": "compose",
+            "file": "docker-compose.yml",
+            "line": 11,
+            "service": "web"
+          }
+        ]
+      },
+      "confidence": "high",
+      "dialect": "env-files",
+      "contractId": "conformance:env-var:FROM_SHELL",
+      "signatureHash": "sha256:5e6e687a8fee03175a1183811098fb871e15b8a7113cf35b5d54a758e90624c3",
+      "packagePath": ".",
+      "producedBy": "env-config@1.1.0"
+    },
+    {
+      "kind": "env-var",
+      "name": "JWT_SECRET",
+      "location": {
+        "path": "docker-compose.yml",
+        "line": 10
+      },
+      "signature": {
+        "definitions": [
+          {
+            "source": "compose",
+            "file": "docker-compose.yml",
+            "line": 10,
+            "service": "web"
+          }
+        ]
+      },
+      "confidence": "high",
+      "dialect": "env-files",
+      "contractId": "conformance:env-var:JWT_SECRET",
+      "signatureHash": "sha256:6ac319eee0534b8a98922693fc7124dbd32b511c2fa3e785122ea1e0ed2ac0c9",
+      "packagePath": ".",
+      "producedBy": "env-config@1.1.0"
+    },
+    {
+      "kind": "env-var",
+      "name": "LEGACY_STYLE",
+      "location": {
+        "path": "web/Dockerfile",
+        "line": 4
+      },
+      "signature": {
+        "definitions": [
+          {
+            "source": "dockerfile",
+            "file": "web/Dockerfile",
+            "line": 4
+          }
+        ]
+      },
+      "confidence": "high",
+      "dialect": "env-files",
+      "contractId": "conformance:env-var:LEGACY_STYLE",
+      "signatureHash": "sha256:e36ef48f7905d8811226075bdabfa4187a10190e31fce13fb556868a25ab0eeb",
+      "packagePath": ".",
+      "producedBy": "env-config@1.1.0"
+    },
+    {
+      "kind": "env-var",
+      "name": "LOG_LEVEL",
+      "location": {
+        "path": ".env.example",
+        "line": 7
+      },
+      "signature": {
+        "definitions": [
+          {
+            "source": "dotenv",
+            "file": ".env.example",
+            "line": 7
+          }
+        ]
+      },
+      "confidence": "high",
+      "dialect": "env-files",
+      "contractId": "conformance:env-var:LOG_LEVEL",
+      "signatureHash": "sha256:469b20e295b1312c2e863e1cedfcab252ee1430a376e00d6ecec3e4b4cb323bd",
+      "packagePath": ".",
+      "producedBy": "env-config@1.1.0"
+    },
+    {
+      "kind": "env-var",
+      "name": "NODE_ENV",
+      "location": {
+        "path": "web/Dockerfile",
+        "line": 3
+      },
+      "signature": {
+        "definitions": [
+          {
+            "source": "dockerfile",
+            "file": "web/Dockerfile",
+            "line": 3
+          }
+        ]
+      },
+      "confidence": "high",
+      "dialect": "env-files",
+      "contractId": "conformance:env-var:NODE_ENV",
+      "signatureHash": "sha256:3a1f7caa1dd832186fb51d8a441bcd2b6618895cb48255579084cf6d312c8bd1",
+      "packagePath": ".",
+      "producedBy": "env-config@1.1.0"
+    },
+    {
+      "kind": "env-var",
+      "name": "NODE_VERSION",
+      "location": {
+        "path": "docker-compose.yml",
+        "line": 6
+      },
+      "signature": {
+        "definitions": [
+          {
+            "source": "compose",
+            "file": "docker-compose.yml",
+            "line": 6,
+            "service": "web"
+          },
+          {
+            "source": "dockerfile",
+            "file": "web/Dockerfile",
+            "line": 2
+          }
+        ]
+      },
+      "confidence": "high",
+      "dialect": "env-files",
+      "contractId": "conformance:env-var:NODE_VERSION",
+      "signatureHash": "sha256:45011271f652b1a81f1ee103a46f95536a60160c0b910c72ac77da27af5cc382",
+      "packagePath": ".",
+      "producedBy": "env-config@1.1.0"
+    },
+    {
+      "kind": "env-var",
+      "name": "ORDERS_URL",
+      "location": {
+        "path": ".env.example",
+        "line": 3
+      },
+      "signature": {
+        "definitions": [
+          {
+            "source": "dotenv",
+            "file": ".env.example",
+            "line": 3,
+            "value": "https://orders.internal.example.com/api"
+          },
+          {
+            "source": "compose",
+            "file": "docker-compose.yml",
+            "line": 17,
+            "service": "catalog",
+            "value": "http://orders:4003"
+          }
+        ]
+      },
+      "confidence": "high",
+      "dialect": "env-files",
+      "contractId": "conformance:env-var:ORDERS_URL",
+      "signatureHash": "sha256:a663be97a3c2d0e4acd413c1929b74220458cdb1708ebb780636d2a47bbe0d6a",
+      "packagePath": ".",
+      "producedBy": "env-config@1.1.0"
+    },
+    {
+      "kind": "env-var",
+      "name": "PASSTHROUGH",
+      "location": {
+        "path": "docker-compose.yml",
+        "line": 19
+      },
+      "signature": {
+        "definitions": [
+          {
+            "source": "compose",
+            "file": "docker-compose.yml",
+            "line": 19,
+            "service": "catalog"
+          }
+        ]
+      },
+      "confidence": "high",
+      "dialect": "env-files",
+      "contractId": "conformance:env-var:PASSTHROUGH",
+      "signatureHash": "sha256:6d05200f326f03035bdf4c1f3b7263576f5a0e1ac3467ac2ad9793fcdb365082",
+      "packagePath": ".",
+      "producedBy": "env-config@1.1.0"
+    },
+    {
+      "kind": "env-var",
+      "name": "PAYMENTS_HOST",
+      "location": {
+        "path": "docker-compose.yml",
+        "line": 9
+      },
+      "signature": {
+        "definitions": [
+          {
+            "source": "compose",
+            "file": "docker-compose.yml",
+            "line": 9,
+            "service": "web",
+            "value": "payments:8443"
+          }
+        ]
+      },
+      "confidence": "high",
+      "dialect": "env-files",
+      "contractId": "conformance:env-var:PAYMENTS_HOST",
+      "signatureHash": "sha256:977a68177fffe354a63b91c081f49f577e3562520f3aa53e9666390e172903b5",
+      "packagePath": ".",
+      "producedBy": "env-config@1.1.0"
+    },
+    {
+      "kind": "env-var",
+      "name": "PORT",
+      "location": {
+        "path": "docker-compose.yml",
+        "line": 16
+      },
+      "signature": {
+        "definitions": [
+          {
+            "source": "compose",
+            "file": "docker-compose.yml",
+            "line": 16,
+            "service": "catalog",
+            "value": "4002"
+          }
+        ]
+      },
+      "confidence": "high",
+      "dialect": "env-files",
+      "contractId": "conformance:env-var:PORT",
+      "signatureHash": "sha256:a824fe8707344fa73e2d2f3e7727ccff7ad5b3baeedf210ca3b1b815710981fc",
+      "packagePath": ".",
+      "producedBy": "env-config@1.1.0"
+    },
+    {
+      "kind": "env-var",
+      "name": "SENTRY_DSN",
+      "location": {
+        "path": "docker-compose.yml",
+        "line": 18
+      },
+      "signature": {
+        "definitions": [
+          {
+            "source": "compose",
+            "file": "docker-compose.yml",
+            "line": 18,
+            "service": "catalog"
+          }
+        ]
+      },
+      "confidence": "high",
+      "dialect": "env-files",
+      "contractId": "conformance:env-var:SENTRY_DSN",
+      "signatureHash": "sha256:2e4ba026d8bfc151ed4181c42744c4d97d6ac7aac6891ffe19c89a8a1296268b",
+      "packagePath": ".",
+      "producedBy": "env-config@1.1.0"
+    },
+    {
+      "kind": "env-var",
+      "name": "STRIPE_SECRET_KEY",
+      "location": {
+        "path": ".env.example",
+        "line": 5
+      },
+      "signature": {
+        "definitions": [
+          {
+            "source": "dotenv",
+            "file": ".env.example",
+            "line": 5
+          }
+        ]
+      },
+      "confidence": "high",
+      "dialect": "env-files",
+      "contractId": "conformance:env-var:STRIPE_SECRET_KEY",
+      "signatureHash": "sha256:21fa89164cf6e387ac27f9e8c366efd880c0f07a740dae473e271fcd8eb78386",
+      "packagePath": ".",
+      "producedBy": "env-config@1.1.0"
+    }
+  ],
+  "consumes": []
+}

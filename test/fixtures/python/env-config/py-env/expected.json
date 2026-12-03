@@ -1,0 +1,101 @@
+{
+  "exposes": [],
+  "consumes": [
+    {
+      "kind": "env-var",
+      "reference": {
+        "specifier": "env",
+        "name": "CATALOG_URL"
+      },
+      "usages": [
+        {
+          "location": {
+            "path": "app/settings.py",
+            "line": 4
+          },
+          "snippet": "CATALOG_URL = os.environ[\"CATALOG_URL\"]",
+          "details": {
+            "required": true
+          }
+        }
+      ],
+      "confidence": "high",
+      "evidence": "env-read",
+      "dialect": "py-env",
+      "packagePath": ".",
+      "producedBy": "env-config@1.0.0"
+    },
+    {
+      "kind": "env-var",
+      "reference": {
+        "specifier": "env",
+        "name": "DEBUG"
+      },
+      "usages": [
+        {
+          "location": {
+            "path": "app/settings.py",
+            "line": 6
+          },
+          "snippet": "DEBUG = getenv(\"DEBUG\")",
+          "details": {
+            "required": false
+          }
+        }
+      ],
+      "confidence": "high",
+      "evidence": "env-read",
+      "dialect": "py-env",
+      "packagePath": ".",
+      "producedBy": "env-config@1.0.0"
+    },
+    {
+      "kind": "env-var",
+      "reference": {
+        "specifier": "env",
+        "name": "ORDERS_URL"
+      },
+      "usages": [
+        {
+          "location": {
+            "path": "app/settings.py",
+            "line": 5
+          },
+          "snippet": "ORDERS_URL = os.environ.get(\"ORDERS_URL\", \"http://localhost:4003\")",
+          "details": {
+            "required": false
+          }
+        }
+      ],
+      "confidence": "high",
+      "evidence": "env-read",
+      "dialect": "py-env",
+      "packagePath": ".",
+      "producedBy": "env-config@1.0.0"
+    },
+    {
+      "kind": "env-var",
+      "reference": {
+        "specifier": "env",
+        "name": "REGION"
+      },
+      "usages": [
+        {
+          "location": {
+            "path": "app/settings.py",
+            "line": 7
+          },
+          "snippet": "REGION = environ[\"REGION\"]",
+          "details": {
+            "required": true
+          }
+        }
+      ],
+      "confidence": "high",
+      "evidence": "env-read",
+      "dialect": "py-env",
+      "packagePath": ".",
+      "producedBy": "env-config@1.0.0"
+    }
+  ]
+}

@@ -1,0 +1,80 @@
+{
+  "exposes": [
+    {
+      "kind": "http-endpoint",
+      "name": "DELETE /orders/{order_id}",
+      "location": {
+        "path": "app.py",
+        "line": 20
+      },
+      "signature": {
+        "method": "DELETE",
+        "path": "/orders/{order_id}",
+        "params": [
+          "order_id"
+        ]
+      },
+      "confidence": "high",
+      "dialect": "flask",
+      "contractId": "conformance:http-endpoint:DELETE /orders/{order_id}",
+      "signatureHash": "sha256:a0d319e2d53b4dc9820830906a0195cb05f385b6d9e7d2861d4cf065d923f6f0",
+      "packagePath": ".",
+      "producedBy": "http-python@1.8.0"
+    },
+    {
+      "kind": "http-endpoint",
+      "name": "GET /orders/{order_id}",
+      "location": {
+        "path": "app.py",
+        "line": 11
+      },
+      "signature": {
+        "method": "GET",
+        "path": "/orders/{order_id}",
+        "params": [
+          "order_id"
+        ],
+        "statuses": [
+          200,
+          404,
+          409
+        ],
+        "responseFields": [
+          "id"
+        ]
+      },
+      "confidence": "high",
+      "dialect": "flask",
+      "contractId": "conformance:http-endpoint:GET /orders/{order_id}",
+      "signatureHash": "sha256:841bdde5f5969cb8dacc6f0fd97ce1227d9ddad079c8888fff61d7a70a60a408",
+      "packagePath": ".",
+      "producedBy": "http-python@1.8.0"
+    },
+    {
+      "kind": "http-endpoint",
+      "name": "POST /orders",
+      "location": {
+        "path": "app.py",
+        "line": 6
+      },
+      "signature": {
+        "method": "POST",
+        "path": "/orders",
+        "params": [],
+        "statuses": [
+          201
+        ],
+        "responseFields": [
+          "id"
+        ]
+      },
+      "confidence": "high",
+      "dialect": "flask",
+      "contractId": "conformance:http-endpoint:POST /orders",
+      "signatureHash": "sha256:44e0411de76cb8d35bba98130b20ecb932d93f6bf3969f266d99df3c3f1b5e12",
+      "packagePath": ".",
+      "producedBy": "http-python@1.8.0"
+    }
+  ],
+  "consumes": []
+}

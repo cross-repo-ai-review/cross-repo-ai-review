@@ -1,0 +1,197 @@
+{
+  "exposes": [],
+  "consumes": [
+    {
+      "kind": "http-endpoint",
+      "reference": {
+        "specifier": "/api/cart",
+        "name": "DELETE"
+      },
+      "usages": [
+        {
+          "location": {
+            "path": "app/clients.py",
+            "line": 45
+          },
+          "snippet": "requests.request(\"DELETE\", \"/api/cart\")",
+          "details": {
+            "client": "requests"
+          }
+        }
+      ],
+      "confidence": "high",
+      "evidence": "http-call",
+      "dialect": "py-clients",
+      "packagePath": ".",
+      "producedBy": "http-client@1.1.0"
+    },
+    {
+      "kind": "http-endpoint",
+      "reference": {
+        "specifier": "https://billing.example.com/api/invoices/{invoice_id}",
+        "name": "GET"
+      },
+      "usages": [
+        {
+          "location": {
+            "path": "app/clients.py",
+            "line": 35
+          },
+          "snippet": "return await self.http.get(f\"/invoices/{invoice_id}\")",
+          "details": {
+            "client": "httpx"
+          }
+        }
+      ],
+      "confidence": "high",
+      "evidence": "http-call",
+      "dialect": "py-clients",
+      "packagePath": ".",
+      "producedBy": "http-client@1.1.0"
+    },
+    {
+      "kind": "http-endpoint",
+      "reference": {
+        "specifier": "https://status.example.com/ping",
+        "name": "GET"
+      },
+      "usages": [
+        {
+          "location": {
+            "path": "app/clients.py",
+            "line": 40
+          },
+          "snippet": "async with s.get(\"https://status.example.com/ping\") as resp:",
+          "details": {
+            "client": "aiohttp"
+          }
+        }
+      ],
+      "confidence": "high",
+      "evidence": "http-call",
+      "dialect": "py-clients",
+      "packagePath": ".",
+      "producedBy": "http-client@1.1.0"
+    },
+    {
+      "kind": "http-endpoint",
+      "reference": {
+        "specifier": "{env:CATALOG_URL}/v1/products",
+        "name": "GET"
+      },
+      "usages": [
+        {
+          "location": {
+            "path": "app/clients.py",
+            "line": 14
+          },
+          "snippet": "return requests.get(f\"{CATALOG}/v1/products\", timeout=5)",
+          "details": {
+            "client": "requests"
+          }
+        }
+      ],
+      "confidence": "high",
+      "evidence": "http-call",
+      "dialect": "py-clients",
+      "packagePath": ".",
+      "producedBy": "http-client@1.1.0"
+    },
+    {
+      "kind": "http-endpoint",
+      "reference": {
+        "specifier": "{env:CATALOG_URL}/v1/products",
+        "name": "POST"
+      },
+      "usages": [
+        {
+          "location": {
+            "path": "app/clients.py",
+            "line": 22
+          },
+          "snippet": "return post(f\"{CATALOG}/v1/products\", json=body)",
+          "details": {
+            "client": "requests"
+          }
+        }
+      ],
+      "confidence": "high",
+      "evidence": "http-call",
+      "dialect": "py-clients",
+      "packagePath": ".",
+      "producedBy": "http-client@1.1.0"
+    },
+    {
+      "kind": "http-endpoint",
+      "reference": {
+        "specifier": "{env:CATALOG_URL}/v1/products/{product_id}",
+        "name": "GET"
+      },
+      "usages": [
+        {
+          "location": {
+            "path": "app/clients.py",
+            "line": 18
+          },
+          "snippet": "return session.get(CATALOG + \"/v1/products/\" + str(product_id) + \"?expand=1\")",
+          "details": {
+            "client": "requests"
+          }
+        }
+      ],
+      "confidence": "high",
+      "evidence": "http-call",
+      "dialect": "py-clients",
+      "packagePath": ".",
+      "producedBy": "http-client@1.1.0"
+    },
+    {
+      "kind": "http-endpoint",
+      "reference": {
+        "specifier": "{env:CATALOG_URL}/v1/x",
+        "name": "ANY"
+      },
+      "usages": [
+        {
+          "location": {
+            "path": "app/clients.py",
+            "line": 46
+          },
+          "snippet": "requests.request(method, f\"{CATALOG}/v1/x\")",
+          "details": {
+            "client": "requests"
+          }
+        }
+      ],
+      "confidence": "possible",
+      "evidence": "http-call",
+      "dialect": "py-clients",
+      "packagePath": ".",
+      "producedBy": "http-client@1.1.0"
+    },
+    {
+      "kind": "http-endpoint",
+      "reference": {
+        "specifier": "{env:ORDERS_URL}/orders",
+        "name": "POST"
+      },
+      "usages": [
+        {
+          "location": {
+            "path": "app/clients.py",
+            "line": 27
+          },
+          "snippet": "return client.post(\"/orders\", json=body)",
+          "details": {
+            "client": "httpx"
+          }
+        }
+      ],
+      "confidence": "high",
+      "evidence": "http-call",
+      "dialect": "py-clients",
+      "packagePath": ".",
+      "producedBy": "http-client@1.1.0"
+    }
+  ]
+}

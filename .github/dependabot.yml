@@ -1,0 +1,81 @@
+# Version updates for our own stack ("use the latest stable versions", CLAUDE.md section 2).
+# Updates arrive as pull requests that a person reviews and merges; the usual one-concern rule and
+# CI apply. The aim is few pull requests, and none that CI is bound to reject:
+# - Dependencies that decide what we run on (the Node image, MongoDB, Redis, @types/node) never
+#   get a major-version pull request. Moving one is a planned change with its own PR, because it
+#   needs more than a version bump (the Node 26 image has no corepack; MongoDB 9 needs a data
+#   migration step). Their minor and patch updates still arrive.
+# - The compilers our extractors parse code with (Angular, Vue, Svelte) get one pull request each,
+#   so a change in scan results is traced to one package and checked against the answer keys.
+# - The `mongodb` driver also stands alone: its minor releases can deprecate calls our lint rules
+#   turn into errors.
+# - Everything else is two grouped pull requests (runtime and development dependencies).
+# - A release must be three days old before a pull request is opened, so it clears pnpm's
+#   minimum release age (a one-day wait) and the first bad patch is usually pulled by then.
+# Security updates are separate from these schedules and are not affected by them.
+version: 2
+updates:
+  - package-ecosystem: npm # also reads pnpm-lock.yaml
+    directory: /
+    schedule:
+      interval: weekly
+      day: monday
+    open-pull-requests-limit: 5
+    cooldown:
+      default-days: 3
+    commit-message:
+      prefix: 'chore(deps)'
+    groups:
+      runtime:
+        dependency-type: production
+        update-types: [minor, patch]
+        exclude-patterns: ['@angular/compiler', '@vue/compiler-sfc', 'svelte', 'mongodb']
+      development:
+        dependency-type: development
+        update-types: [minor, patch]
+    ignore:
+      # TypeScript 7's compiler API is not stable yet (see the roadmap).
+      - dependency-name: typescript
+        update-types: ['version-update:semver-major']
+      # These types describe the Node version we run (see .nvmrc). Types for a newer Node would
+      # allow APIs that do not exist at runtime, so they move with the runtime.
+      - dependency-name: '@types/node'
+        update-types: ['version-update:semver-major']
+
+  - package-ecosystem: github-actions # keeps the commit SHAs and their version comments current
+    directory: /
+    schedule:
+      interval: weekly
+      day: monday
+    open-pull-requests-limit: 5
+    commit-message:
+      prefix: 'ci(deps)'
+    groups:
+      actions:
+        patterns: ['*']
+
+  - package-ecosystem: docker # base image digests in the Dockerfile
+    directory: /
+    schedule:
+      interval: weekly
+      day: monday
+    commit-message:
+      prefix: 'chore(deps)'
+    ignore:
+      # The Node major is the Active LTS named in .nvmrc and `engines`; moving it is planned work.
+      - dependency-name: node
+        update-types: ['version-update:semver-major']
+
+  - package-ecosystem: docker-compose # mongo and redis digests in compose.yaml
+    directory: /
+    schedule:
+      interval: weekly
+      day: monday
+    commit-message:
+      prefix: 'chore(deps)'
+    ignore:
+      # A major version of the database needs a planned upgrade of existing data, not a bump.
+      - dependency-name: mongo
+        update-types: ['version-update:semver-major']
+      - dependency-name: redis
+        update-types: ['version-update:semver-major']

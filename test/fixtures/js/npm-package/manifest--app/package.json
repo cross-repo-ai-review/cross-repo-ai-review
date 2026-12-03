@@ -1,0 +1,6 @@
+{
+  "name": "orders-cli",
+  "private": true,
+  "bin": "./cli.js",
+  "dependencies": { "commander": "^12.1.0" }
+}

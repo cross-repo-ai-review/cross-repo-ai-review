@@ -1,0 +1,1 @@
+{ "name": "shop-api", "version": "1.0.0", "dependencies": { "@prisma/client": "^6.0.0" } }

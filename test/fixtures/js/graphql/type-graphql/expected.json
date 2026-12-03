@@ -1,0 +1,174 @@
+{
+  "consumes": [],
+  "exposes": [
+    {
+      "confidence": "high",
+      "contractId": "conformance:type:Cook",
+      "dialect": "type-graphql",
+      "exposedVia": "graphql",
+      "kind": "type",
+      "location": {
+        "line": 23,
+        "path": "src/recipe.ts"
+      },
+      "name": "Cook",
+      "packagePath": ".",
+      "producedBy": "graphql@1.1.0",
+      "signature": {
+        "fields": [
+          {
+            "name": "name",
+            "type": "String!"
+          }
+        ],
+        "kind": "object"
+      },
+      "signatureHash": "sha256:0f5c25106032f52344d1ed848d28905c5030a18da99c52aba3dff4fcfbe6a3f0"
+    },
+    {
+      "confidence": "high",
+      "contractId": "conformance:type:Query",
+      "dialect": "type-graphql",
+      "exposedVia": "graphql",
+      "kind": "type",
+      "location": {
+        "line": 45,
+        "path": "src/recipe.ts"
+      },
+      "name": "Query",
+      "packagePath": ".",
+      "producedBy": "graphql@1.1.0",
+      "signature": {
+        "fields": [
+          {
+            "args": [
+              {
+                "name": "id",
+                "required": true,
+                "type": "ID!"
+              }
+            ],
+            "name": "recipe",
+            "type": "Recipe"
+          },
+          {
+            "args": [
+              {
+                "name": "phrase",
+                "required": true,
+                "type": "String!"
+              },
+              {
+                "name": "limit",
+                "required": false,
+                "type": "Int!"
+              }
+            ],
+            "name": "search",
+            "type": "[SearchResult!]!"
+          }
+        ],
+        "kind": "object"
+      },
+      "signatureHash": "sha256:211577c7efec6f49c5d852029d83acb2ead2d279bca9c97cd5e889635b447fd2"
+    },
+    {
+      "confidence": "high",
+      "contractId": "conformance:type:Recipe",
+      "dialect": "type-graphql",
+      "exposedVia": "graphql",
+      "kind": "type",
+      "location": {
+        "line": 3,
+        "path": "src/recipe.ts"
+      },
+      "name": "Recipe",
+      "packagePath": ".",
+      "producedBy": "graphql@1.1.0",
+      "signature": {
+        "fields": [
+          {
+            "name": "description",
+            "type": "String"
+          },
+          {
+            "name": "id",
+            "type": "ID!"
+          },
+          {
+            "name": "ingredientCount",
+            "type": "Float!"
+          },
+          {
+            "name": "ingredients",
+            "type": "[String!]!"
+          },
+          {
+            "name": "rating",
+            "type": "Float!"
+          },
+          {
+            "name": "title",
+            "type": "String!"
+          }
+        ],
+        "kind": "object"
+      },
+      "signatureHash": "sha256:7ec79ad98a0b760ca25853b40c474c8a30eb2dad011c68ea5243014ffa1395ba"
+    },
+    {
+      "confidence": "high",
+      "contractId": "conformance:type:RecipeInput",
+      "dialect": "type-graphql",
+      "exposedVia": "graphql",
+      "kind": "type",
+      "location": {
+        "line": 34,
+        "path": "src/recipe.ts"
+      },
+      "name": "RecipeInput",
+      "packagePath": ".",
+      "producedBy": "graphql@1.1.0",
+      "signature": {
+        "fields": [
+          {
+            "list": true,
+            "name": "ingredients",
+            "required": false,
+            "type": "String"
+          },
+          {
+            "list": false,
+            "name": "title",
+            "required": true,
+            "type": "String"
+          }
+        ],
+        "kind": "input"
+      },
+      "signatureHash": "sha256:9343b5c838a6bcbc8e7f52046e293d10b9afb5af74e407db94fd8f7e56ed0500"
+    },
+    {
+      "confidence": "high",
+      "contractId": "conformance:type:SearchResult",
+      "dialect": "type-graphql",
+      "exposedVia": "graphql",
+      "kind": "type",
+      "location": {
+        "line": 29,
+        "path": "src/recipe.ts"
+      },
+      "name": "SearchResult",
+      "packagePath": ".",
+      "producedBy": "graphql@1.1.0",
+      "signature": {
+        "kind": "union",
+        "members": [
+          "Cook",
+          "Recipe"
+        ]
+      },
+      "signatureHash": "sha256:d6fc08fd0676dd8449431e5e8e3a6e1fdc2335ed98c82215a5443777146cff6d"
+    }
+  ]
+}

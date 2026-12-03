@@ -1,0 +1,1 @@
+{ "name": "@acme/widgets", "exports": { ".": { "svelte": "./dist/index.js" } }, "dependencies": { "svelte": "^5.0.0", "@acme/cards": "2.0.0" } }

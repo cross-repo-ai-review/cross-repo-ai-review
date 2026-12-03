@@ -1,0 +1,434 @@
+{
+  "exposes": [],
+  "consumes": [
+    {
+      "kind": "http-endpoint",
+      "reference": {
+        "specifier": "/api/open",
+        "name": "GET"
+      },
+      "usages": [
+        {
+          "location": {
+            "path": "src/api.ts",
+            "line": 31
+          },
+          "snippet": "fetch('/api/open', { headers: SHARED })",
+          "details": {
+            "client": "fetch"
+          }
+        }
+      ],
+      "confidence": "high",
+      "evidence": "http-call",
+      "dialect": "js-clients",
+      "packagePath": ".",
+      "producedBy": "http-client@1.10.0"
+    },
+    {
+      "kind": "http-endpoint",
+      "reference": {
+        "specifier": "/api/products/bulk",
+        "name": "POST"
+      },
+      "usages": [
+        {
+          "location": {
+            "path": "src/send.ts",
+            "line": 2
+          },
+          "snippet": "fetch('/api/products/bulk', { method: 'POST', body: JSON.stringify({ owner, lines }) })",
+          "details": {
+            "client": "fetch",
+            "sendsFields": {
+              "lines": [
+                2
+              ],
+              "owner": [
+                2
+              ]
+            }
+          }
+        },
+        {
+          "location": {
+            "path": "src/orders.ts",
+            "line": 3
+          },
+          "details": {
+            "client": "fetch",
+            "sendsFields": {
+              "lines[].price": [
+                5
+              ],
+              "lines[].sku": [
+                3
+              ]
+            }
+          }
+        }
+      ],
+      "confidence": "high",
+      "evidence": "http-call",
+      "dialect": "js-clients",
+      "packagePath": ".",
+      "producedBy": "http-client@1.10.0"
+    },
+    {
+      "kind": "http-endpoint",
+      "reference": {
+        "specifier": "/api/products/{id}/reserve",
+        "name": "POST"
+      },
+      "usages": [
+        {
+          "location": {
+            "path": "src/api.ts",
+            "line": 20
+          },
+          "snippet": "fetch(`/api/products/${id}/reserve`, { method: 'POST' })",
+          "details": {
+            "client": "fetch",
+            "statusChecks": {
+              "404": [
+                23
+              ],
+              "409": [
+                21
+              ]
+            }
+          }
+        }
+      ],
+      "confidence": "high",
+      "evidence": "http-call",
+      "dialect": "js-clients",
+      "packagePath": ".",
+      "producedBy": "http-client@1.10.0"
+    },
+    {
+      "kind": "http-endpoint",
+      "reference": {
+        "specifier": "/api/products/{id}/summary",
+        "name": "GET"
+      },
+      "usages": [
+        {
+          "location": {
+            "path": "src/summary.ts",
+            "line": 4
+          },
+          "snippet": "fetch(`/api/products/${id}/summary`)",
+          "details": {
+            "client": "fetch"
+          }
+        },
+        {
+          "location": {
+            "path": "src/page.ts",
+            "line": 5
+          },
+          "details": {
+            "client": "fetch",
+            "readsFields": {
+              "id": [
+                6
+              ],
+              "price": [
+                5
+              ],
+              "price.amount": [
+                6
+              ],
+              "tags": [
+                5
+              ],
+              "tags[].name": [
+                6
+              ]
+            }
+          }
+        },
+        {
+          "location": {
+            "path": "src/summary.ts",
+            "line": 9
+          },
+          "snippet": "axios.get(`/api/products/${id}/summary`)",
+          "details": {
+            "client": "axios",
+            "readsFields": {
+              "name": [
+                10
+              ]
+            }
+          }
+        }
+      ],
+      "confidence": "high",
+      "evidence": "http-call",
+      "dialect": "js-clients",
+      "packagePath": ".",
+      "producedBy": "http-client@1.10.0"
+    },
+    {
+      "kind": "http-endpoint",
+      "reference": {
+        "specifier": "/api/search",
+        "name": "POST"
+      },
+      "usages": [
+        {
+          "location": {
+            "path": "src/api.ts",
+            "line": 14
+          },
+          "snippet": "$fetch('/api/search', { method: 'POST', body: { q } })",
+          "details": {
+            "client": "ofetch",
+            "sendsFields": {
+              "q": [
+                14
+              ]
+            }
+          }
+        }
+      ],
+      "confidence": "high",
+      "evidence": "http-call",
+      "dialect": "js-clients",
+      "packagePath": ".",
+      "producedBy": "http-client@1.10.0"
+    },
+    {
+      "kind": "http-endpoint",
+      "reference": {
+        "specifier": "/api/secure",
+        "name": "GET"
+      },
+      "usages": [
+        {
+          "location": {
+            "path": "src/api.ts",
+            "line": 30
+          },
+          "snippet": "fetch('/api/secure', { headers: { ...SHARED, 'X-Api-Key': key, 'x-tenant': 't' } })",
+          "details": {
+            "client": "fetch",
+            "sendsHeaders": {
+              "x-api-key": [
+                30
+              ],
+              "x-tenant": [
+                30
+              ]
+            },
+            "spreadsHeaders": true
+          }
+        }
+      ],
+      "confidence": "high",
+      "evidence": "http-call",
+      "dialect": "js-clients",
+      "packagePath": ".",
+      "producedBy": "http-client@1.10.0"
+    },
+    {
+      "kind": "http-endpoint",
+      "reference": {
+        "specifier": "/api/users/{id}",
+        "name": "ANY"
+      },
+      "usages": [
+        {
+          "location": {
+            "path": "src/api.ts",
+            "line": 17
+          },
+          "snippet": "fetch(`/api/users/${id}`, { method })",
+          "details": {
+            "client": "fetch"
+          }
+        }
+      ],
+      "confidence": "possible",
+      "evidence": "http-call",
+      "dialect": "js-clients",
+      "packagePath": ".",
+      "producedBy": "http-client@1.10.0"
+    },
+    {
+      "kind": "http-endpoint",
+      "reference": {
+        "specifier": "/api/users/{id}",
+        "name": "GET"
+      },
+      "usages": [
+        {
+          "location": {
+            "path": "src/api.ts",
+            "line": 16
+          },
+          "snippet": "fetch(`/api/users/${id}`)",
+          "details": {
+            "client": "fetch"
+          }
+        }
+      ],
+      "confidence": "high",
+      "evidence": "http-call",
+      "dialect": "js-clients",
+      "packagePath": ".",
+      "producedBy": "http-client@1.10.0"
+    },
+    {
+      "kind": "http-endpoint",
+      "reference": {
+        "specifier": "https://shop.example.com/api/cart",
+        "name": "DELETE"
+      },
+      "usages": [
+        {
+          "location": {
+            "path": "src/api.ts",
+            "line": 15
+          },
+          "snippet": "axios({ method: 'delete', url: '/api/cart', baseURL: 'https://shop.example.com' })",
+          "details": {
+            "client": "axios"
+          }
+        }
+      ],
+      "confidence": "high",
+      "evidence": "http-call",
+      "dialect": "js-clients",
+      "packagePath": ".",
+      "producedBy": "http-client@1.10.0"
+    },
+    {
+      "kind": "http-endpoint",
+      "reference": {
+        "specifier": "https://status.example.com/ping",
+        "name": "GET"
+      },
+      "usages": [
+        {
+          "location": {
+            "path": "src/api.ts",
+            "line": 13
+          },
+          "snippet": "ofetch('https://status.example.com/ping')",
+          "details": {
+            "client": "ofetch"
+          }
+        }
+      ],
+      "confidence": "high",
+      "evidence": "http-call",
+      "dialect": "js-clients",
+      "packagePath": ".",
+      "producedBy": "http-client@1.10.0"
+    },
+    {
+      "kind": "http-endpoint",
+      "reference": {
+        "specifier": "{env:CATALOG_URL}/v1/products",
+        "name": "GET"
+      },
+      "usages": [
+        {
+          "location": {
+            "path": "src/api.ts",
+            "line": 9
+          },
+          "snippet": "catalog.get('/products')",
+          "details": {
+            "client": "axios"
+          }
+        }
+      ],
+      "confidence": "high",
+      "evidence": "http-call",
+      "dialect": "js-clients",
+      "packagePath": ".",
+      "producedBy": "http-client@1.10.0"
+    },
+    {
+      "kind": "http-endpoint",
+      "reference": {
+        "specifier": "{env:CATALOG_URL}/v1/products",
+        "name": "POST"
+      },
+      "usages": [
+        {
+          "location": {
+            "path": "src/api.ts",
+            "line": 11
+          },
+          "snippet": "catalog.post('/products', body)",
+          "details": {
+            "client": "axios"
+          }
+        }
+      ],
+      "confidence": "high",
+      "evidence": "http-call",
+      "dialect": "js-clients",
+      "packagePath": ".",
+      "producedBy": "http-client@1.10.0"
+    },
+    {
+      "kind": "http-endpoint",
+      "reference": {
+        "specifier": "{env:CATALOG_URL}/v1/products/{id}",
+        "name": "GET"
+      },
+      "usages": [
+        {
+          "location": {
+            "path": "src/api.ts",
+            "line": 10
+          },
+          "snippet": "catalog.get(`/products/${id}?expand=1`)",
+          "details": {
+            "client": "axios",
+            "sendsQuery": {
+              "expand": [
+                10
+              ]
+            }
+          }
+        }
+      ],
+      "confidence": "high",
+      "evidence": "http-call",
+      "dialect": "js-clients",
+      "packagePath": ".",
+      "producedBy": "http-client@1.10.0"
+    },
+    {
+      "kind": "http-endpoint",
+      "reference": {
+        "specifier": "{env:VITE_ORDERS_URL}/orders",
+        "name": "POST"
+      },
+      "usages": [
+        {
+          "location": {
+            "path": "src/api.ts",
+            "line": 12
+          },
+          "snippet": "orders.post('orders', { json: body })",
+          "details": {
+            "client": "ky"
+          }
+        }
+      ],
+      "confidence": "high",
+      "evidence": "http-call",
+      "dialect": "js-clients",
+      "packagePath": ".",
+      "producedBy": "http-client@1.10.0"
+    }
+  ]
+}

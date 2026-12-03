@@ -1,0 +1,779 @@
+{
+  "$comment": "Vue test set: @vueform/multiselect (provider) and five public repos that use its component. The usage list was made without the scanner: a text search for the import and for every <Multiselect> / <multiselect> tag, then every hit read by hand at the pinned commits, plus the places the imported binding is registered (components: { Multiselect }, app.component(...)). Scenarios are patches to the provider at its pinned commit (these repos are not ours to branch). A scenario lists every tag that passes the changed prop, event or slot, and every tag that spreads an object with v-bind, which may carry it. Every usage and scenario is found: the thresholds are the level reached, so a regression fails the run.",
+  "title": "Vue test set (@vueform/multiselect)",
+  "thresholds": {
+    "minRecall": 1,
+    "maxFalsePositives": 0,
+    "knownFailingScenarios": []
+  },
+  "repos": {
+    "multiselect": {
+      "url": "https://github.com/vueform/multiselect.git",
+      "main": "e07dad60cf924a711902c0220243578c67ffed35"
+    },
+    "anonaddy": {
+      "url": "https://github.com/anonaddy/anonaddy.git",
+      "main": "0315a78015ae8a0f0f5fbeccf1d53bae7b3d27cc"
+    },
+    "d2s": {
+      "url": "https://github.com/dschu012/d2s-editor.git",
+      "main": "c8b45502852e4f23831f5178fbb2ad68fc4cd907"
+    },
+    "terraboard": {
+      "url": "https://github.com/camptocamp/terraboard.git",
+      "main": "6f6b6b60f5f05defcf1792aca5278824305ca76e"
+    },
+    "analytics": {
+      "url": "https://github.com/BayBreezy/analytics-ui.git",
+      "main": "8461de5de6a2db8a81ba31f9f3c32074e8da1ca2"
+    },
+    "journal": {
+      "url": "https://github.com/mingue/journal-viewer.git",
+      "main": "f622d3421a12965382b8eb8ce38a5279c4abea7a"
+    }
+  },
+  "importLines": {
+    "anonaddy": {
+      "resources/js/Pages/Aliases/Edit.vue": [[213, 213]],
+      "resources/js/Pages/Aliases/Index.vue": [[1614, 1614]],
+      "resources/js/Pages/Domains/Index.vue": [[659, 659]],
+      "resources/js/Pages/FailedDeliveries.vue": [[573, 573]],
+      "resources/js/Pages/Rules.vue": [[1154, 1154]],
+      "resources/js/Pages/Usernames/Index.vue": [[428, 428]]
+    },
+    "d2s": {
+      "src/main.js": [[4, 5]]
+    },
+    "terraboard": {
+      "static/terraboard-vuejs/src/components/Navbar.vue": [[83, 83]],
+      "static/terraboard-vuejs/src/views/PlansExplorer.vue": [[83, 83]],
+      "static/terraboard-vuejs/src/views/Search.vue": [[127, 127]],
+      "static/terraboard-vuejs/src/main.ts": [[6, 6]]
+    },
+    "analytics": {
+      "app/components/Ui/Vee/MultiSelect.vue": [
+        [62, 62],
+        [66, 66]
+      ]
+    },
+    "journal": {
+      "src/components/FilterSidebar.vue": [
+        [6, 6],
+        [11, 11]
+      ]
+    }
+  },
+  "usages": [
+    {
+      "consumer": "analytics",
+      "file": "app/components/Ui/Vee/MultiSelect.vue",
+      "line": 9,
+      "provider": "multiselect",
+      "module": "@vueform/multiselect",
+      "export": "default"
+    },
+    {
+      "consumer": "anonaddy",
+      "file": "resources/js/Pages/Aliases/Edit.vue",
+      "line": 148,
+      "provider": "multiselect",
+      "module": "@vueform/multiselect",
+      "export": "default"
+    },
+    {
+      "consumer": "anonaddy",
+      "file": "resources/js/Pages/Aliases/Index.vue",
+      "line": 973,
+      "provider": "multiselect",
+      "module": "@vueform/multiselect",
+      "export": "default"
+    },
+    {
+      "consumer": "anonaddy",
+      "file": "resources/js/Pages/Aliases/Index.vue",
+      "line": 997,
+      "provider": "multiselect",
+      "module": "@vueform/multiselect",
+      "export": "default"
+    },
+    {
+      "consumer": "anonaddy",
+      "file": "resources/js/Pages/Aliases/Index.vue",
+      "line": 1040,
+      "provider": "multiselect",
+      "module": "@vueform/multiselect",
+      "export": "default"
+    },
+    {
+      "consumer": "anonaddy",
+      "file": "resources/js/Pages/Aliases/Index.vue",
+      "line": 1083,
+      "provider": "multiselect",
+      "module": "@vueform/multiselect",
+      "export": "default"
+    },
+    {
+      "consumer": "anonaddy",
+      "file": "resources/js/Pages/Aliases/Index.vue",
+      "line": 1132,
+      "provider": "multiselect",
+      "module": "@vueform/multiselect",
+      "export": "default"
+    },
+    {
+      "consumer": "anonaddy",
+      "file": "resources/js/Pages/Aliases/Index.vue",
+      "line": 1180,
+      "provider": "multiselect",
+      "module": "@vueform/multiselect",
+      "export": "default"
+    },
+    {
+      "consumer": "anonaddy",
+      "file": "resources/js/Pages/Domains/Index.vue",
+      "line": 539,
+      "provider": "multiselect",
+      "module": "@vueform/multiselect",
+      "export": "default"
+    },
+    {
+      "consumer": "anonaddy",
+      "file": "resources/js/Pages/FailedDeliveries.vue",
+      "line": 345,
+      "provider": "multiselect",
+      "module": "@vueform/multiselect",
+      "export": "default"
+    },
+    {
+      "consumer": "anonaddy",
+      "file": "resources/js/Pages/Rules.vue",
+      "line": 509,
+      "provider": "multiselect",
+      "module": "@vueform/multiselect",
+      "export": "default"
+    },
+    {
+      "consumer": "anonaddy",
+      "file": "resources/js/Pages/Rules.vue",
+      "line": 946,
+      "provider": "multiselect",
+      "module": "@vueform/multiselect",
+      "export": "default"
+    },
+    {
+      "consumer": "anonaddy",
+      "file": "resources/js/Pages/Usernames/Index.vue",
+      "line": 288,
+      "provider": "multiselect",
+      "module": "@vueform/multiselect",
+      "export": "default"
+    },
+    {
+      "consumer": "d2s",
+      "file": "src/components/App.vue",
+      "line": 45,
+      "provider": "multiselect",
+      "module": "@vueform/multiselect",
+      "export": "default"
+    },
+    {
+      "consumer": "d2s",
+      "file": "src/components/App.vue",
+      "line": 49,
+      "provider": "multiselect",
+      "module": "@vueform/multiselect",
+      "export": "default"
+    },
+    {
+      "consumer": "d2s",
+      "file": "src/components/inventory/ItemEditor.vue",
+      "line": 28,
+      "provider": "multiselect",
+      "module": "@vueform/multiselect",
+      "export": "default"
+    },
+    {
+      "consumer": "d2s",
+      "file": "src/components/inventory/ItemEditor.vue",
+      "line": 33,
+      "provider": "multiselect",
+      "module": "@vueform/multiselect",
+      "export": "default"
+    },
+    {
+      "consumer": "d2s",
+      "file": "src/components/inventory/ItemEditor.vue",
+      "line": 36,
+      "provider": "multiselect",
+      "module": "@vueform/multiselect",
+      "export": "default"
+    },
+    {
+      "consumer": "d2s",
+      "file": "src/components/inventory/ItemEditor.vue",
+      "line": 41,
+      "provider": "multiselect",
+      "module": "@vueform/multiselect",
+      "export": "default"
+    },
+    {
+      "consumer": "d2s",
+      "file": "src/components/inventory/ItemEditor.vue",
+      "line": 44,
+      "provider": "multiselect",
+      "module": "@vueform/multiselect",
+      "export": "default"
+    },
+    {
+      "consumer": "d2s",
+      "file": "src/components/inventory/ItemEditor.vue",
+      "line": 51,
+      "provider": "multiselect",
+      "module": "@vueform/multiselect",
+      "export": "default"
+    },
+    {
+      "consumer": "d2s",
+      "file": "src/components/inventory/ItemStatsEditor.vue",
+      "line": 8,
+      "provider": "multiselect",
+      "module": "@vueform/multiselect",
+      "export": "default"
+    },
+    {
+      "consumer": "d2s",
+      "file": "src/components/inventory/ItemStatsEditor.vue",
+      "line": 12,
+      "provider": "multiselect",
+      "module": "@vueform/multiselect",
+      "export": "default"
+    },
+    {
+      "consumer": "d2s",
+      "file": "src/components/inventory/ItemStatsEditor.vue",
+      "line": 15,
+      "provider": "multiselect",
+      "module": "@vueform/multiselect",
+      "export": "default"
+    },
+    {
+      "consumer": "d2s",
+      "file": "src/components/inventory/ItemStatsEditor.vue",
+      "line": 18,
+      "provider": "multiselect",
+      "module": "@vueform/multiselect",
+      "export": "default"
+    },
+    {
+      "consumer": "d2s",
+      "file": "src/main.js",
+      "line": 14,
+      "provider": "multiselect",
+      "module": "@vueform/multiselect",
+      "export": "default"
+    },
+    {
+      "consumer": "journal",
+      "file": "src/components/FilterSidebar.vue",
+      "line": 179,
+      "provider": "multiselect",
+      "module": "@vueform/multiselect",
+      "export": "default"
+    },
+    {
+      "consumer": "journal",
+      "file": "src/components/FilterSidebar.vue",
+      "line": 185,
+      "provider": "multiselect",
+      "module": "@vueform/multiselect",
+      "export": "default"
+    },
+    {
+      "consumer": "journal",
+      "file": "src/components/FilterSidebar.vue",
+      "line": 191,
+      "provider": "multiselect",
+      "module": "@vueform/multiselect",
+      "export": "default"
+    },
+    {
+      "consumer": "terraboard",
+      "file": "static/terraboard-vuejs/src/components/Navbar.vue",
+      "line": 39,
+      "provider": "multiselect",
+      "module": "@vueform/multiselect",
+      "export": "default"
+    },
+    {
+      "consumer": "terraboard",
+      "file": "static/terraboard-vuejs/src/components/Navbar.vue",
+      "line": 160,
+      "provider": "multiselect",
+      "module": "@vueform/multiselect",
+      "export": "default"
+    },
+    {
+      "consumer": "terraboard",
+      "file": "static/terraboard-vuejs/src/views/PlansExplorer.vue",
+      "line": 5,
+      "provider": "multiselect",
+      "module": "@vueform/multiselect",
+      "export": "default"
+    },
+    {
+      "consumer": "terraboard",
+      "file": "static/terraboard-vuejs/src/views/PlansExplorer.vue",
+      "line": 90,
+      "provider": "multiselect",
+      "module": "@vueform/multiselect",
+      "export": "default"
+    },
+    {
+      "consumer": "terraboard",
+      "file": "static/terraboard-vuejs/src/views/Search.vue",
+      "line": 5,
+      "provider": "multiselect",
+      "module": "@vueform/multiselect",
+      "export": "default"
+    },
+    {
+      "consumer": "terraboard",
+      "file": "static/terraboard-vuejs/src/views/Search.vue",
+      "line": 18,
+      "provider": "multiselect",
+      "module": "@vueform/multiselect",
+      "export": "default"
+    },
+    {
+      "consumer": "terraboard",
+      "file": "static/terraboard-vuejs/src/views/Search.vue",
+      "line": 31,
+      "provider": "multiselect",
+      "module": "@vueform/multiselect",
+      "export": "default"
+    },
+    {
+      "consumer": "terraboard",
+      "file": "static/terraboard-vuejs/src/views/Search.vue",
+      "line": 44,
+      "provider": "multiselect",
+      "module": "@vueform/multiselect",
+      "export": "default"
+    },
+    {
+      "consumer": "terraboard",
+      "file": "static/terraboard-vuejs/src/views/Search.vue",
+      "line": 134,
+      "provider": "multiselect",
+      "module": "@vueform/multiselect",
+      "export": "default"
+    }
+  ],
+  "scenarios": [
+    {
+      "name": "remove-searchable",
+      "repo": "multiselect",
+      "patch": "scenarios/remove-searchable.patch",
+      "expect": "breaks",
+      "sites": [
+        {
+          "consumer": "analytics",
+          "file": "app/components/Ui/Vee/MultiSelect.vue",
+          "line": 9
+        },
+        {
+          "consumer": "anonaddy",
+          "file": "resources/js/Pages/Aliases/Edit.vue",
+          "line": 148
+        },
+        {
+          "consumer": "anonaddy",
+          "file": "resources/js/Pages/Aliases/Index.vue",
+          "line": 973
+        },
+        {
+          "consumer": "anonaddy",
+          "file": "resources/js/Pages/Aliases/Index.vue",
+          "line": 997
+        },
+        {
+          "consumer": "anonaddy",
+          "file": "resources/js/Pages/Aliases/Index.vue",
+          "line": 1040
+        },
+        {
+          "consumer": "anonaddy",
+          "file": "resources/js/Pages/Aliases/Index.vue",
+          "line": 1083
+        },
+        {
+          "consumer": "anonaddy",
+          "file": "resources/js/Pages/Aliases/Index.vue",
+          "line": 1132
+        },
+        {
+          "consumer": "anonaddy",
+          "file": "resources/js/Pages/Aliases/Index.vue",
+          "line": 1180
+        },
+        {
+          "consumer": "anonaddy",
+          "file": "resources/js/Pages/Domains/Index.vue",
+          "line": 539
+        },
+        {
+          "consumer": "anonaddy",
+          "file": "resources/js/Pages/FailedDeliveries.vue",
+          "line": 345
+        },
+        {
+          "consumer": "anonaddy",
+          "file": "resources/js/Pages/Rules.vue",
+          "line": 509
+        },
+        {
+          "consumer": "anonaddy",
+          "file": "resources/js/Pages/Rules.vue",
+          "line": 946
+        },
+        {
+          "consumer": "anonaddy",
+          "file": "resources/js/Pages/Usernames/Index.vue",
+          "line": 288
+        },
+        {
+          "consumer": "d2s",
+          "file": "src/components/App.vue",
+          "line": 45
+        },
+        {
+          "consumer": "d2s",
+          "file": "src/components/App.vue",
+          "line": 49
+        },
+        {
+          "consumer": "d2s",
+          "file": "src/components/inventory/ItemEditor.vue",
+          "line": 28
+        },
+        {
+          "consumer": "d2s",
+          "file": "src/components/inventory/ItemEditor.vue",
+          "line": 33
+        },
+        {
+          "consumer": "d2s",
+          "file": "src/components/inventory/ItemEditor.vue",
+          "line": 36
+        },
+        {
+          "consumer": "d2s",
+          "file": "src/components/inventory/ItemEditor.vue",
+          "line": 41
+        },
+        {
+          "consumer": "d2s",
+          "file": "src/components/inventory/ItemEditor.vue",
+          "line": 44
+        },
+        {
+          "consumer": "d2s",
+          "file": "src/components/inventory/ItemEditor.vue",
+          "line": 51
+        },
+        {
+          "consumer": "d2s",
+          "file": "src/components/inventory/ItemStatsEditor.vue",
+          "line": 8
+        },
+        {
+          "consumer": "d2s",
+          "file": "src/components/inventory/ItemStatsEditor.vue",
+          "line": 12
+        },
+        {
+          "consumer": "d2s",
+          "file": "src/components/inventory/ItemStatsEditor.vue",
+          "line": 15
+        },
+        {
+          "consumer": "d2s",
+          "file": "src/components/inventory/ItemStatsEditor.vue",
+          "line": 18
+        },
+        {
+          "consumer": "journal",
+          "file": "src/components/FilterSidebar.vue",
+          "line": 179
+        },
+        {
+          "consumer": "journal",
+          "file": "src/components/FilterSidebar.vue",
+          "line": 185
+        },
+        {
+          "consumer": "journal",
+          "file": "src/components/FilterSidebar.vue",
+          "line": 191
+        },
+        {
+          "consumer": "terraboard",
+          "file": "static/terraboard-vuejs/src/components/Navbar.vue",
+          "line": 39
+        },
+        {
+          "consumer": "terraboard",
+          "file": "static/terraboard-vuejs/src/views/PlansExplorer.vue",
+          "line": 5
+        },
+        {
+          "consumer": "terraboard",
+          "file": "static/terraboard-vuejs/src/views/Search.vue",
+          "line": 5
+        },
+        {
+          "consumer": "terraboard",
+          "file": "static/terraboard-vuejs/src/views/Search.vue",
+          "line": 18
+        },
+        {
+          "consumer": "terraboard",
+          "file": "static/terraboard-vuejs/src/views/Search.vue",
+          "line": 31
+        },
+        {
+          "consumer": "terraboard",
+          "file": "static/terraboard-vuejs/src/views/Search.vue",
+          "line": 44
+        }
+      ]
+    },
+    {
+      "name": "remove-can-clear",
+      "repo": "multiselect",
+      "patch": "scenarios/remove-can-clear.patch",
+      "expect": "breaks",
+      "sites": [
+        {
+          "consumer": "analytics",
+          "file": "app/components/Ui/Vee/MultiSelect.vue",
+          "line": 9
+        },
+        {
+          "consumer": "d2s",
+          "file": "src/components/inventory/ItemEditor.vue",
+          "line": 28
+        },
+        {
+          "consumer": "d2s",
+          "file": "src/components/inventory/ItemEditor.vue",
+          "line": 33
+        },
+        {
+          "consumer": "d2s",
+          "file": "src/components/inventory/ItemEditor.vue",
+          "line": 36
+        },
+        {
+          "consumer": "d2s",
+          "file": "src/components/inventory/ItemEditor.vue",
+          "line": 41
+        },
+        {
+          "consumer": "d2s",
+          "file": "src/components/inventory/ItemEditor.vue",
+          "line": 44
+        },
+        {
+          "consumer": "d2s",
+          "file": "src/components/inventory/ItemEditor.vue",
+          "line": 51
+        },
+        {
+          "consumer": "d2s",
+          "file": "src/components/inventory/ItemStatsEditor.vue",
+          "line": 8
+        },
+        {
+          "consumer": "d2s",
+          "file": "src/components/inventory/ItemStatsEditor.vue",
+          "line": 12
+        },
+        {
+          "consumer": "d2s",
+          "file": "src/components/inventory/ItemStatsEditor.vue",
+          "line": 15
+        },
+        {
+          "consumer": "d2s",
+          "file": "src/components/inventory/ItemStatsEditor.vue",
+          "line": 18
+        },
+        {
+          "consumer": "terraboard",
+          "file": "static/terraboard-vuejs/src/components/Navbar.vue",
+          "line": 39
+        }
+      ]
+    },
+    {
+      "name": "rename-select-event",
+      "repo": "multiselect",
+      "patch": "scenarios/rename-select-event.patch",
+      "expect": "breaks",
+      "sites": [
+        {
+          "consumer": "analytics",
+          "file": "app/components/Ui/Vee/MultiSelect.vue",
+          "line": 9
+        },
+        {
+          "consumer": "terraboard",
+          "file": "static/terraboard-vuejs/src/components/Navbar.vue",
+          "line": 39
+        },
+        {
+          "consumer": "terraboard",
+          "file": "static/terraboard-vuejs/src/views/PlansExplorer.vue",
+          "line": 5
+        },
+        {
+          "consumer": "terraboard",
+          "file": "static/terraboard-vuejs/src/views/Search.vue",
+          "line": 5
+        },
+        {
+          "consumer": "terraboard",
+          "file": "static/terraboard-vuejs/src/views/Search.vue",
+          "line": 18
+        },
+        {
+          "consumer": "terraboard",
+          "file": "static/terraboard-vuejs/src/views/Search.vue",
+          "line": 31
+        },
+        {
+          "consumer": "terraboard",
+          "file": "static/terraboard-vuejs/src/views/Search.vue",
+          "line": 44
+        }
+      ]
+    },
+    {
+      "name": "require-options",
+      "repo": "multiselect",
+      "patch": "scenarios/require-options.patch",
+      "expect": "at-risk",
+      "sites": [
+        {
+          "consumer": "analytics",
+          "file": "app/components/Ui/Vee/MultiSelect.vue",
+          "line": 9
+        },
+        {
+          "consumer": "terraboard",
+          "file": "static/terraboard-vuejs/src/components/Navbar.vue",
+          "line": 39
+        }
+      ]
+    },
+    {
+      "name": "rename-track-by",
+      "repo": "multiselect",
+      "patch": "scenarios/rename-track-by.patch",
+      "expect": "breaks",
+      "sites": [
+        {
+          "consumer": "analytics",
+          "file": "app/components/Ui/Vee/MultiSelect.vue",
+          "line": 9
+        },
+        {
+          "consumer": "anonaddy",
+          "file": "resources/js/Pages/Aliases/Edit.vue",
+          "line": 148
+        },
+        {
+          "consumer": "anonaddy",
+          "file": "resources/js/Pages/Aliases/Index.vue",
+          "line": 973
+        },
+        {
+          "consumer": "anonaddy",
+          "file": "resources/js/Pages/Aliases/Index.vue",
+          "line": 997
+        },
+        {
+          "consumer": "anonaddy",
+          "file": "resources/js/Pages/Aliases/Index.vue",
+          "line": 1040
+        },
+        {
+          "consumer": "anonaddy",
+          "file": "resources/js/Pages/Aliases/Index.vue",
+          "line": 1083
+        },
+        {
+          "consumer": "anonaddy",
+          "file": "resources/js/Pages/Aliases/Index.vue",
+          "line": 1132
+        },
+        {
+          "consumer": "anonaddy",
+          "file": "resources/js/Pages/Aliases/Index.vue",
+          "line": 1180
+        },
+        {
+          "consumer": "anonaddy",
+          "file": "resources/js/Pages/Domains/Index.vue",
+          "line": 539
+        },
+        {
+          "consumer": "anonaddy",
+          "file": "resources/js/Pages/FailedDeliveries.vue",
+          "line": 345
+        },
+        {
+          "consumer": "anonaddy",
+          "file": "resources/js/Pages/Rules.vue",
+          "line": 509
+        },
+        {
+          "consumer": "anonaddy",
+          "file": "resources/js/Pages/Rules.vue",
+          "line": 946
+        },
+        {
+          "consumer": "anonaddy",
+          "file": "resources/js/Pages/Usernames/Index.vue",
+          "line": 288
+        },
+        {
+          "consumer": "terraboard",
+          "file": "static/terraboard-vuejs/src/components/Navbar.vue",
+          "line": 39
+        }
+      ]
+    },
+    {
+      "name": "remove-clear-slot",
+      "repo": "multiselect",
+      "patch": "scenarios/remove-clear-slot.patch",
+      "expect": "breaks",
+      "sites": [
+        {
+          "consumer": "analytics",
+          "file": "app/components/Ui/Vee/MultiSelect.vue",
+          "line": 9
+        }
+      ]
+    },
+    {
+      "name": "add-optional-prop",
+      "repo": "multiselect",
+      "patch": "scenarios/add-optional-prop.patch",
+      "expect": "safe",
+      "sites": []
+    }
+  ]
+}

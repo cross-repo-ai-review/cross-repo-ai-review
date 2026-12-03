@@ -1,0 +1,1960 @@
+{
+  "consumes": [
+    {
+      "confidence": "possible",
+      "dialect": "orm-queries",
+      "evidence": "orm-query",
+      "kind": "db-column",
+      "packagePath": ".",
+      "producedBy": "db-schema@1.1.0",
+      "reference": {
+        "name": "Products.price",
+        "specifier": "db"
+      },
+      "usages": [
+        {
+          "details": {
+            "actions": [
+              "select"
+            ]
+          },
+          "location": {
+            "line": 28,
+            "path": "src/sequelize.ts"
+          },
+          "snippet": "Product.findOne({ where: { price: 1 } })"
+        }
+      ]
+    },
+    {
+      "confidence": "high",
+      "dialect": "orm-queries",
+      "evidence": "orm-query",
+      "kind": "db-column",
+      "packagePath": ".",
+      "producedBy": "db-schema@1.1.0",
+      "reference": {
+        "name": "accounts.created_at",
+        "specifier": "db"
+      },
+      "usages": [
+        {
+          "details": {
+            "actions": [
+              "select"
+            ]
+          },
+          "location": {
+            "line": 20,
+            "path": "src/drizzle.ts"
+          },
+          "snippet": "db.select().from(accounts).where(eq(accounts.email, 'x')).orderBy(accounts.createdAt)"
+        }
+      ]
+    },
+    {
+      "confidence": "high",
+      "dialect": "orm-queries",
+      "evidence": "orm-query",
+      "kind": "db-column",
+      "packagePath": ".",
+      "producedBy": "db-schema@1.1.0",
+      "reference": {
+        "name": "accounts.email_address",
+        "specifier": "db"
+      },
+      "usages": [
+        {
+          "details": {
+            "actions": [
+              "select"
+            ]
+          },
+          "location": {
+            "line": 20,
+            "path": "src/drizzle.ts"
+          },
+          "snippet": "db.select().from(accounts).where(eq(accounts.email, 'x')).orderBy(accounts.createdAt)"
+        },
+        {
+          "details": {
+            "actions": [
+              "insert"
+            ]
+          },
+          "location": {
+            "line": 22,
+            "path": "src/drizzle.ts"
+          },
+          "snippet": "db.insert(accounts).values({ email: 'x' })"
+        },
+        {
+          "details": {
+            "actions": [
+              "update"
+            ]
+          },
+          "location": {
+            "line": 24,
+            "path": "src/drizzle.ts"
+          },
+          "snippet": "db.update(accounts).set({ email: 'y' }).where(eq(accounts.id, 1))"
+        },
+        {
+          "details": {
+            "actions": [
+              "select"
+            ]
+          },
+          "location": {
+            "line": 29,
+            "path": "src/drizzle.ts"
+          },
+          "snippet": "db"
+        }
+      ]
+    },
+    {
+      "confidence": "high",
+      "dialect": "orm-queries",
+      "evidence": "orm-query",
+      "kind": "db-column",
+      "packagePath": ".",
+      "producedBy": "db-schema@1.1.0",
+      "reference": {
+        "name": "accounts.id",
+        "specifier": "db"
+      },
+      "usages": [
+        {
+          "details": {
+            "actions": [
+              "select"
+            ]
+          },
+          "location": {
+            "line": 24,
+            "path": "src/drizzle.ts"
+          },
+          "snippet": "db.update(accounts).set({ email: 'y' }).where(eq(accounts.id, 1))"
+        },
+        {
+          "details": {
+            "actions": [
+              "select"
+            ]
+          },
+          "location": {
+            "line": 26,
+            "path": "src/drizzle.ts"
+          },
+          "snippet": "db.delete(accounts).where(eq(accounts.id, 1))"
+        },
+        {
+          "details": {
+            "actions": [
+              "select"
+            ]
+          },
+          "location": {
+            "line": 29,
+            "path": "src/drizzle.ts"
+          },
+          "snippet": "db"
+        }
+      ]
+    },
+    {
+      "confidence": "high",
+      "dialect": "orm-queries",
+      "evidence": "orm-query",
+      "kind": "db-column",
+      "packagePath": ".",
+      "producedBy": "db-schema@1.1.0",
+      "reference": {
+        "name": "audit.action",
+        "specifier": "db"
+      },
+      "usages": [
+        {
+          "details": {
+            "actions": [
+              "insert"
+            ]
+          },
+          "location": {
+            "line": 22,
+            "path": "src/knex.ts"
+          },
+          "snippet": "trx('audit').insert({ action: 'x' })"
+        }
+      ]
+    },
+    {
+      "confidence": "high",
+      "dialect": "orm-queries",
+      "evidence": "orm-query",
+      "kind": "db-column",
+      "packagePath": ".",
+      "producedBy": "db-schema@1.1.0",
+      "reference": {
+        "name": "customers.email",
+        "specifier": "db"
+      },
+      "usages": [
+        {
+          "details": {
+            "actions": [
+              "select"
+            ]
+          },
+          "location": {
+            "line": 20,
+            "path": "src/sequelize.ts"
+          },
+          "snippet": "Customer.findAll({ where: { email }, attributes: ['fullName'], order: [['fullName', 'ASC']] })"
+        },
+        {
+          "details": {
+            "actions": [
+              "insert"
+            ]
+          },
+          "location": {
+            "line": 22,
+            "path": "src/sequelize.ts"
+          },
+          "snippet": "Customer.create({ fullName: 'A', email: 'a@b' })"
+        },
+        {
+          "details": {
+            "actions": [
+              "select"
+            ]
+          },
+          "location": {
+            "line": 24,
+            "path": "src/sequelize.ts"
+          },
+          "snippet": "Customer.update({ fullName: 'B' }, { where: { email: 'a@b' } })"
+        },
+        {
+          "details": {
+            "actions": [
+              "select"
+            ]
+          },
+          "location": {
+            "line": 26,
+            "path": "src/sequelize.ts"
+          },
+          "snippet": "Customer.destroy({ where: { email: 'a@b' } })"
+        }
+      ]
+    },
+    {
+      "confidence": "high",
+      "dialect": "orm-queries",
+      "evidence": "orm-query",
+      "kind": "db-column",
+      "packagePath": ".",
+      "producedBy": "db-schema@1.1.0",
+      "reference": {
+        "name": "customers.full_name",
+        "specifier": "db"
+      },
+      "usages": [
+        {
+          "details": {
+            "actions": [
+              "select"
+            ]
+          },
+          "location": {
+            "line": 20,
+            "path": "src/sequelize.ts"
+          },
+          "snippet": "Customer.findAll({ where: { email }, attributes: ['fullName'], order: [['fullName', 'ASC']] })"
+        },
+        {
+          "details": {
+            "actions": [
+              "insert"
+            ]
+          },
+          "location": {
+            "line": 22,
+            "path": "src/sequelize.ts"
+          },
+          "snippet": "Customer.create({ fullName: 'A', email: 'a@b' })"
+        },
+        {
+          "details": {
+            "actions": [
+              "update"
+            ]
+          },
+          "location": {
+            "line": 24,
+            "path": "src/sequelize.ts"
+          },
+          "snippet": "Customer.update({ fullName: 'B' }, { where: { email: 'a@b' } })"
+        }
+      ]
+    },
+    {
+      "confidence": "high",
+      "dialect": "orm-queries",
+      "evidence": "orm-query",
+      "kind": "db-column",
+      "packagePath": ".",
+      "producedBy": "db-schema@1.1.0",
+      "reference": {
+        "name": "invoices.account_id",
+        "specifier": "db"
+      },
+      "usages": [
+        {
+          "details": {
+            "actions": [
+              "select"
+            ]
+          },
+          "location": {
+            "line": 29,
+            "path": "src/drizzle.ts"
+          },
+          "snippet": "db"
+        }
+      ]
+    },
+    {
+      "confidence": "high",
+      "dialect": "orm-queries",
+      "evidence": "orm-query",
+      "kind": "db-column",
+      "packagePath": ".",
+      "producedBy": "db-schema@1.1.0",
+      "reference": {
+        "name": "invoices.total",
+        "specifier": "db"
+      },
+      "usages": [
+        {
+          "details": {
+            "actions": [
+              "select"
+            ]
+          },
+          "location": {
+            "line": 29,
+            "path": "src/drizzle.ts"
+          },
+          "snippet": "db"
+        }
+      ]
+    },
+    {
+      "confidence": "high",
+      "dialect": "orm-queries",
+      "evidence": "orm-query",
+      "kind": "db-column",
+      "packagePath": ".",
+      "producedBy": "db-schema@1.1.0",
+      "reference": {
+        "name": "members.display_name",
+        "specifier": "db"
+      },
+      "usages": [
+        {
+          "details": {
+            "actions": [
+              "select"
+            ]
+          },
+          "location": {
+            "line": 15,
+            "path": "src/typeorm.ts"
+          },
+          "snippet": "this.members.find({"
+        },
+        {
+          "details": {
+            "actions": [
+              "insert"
+            ]
+          },
+          "location": {
+            "line": 22,
+            "path": "src/typeorm.ts"
+          },
+          "snippet": "this.members.insert({ displayName: 'a', email: 'b' })"
+        },
+        {
+          "details": {
+            "actions": [
+              "update"
+            ]
+          },
+          "location": {
+            "line": 25,
+            "path": "src/typeorm.ts"
+          },
+          "snippet": "this.members.update({ email: 'b' }, { displayName: 'c' })"
+        }
+      ]
+    },
+    {
+      "confidence": "high",
+      "dialect": "orm-queries",
+      "evidence": "orm-query",
+      "kind": "db-column",
+      "packagePath": ".",
+      "producedBy": "db-schema@1.1.0",
+      "reference": {
+        "name": "members.email",
+        "specifier": "db"
+      },
+      "usages": [
+        {
+          "details": {
+            "actions": [
+              "select"
+            ]
+          },
+          "location": {
+            "line": 15,
+            "path": "src/typeorm.ts"
+          },
+          "snippet": "this.members.find({"
+        },
+        {
+          "details": {
+            "actions": [
+              "insert"
+            ]
+          },
+          "location": {
+            "line": 22,
+            "path": "src/typeorm.ts"
+          },
+          "snippet": "this.members.insert({ displayName: 'a', email: 'b' })"
+        },
+        {
+          "details": {
+            "actions": [
+              "select"
+            ]
+          },
+          "location": {
+            "line": 25,
+            "path": "src/typeorm.ts"
+          },
+          "snippet": "this.members.update({ email: 'b' }, { displayName: 'c' })"
+        }
+      ]
+    },
+    {
+      "confidence": "high",
+      "dialect": "orm-queries",
+      "evidence": "orm-query",
+      "kind": "db-column",
+      "packagePath": ".",
+      "producedBy": "db-schema@1.1.0",
+      "reference": {
+        "name": "members.id",
+        "specifier": "db"
+      },
+      "usages": [
+        {
+          "details": {
+            "actions": [
+              "select"
+            ]
+          },
+          "location": {
+            "line": 28,
+            "path": "src/typeorm.ts"
+          },
+          "snippet": "this.members.delete({ id: 1 })"
+        },
+        {
+          "details": {
+            "actions": [
+              "select"
+            ]
+          },
+          "location": {
+            "line": 32,
+            "path": "src/typeorm.ts"
+          },
+          "snippet": "m.findOne(Member, { where: { id: 1 } })"
+        }
+      ]
+    },
+    {
+      "confidence": "high",
+      "dialect": "orm-queries",
+      "evidence": "orm-query",
+      "kind": "db-column",
+      "packagePath": ".",
+      "producedBy": "db-schema@1.1.0",
+      "reference": {
+        "name": "orders.status",
+        "specifier": "db"
+      },
+      "usages": [
+        {
+          "details": {
+            "actions": [
+              "select"
+            ]
+          },
+          "location": {
+            "line": 15,
+            "path": "src/knex.ts"
+          },
+          "snippet": "db('orders as o')"
+        }
+      ]
+    },
+    {
+      "confidence": "high",
+      "dialect": "orm-queries",
+      "evidence": "orm-query",
+      "kind": "db-column",
+      "packagePath": ".",
+      "producedBy": "db-schema@1.1.0",
+      "reference": {
+        "name": "orders.total",
+        "specifier": "db"
+      },
+      "usages": [
+        {
+          "details": {
+            "actions": [
+              "select"
+            ]
+          },
+          "location": {
+            "line": 15,
+            "path": "src/knex.ts"
+          },
+          "snippet": "db('orders as o')"
+        }
+      ]
+    },
+    {
+      "confidence": "high",
+      "dialect": "orm-queries",
+      "evidence": "orm-query",
+      "kind": "db-column",
+      "packagePath": ".",
+      "producedBy": "db-schema@1.1.0",
+      "reference": {
+        "name": "orders.user_id",
+        "specifier": "db"
+      },
+      "usages": [
+        {
+          "details": {
+            "actions": [
+              "select"
+            ]
+          },
+          "location": {
+            "line": 15,
+            "path": "src/knex.ts"
+          },
+          "snippet": "db('orders as o')"
+        }
+      ]
+    },
+    {
+      "confidence": "high",
+      "dialect": "orm-queries",
+      "evidence": "orm-query",
+      "kind": "db-column",
+      "packagePath": ".",
+      "producedBy": "db-schema@1.1.0",
+      "reference": {
+        "name": "person.first_name",
+        "specifier": "db"
+      },
+      "usages": [
+        {
+          "details": {
+            "actions": [
+              "select"
+            ]
+          },
+          "location": {
+            "line": 6,
+            "path": "src/kysely.ts"
+          },
+          "snippet": "kdb.selectFrom('person').select(['id', 'first_name']).where('last_name', '=', 'x').execute()"
+        },
+        {
+          "details": {
+            "actions": [
+              "insert"
+            ]
+          },
+          "location": {
+            "line": 9,
+            "path": "src/kysely.ts"
+          },
+          "snippet": "kdb.insertInto('person').values({ first_name: 'a', last_name: 'b' }).execute()"
+        },
+        {
+          "details": {
+            "actions": [
+              "update"
+            ]
+          },
+          "location": {
+            "line": 12,
+            "path": "src/kysely.ts"
+          },
+          "snippet": "kdb.updateTable('person').set({ first_name: 'c' }).where('id', '=', 1).execute()"
+        },
+        {
+          "details": {
+            "actions": [
+              "select"
+            ]
+          },
+          "location": {
+            "line": 17,
+            "path": "src/kysely.ts"
+          },
+          "snippet": "kdb"
+        }
+      ]
+    },
+    {
+      "confidence": "high",
+      "dialect": "orm-queries",
+      "evidence": "orm-query",
+      "kind": "db-column",
+      "packagePath": ".",
+      "producedBy": "db-schema@1.1.0",
+      "reference": {
+        "name": "person.id",
+        "specifier": "db"
+      },
+      "usages": [
+        {
+          "details": {
+            "actions": [
+              "select"
+            ]
+          },
+          "location": {
+            "line": 6,
+            "path": "src/kysely.ts"
+          },
+          "snippet": "kdb.selectFrom('person').select(['id', 'first_name']).where('last_name', '=', 'x').execute()"
+        },
+        {
+          "details": {
+            "actions": [
+              "select"
+            ]
+          },
+          "location": {
+            "line": 12,
+            "path": "src/kysely.ts"
+          },
+          "snippet": "kdb.updateTable('person').set({ first_name: 'c' }).where('id', '=', 1).execute()"
+        },
+        {
+          "details": {
+            "actions": [
+              "select"
+            ]
+          },
+          "location": {
+            "line": 14,
+            "path": "src/kysely.ts"
+          },
+          "snippet": "kdb.deleteFrom('person').where('id', '=', 1).execute()"
+        },
+        {
+          "details": {
+            "actions": [
+              "select"
+            ]
+          },
+          "location": {
+            "line": 17,
+            "path": "src/kysely.ts"
+          },
+          "snippet": "kdb"
+        }
+      ]
+    },
+    {
+      "confidence": "high",
+      "dialect": "orm-queries",
+      "evidence": "orm-query",
+      "kind": "db-column",
+      "packagePath": ".",
+      "producedBy": "db-schema@1.1.0",
+      "reference": {
+        "name": "person.last_name",
+        "specifier": "db"
+      },
+      "usages": [
+        {
+          "details": {
+            "actions": [
+              "select"
+            ]
+          },
+          "location": {
+            "line": 6,
+            "path": "src/kysely.ts"
+          },
+          "snippet": "kdb.selectFrom('person').select(['id', 'first_name']).where('last_name', '=', 'x').execute()"
+        },
+        {
+          "details": {
+            "actions": [
+              "insert"
+            ]
+          },
+          "location": {
+            "line": 9,
+            "path": "src/kysely.ts"
+          },
+          "snippet": "kdb.insertInto('person').values({ first_name: 'a', last_name: 'b' }).execute()"
+        }
+      ]
+    },
+    {
+      "confidence": "high",
+      "dialect": "orm-queries",
+      "evidence": "orm-query",
+      "kind": "db-column",
+      "packagePath": ".",
+      "producedBy": "db-schema@1.1.0",
+      "reference": {
+        "name": "pet.name",
+        "specifier": "db"
+      },
+      "usages": [
+        {
+          "details": {
+            "actions": [
+              "select"
+            ]
+          },
+          "location": {
+            "line": 17,
+            "path": "src/kysely.ts"
+          },
+          "snippet": "kdb"
+        }
+      ]
+    },
+    {
+      "confidence": "high",
+      "dialect": "orm-queries",
+      "evidence": "orm-query",
+      "kind": "db-column",
+      "packagePath": ".",
+      "producedBy": "db-schema@1.1.0",
+      "reference": {
+        "name": "pet.owner_id",
+        "specifier": "db"
+      },
+      "usages": [
+        {
+          "details": {
+            "actions": [
+              "select"
+            ]
+          },
+          "location": {
+            "line": 17,
+            "path": "src/kysely.ts"
+          },
+          "snippet": "kdb"
+        }
+      ]
+    },
+    {
+      "confidence": "high",
+      "dialect": "orm-queries",
+      "evidence": "orm-query",
+      "kind": "db-column",
+      "packagePath": ".",
+      "producedBy": "db-schema@1.1.0",
+      "reference": {
+        "name": "users.active",
+        "specifier": "db"
+      },
+      "usages": [
+        {
+          "details": {
+            "actions": [
+              "select"
+            ]
+          },
+          "location": {
+            "line": 6,
+            "path": "src/knex.ts"
+          },
+          "snippet": "db('users').where({ active: true }).select('id', 'email').orderBy('created_at')"
+        }
+      ]
+    },
+    {
+      "confidence": "high",
+      "dialect": "orm-queries",
+      "evidence": "orm-query",
+      "kind": "db-column",
+      "packagePath": ".",
+      "producedBy": "db-schema@1.1.0",
+      "reference": {
+        "name": "users.created_at",
+        "specifier": "db"
+      },
+      "usages": [
+        {
+          "details": {
+            "actions": [
+              "select"
+            ]
+          },
+          "location": {
+            "line": 6,
+            "path": "src/knex.ts"
+          },
+          "snippet": "db('users').where({ active: true }).select('id', 'email').orderBy('created_at')"
+        }
+      ]
+    },
+    {
+      "confidence": "high",
+      "dialect": "orm-queries",
+      "evidence": "orm-query",
+      "kind": "db-column",
+      "packagePath": ".",
+      "producedBy": "db-schema@1.1.0",
+      "reference": {
+        "name": "users.email",
+        "specifier": "db"
+      },
+      "usages": [
+        {
+          "details": {
+            "actions": [
+              "select"
+            ]
+          },
+          "location": {
+            "line": 6,
+            "path": "src/knex.ts"
+          },
+          "snippet": "db('users').where({ active: true }).select('id', 'email').orderBy('created_at')"
+        },
+        {
+          "details": {
+            "actions": [
+              "insert"
+            ]
+          },
+          "location": {
+            "line": 8,
+            "path": "src/knex.ts"
+          },
+          "snippet": "db('users').insert({ email, name: 'x' })"
+        },
+        {
+          "details": {
+            "actions": [
+              "select"
+            ]
+          },
+          "location": {
+            "line": 15,
+            "path": "src/knex.ts"
+          },
+          "snippet": "db('orders as o')"
+        }
+      ]
+    },
+    {
+      "confidence": "high",
+      "dialect": "orm-queries",
+      "evidence": "orm-query",
+      "kind": "db-column",
+      "packagePath": ".",
+      "producedBy": "db-schema@1.1.0",
+      "reference": {
+        "name": "users.id",
+        "specifier": "db"
+      },
+      "usages": [
+        {
+          "details": {
+            "actions": [
+              "select"
+            ]
+          },
+          "location": {
+            "line": 6,
+            "path": "src/knex.ts"
+          },
+          "snippet": "db('users').where({ active: true }).select('id', 'email').orderBy('created_at')"
+        },
+        {
+          "details": {
+            "actions": [
+              "select"
+            ]
+          },
+          "location": {
+            "line": 10,
+            "path": "src/knex.ts"
+          },
+          "snippet": "db('users').where('id', id).update({ name: 'y' })"
+        },
+        {
+          "details": {
+            "actions": [
+              "select"
+            ]
+          },
+          "location": {
+            "line": 12,
+            "path": "src/knex.ts"
+          },
+          "snippet": "db.table('users').where({ id }).del()"
+        },
+        {
+          "details": {
+            "actions": [
+              "select"
+            ]
+          },
+          "location": {
+            "line": 15,
+            "path": "src/knex.ts"
+          },
+          "snippet": "db('orders as o')"
+        }
+      ]
+    },
+    {
+      "confidence": "high",
+      "dialect": "orm-queries",
+      "evidence": "orm-query",
+      "kind": "db-column",
+      "packagePath": ".",
+      "producedBy": "db-schema@1.1.0",
+      "reference": {
+        "name": "users.name",
+        "specifier": "db"
+      },
+      "usages": [
+        {
+          "details": {
+            "actions": [
+              "insert"
+            ]
+          },
+          "location": {
+            "line": 8,
+            "path": "src/knex.ts"
+          },
+          "snippet": "db('users').insert({ email, name: 'x' })"
+        },
+        {
+          "details": {
+            "actions": [
+              "update"
+            ]
+          },
+          "location": {
+            "line": 10,
+            "path": "src/knex.ts"
+          },
+          "snippet": "db('users').where('id', id).update({ name: 'y' })"
+        }
+      ]
+    },
+    {
+      "confidence": "possible",
+      "dialect": "orm-queries",
+      "evidence": "orm-query",
+      "kind": "db-table",
+      "packagePath": ".",
+      "producedBy": "db-schema@1.1.0",
+      "reference": {
+        "name": "Products",
+        "specifier": "db"
+      },
+      "usages": [
+        {
+          "details": {
+            "actions": [
+              "select"
+            ]
+          },
+          "location": {
+            "line": 28,
+            "path": "src/sequelize.ts"
+          },
+          "snippet": "Product.findOne({ where: { price: 1 } })"
+        }
+      ]
+    },
+    {
+      "confidence": "high",
+      "dialect": "orm-queries",
+      "evidence": "orm-query",
+      "kind": "db-table",
+      "packagePath": ".",
+      "producedBy": "db-schema@1.1.0",
+      "reference": {
+        "name": "accounts",
+        "specifier": "db"
+      },
+      "usages": [
+        {
+          "details": {
+            "actions": [
+              "select"
+            ]
+          },
+          "location": {
+            "line": 20,
+            "path": "src/drizzle.ts"
+          },
+          "snippet": "db.select().from(accounts).where(eq(accounts.email, 'x')).orderBy(accounts.createdAt)"
+        },
+        {
+          "details": {
+            "actions": [
+              "insert"
+            ]
+          },
+          "location": {
+            "line": 22,
+            "path": "src/drizzle.ts"
+          },
+          "snippet": "db.insert(accounts).values({ email: 'x' })"
+        },
+        {
+          "details": {
+            "actions": [
+              "update"
+            ]
+          },
+          "location": {
+            "line": 24,
+            "path": "src/drizzle.ts"
+          },
+          "snippet": "db.update(accounts).set({ email: 'y' }).where(eq(accounts.id, 1))"
+        },
+        {
+          "details": {
+            "actions": [
+              "delete"
+            ]
+          },
+          "location": {
+            "line": 26,
+            "path": "src/drizzle.ts"
+          },
+          "snippet": "db.delete(accounts).where(eq(accounts.id, 1))"
+        },
+        {
+          "details": {
+            "actions": [
+              "select"
+            ]
+          },
+          "location": {
+            "line": 29,
+            "path": "src/drizzle.ts"
+          },
+          "snippet": "db"
+        }
+      ]
+    },
+    {
+      "confidence": "high",
+      "dialect": "orm-queries",
+      "evidence": "orm-query",
+      "kind": "db-table",
+      "packagePath": ".",
+      "producedBy": "db-schema@1.1.0",
+      "reference": {
+        "name": "audit",
+        "specifier": "db"
+      },
+      "usages": [
+        {
+          "details": {
+            "actions": [
+              "insert"
+            ]
+          },
+          "location": {
+            "line": 22,
+            "path": "src/knex.ts"
+          },
+          "snippet": "trx('audit').insert({ action: 'x' })"
+        }
+      ]
+    },
+    {
+      "confidence": "high",
+      "dialect": "orm-queries",
+      "evidence": "orm-query",
+      "kind": "db-table",
+      "packagePath": ".",
+      "producedBy": "db-schema@1.1.0",
+      "reference": {
+        "name": "customers",
+        "specifier": "db"
+      },
+      "usages": [
+        {
+          "details": {
+            "actions": [
+              "select"
+            ]
+          },
+          "location": {
+            "line": 20,
+            "path": "src/sequelize.ts"
+          },
+          "snippet": "Customer.findAll({ where: { email }, attributes: ['fullName'], order: [['fullName', 'ASC']] })"
+        },
+        {
+          "details": {
+            "actions": [
+              "insert"
+            ]
+          },
+          "location": {
+            "line": 22,
+            "path": "src/sequelize.ts"
+          },
+          "snippet": "Customer.create({ fullName: 'A', email: 'a@b' })"
+        },
+        {
+          "details": {
+            "actions": [
+              "update"
+            ]
+          },
+          "location": {
+            "line": 24,
+            "path": "src/sequelize.ts"
+          },
+          "snippet": "Customer.update({ fullName: 'B' }, { where: { email: 'a@b' } })"
+        },
+        {
+          "details": {
+            "actions": [
+              "delete"
+            ]
+          },
+          "location": {
+            "line": 26,
+            "path": "src/sequelize.ts"
+          },
+          "snippet": "Customer.destroy({ where: { email: 'a@b' } })"
+        }
+      ]
+    },
+    {
+      "confidence": "high",
+      "dialect": "orm-queries",
+      "evidence": "orm-query",
+      "kind": "db-table",
+      "packagePath": ".",
+      "producedBy": "db-schema@1.1.0",
+      "reference": {
+        "name": "invoices",
+        "specifier": "db"
+      },
+      "usages": [
+        {
+          "details": {
+            "actions": [
+              "select"
+            ]
+          },
+          "location": {
+            "line": 29,
+            "path": "src/drizzle.ts"
+          },
+          "snippet": "db"
+        }
+      ]
+    },
+    {
+      "confidence": "high",
+      "dialect": "orm-queries",
+      "evidence": "orm-query",
+      "kind": "db-table",
+      "packagePath": ".",
+      "producedBy": "db-schema@1.1.0",
+      "reference": {
+        "name": "members",
+        "specifier": "db"
+      },
+      "usages": [
+        {
+          "details": {
+            "actions": [
+              "select"
+            ]
+          },
+          "location": {
+            "line": 15,
+            "path": "src/typeorm.ts"
+          },
+          "snippet": "this.members.find({"
+        },
+        {
+          "details": {
+            "actions": [
+              "insert"
+            ]
+          },
+          "location": {
+            "line": 22,
+            "path": "src/typeorm.ts"
+          },
+          "snippet": "this.members.insert({ displayName: 'a', email: 'b' })"
+        },
+        {
+          "details": {
+            "actions": [
+              "update"
+            ]
+          },
+          "location": {
+            "line": 25,
+            "path": "src/typeorm.ts"
+          },
+          "snippet": "this.members.update({ email: 'b' }, { displayName: 'c' })"
+        },
+        {
+          "details": {
+            "actions": [
+              "delete"
+            ]
+          },
+          "location": {
+            "line": 28,
+            "path": "src/typeorm.ts"
+          },
+          "snippet": "this.members.delete({ id: 1 })"
+        },
+        {
+          "details": {
+            "actions": [
+              "select"
+            ]
+          },
+          "location": {
+            "line": 32,
+            "path": "src/typeorm.ts"
+          },
+          "snippet": "m.findOne(Member, { where: { id: 1 } })"
+        }
+      ]
+    },
+    {
+      "confidence": "high",
+      "dialect": "orm-queries",
+      "evidence": "orm-query",
+      "kind": "db-table",
+      "packagePath": ".",
+      "producedBy": "db-schema@1.1.0",
+      "reference": {
+        "name": "orders",
+        "specifier": "db"
+      },
+      "usages": [
+        {
+          "details": {
+            "actions": [
+              "select"
+            ]
+          },
+          "location": {
+            "line": 15,
+            "path": "src/knex.ts"
+          },
+          "snippet": "db('orders as o')"
+        }
+      ]
+    },
+    {
+      "confidence": "high",
+      "dialect": "orm-queries",
+      "evidence": "orm-query",
+      "kind": "db-table",
+      "packagePath": ".",
+      "producedBy": "db-schema@1.1.0",
+      "reference": {
+        "name": "person",
+        "specifier": "db"
+      },
+      "usages": [
+        {
+          "details": {
+            "actions": [
+              "select"
+            ]
+          },
+          "location": {
+            "line": 6,
+            "path": "src/kysely.ts"
+          },
+          "snippet": "kdb.selectFrom('person').select(['id', 'first_name']).where('last_name', '=', 'x').execute()"
+        },
+        {
+          "details": {
+            "actions": [
+              "insert"
+            ]
+          },
+          "location": {
+            "line": 9,
+            "path": "src/kysely.ts"
+          },
+          "snippet": "kdb.insertInto('person').values({ first_name: 'a', last_name: 'b' }).execute()"
+        },
+        {
+          "details": {
+            "actions": [
+              "update"
+            ]
+          },
+          "location": {
+            "line": 12,
+            "path": "src/kysely.ts"
+          },
+          "snippet": "kdb.updateTable('person').set({ first_name: 'c' }).where('id', '=', 1).execute()"
+        },
+        {
+          "details": {
+            "actions": [
+              "delete"
+            ]
+          },
+          "location": {
+            "line": 14,
+            "path": "src/kysely.ts"
+          },
+          "snippet": "kdb.deleteFrom('person').where('id', '=', 1).execute()"
+        },
+        {
+          "details": {
+            "actions": [
+              "select"
+            ]
+          },
+          "location": {
+            "line": 17,
+            "path": "src/kysely.ts"
+          },
+          "snippet": "kdb"
+        }
+      ]
+    },
+    {
+      "confidence": "high",
+      "dialect": "orm-queries",
+      "evidence": "orm-query",
+      "kind": "db-table",
+      "packagePath": ".",
+      "producedBy": "db-schema@1.1.0",
+      "reference": {
+        "name": "pet",
+        "specifier": "db"
+      },
+      "usages": [
+        {
+          "details": {
+            "actions": [
+              "select"
+            ]
+          },
+          "location": {
+            "line": 17,
+            "path": "src/kysely.ts"
+          },
+          "snippet": "kdb"
+        }
+      ]
+    },
+    {
+      "confidence": "high",
+      "dialect": "orm-queries",
+      "evidence": "orm-query",
+      "kind": "db-table",
+      "packagePath": ".",
+      "producedBy": "db-schema@1.1.0",
+      "reference": {
+        "name": "users",
+        "specifier": "db"
+      },
+      "usages": [
+        {
+          "details": {
+            "actions": [
+              "select"
+            ]
+          },
+          "location": {
+            "line": 6,
+            "path": "src/knex.ts"
+          },
+          "snippet": "db('users').where({ active: true }).select('id', 'email').orderBy('created_at')"
+        },
+        {
+          "details": {
+            "actions": [
+              "insert"
+            ]
+          },
+          "location": {
+            "line": 8,
+            "path": "src/knex.ts"
+          },
+          "snippet": "db('users').insert({ email, name: 'x' })"
+        },
+        {
+          "details": {
+            "actions": [
+              "update"
+            ]
+          },
+          "location": {
+            "line": 10,
+            "path": "src/knex.ts"
+          },
+          "snippet": "db('users').where('id', id).update({ name: 'y' })"
+        },
+        {
+          "details": {
+            "actions": [
+              "delete"
+            ]
+          },
+          "location": {
+            "line": 12,
+            "path": "src/knex.ts"
+          },
+          "snippet": "db.table('users').where({ id }).del()"
+        },
+        {
+          "details": {
+            "actions": [
+              "select"
+            ]
+          },
+          "location": {
+            "line": 15,
+            "path": "src/knex.ts"
+          },
+          "snippet": "db('orders as o')"
+        }
+      ]
+    }
+  ],
+  "exposes": [
+    {
+      "confidence": "possible",
+      "contractId": "conformance:db-column:Products.createdAt",
+      "dialect": "orm-models",
+      "kind": "db-column",
+      "location": {
+        "line": 14,
+        "path": "src/sequelize.ts"
+      },
+      "name": "Products.createdAt",
+      "packagePath": ".",
+      "producedBy": "db-schema@1.1.0",
+      "signature": {
+        "hasDefault": false,
+        "nullable": false,
+        "table": "Products",
+        "type": "date"
+      },
+      "signatureHash": "sha256:b6de92f8ee99661086c14c4b7a62fcd803e81bc6eb0b6e0406b7d6e9ce8312b8"
+    },
+    {
+      "confidence": "possible",
+      "contractId": "conformance:db-column:Products.id",
+      "dialect": "orm-models",
+      "kind": "db-column",
+      "location": {
+        "line": 14,
+        "path": "src/sequelize.ts"
+      },
+      "name": "Products.id",
+      "packagePath": ".",
+      "producedBy": "db-schema@1.1.0",
+      "signature": {
+        "hasDefault": true,
+        "nullable": false,
+        "primaryKey": true,
+        "table": "Products",
+        "type": "integer"
+      },
+      "signatureHash": "sha256:726425495b23760d64fef89026e77d590a1de103d60b60ed9f511330d8b1c8ed"
+    },
+    {
+      "confidence": "possible",
+      "contractId": "conformance:db-column:Products.price",
+      "dialect": "orm-models",
+      "kind": "db-column",
+      "location": {
+        "line": 16,
+        "path": "src/sequelize.ts"
+      },
+      "name": "Products.price",
+      "packagePath": ".",
+      "producedBy": "db-schema@1.1.0",
+      "signature": {
+        "hasDefault": false,
+        "nullable": true,
+        "table": "Products",
+        "type": "integer"
+      },
+      "signatureHash": "sha256:36b4b9c6b48a41cace7b7935a0e9f9225d3269c7d5809983ebb3ec18fcc5e72c"
+    },
+    {
+      "confidence": "possible",
+      "contractId": "conformance:db-column:Products.sku",
+      "dialect": "orm-models",
+      "kind": "db-column",
+      "location": {
+        "line": 15,
+        "path": "src/sequelize.ts"
+      },
+      "name": "Products.sku",
+      "packagePath": ".",
+      "producedBy": "db-schema@1.1.0",
+      "signature": {
+        "hasDefault": false,
+        "nullable": true,
+        "table": "Products",
+        "type": "string"
+      },
+      "signatureHash": "sha256:9d237e2781dbc78bba1ddf82172e3218ec13ce86c72be5ab4e1dbd8579c43e94"
+    },
+    {
+      "confidence": "possible",
+      "contractId": "conformance:db-column:Products.updatedAt",
+      "dialect": "orm-models",
+      "kind": "db-column",
+      "location": {
+        "line": 14,
+        "path": "src/sequelize.ts"
+      },
+      "name": "Products.updatedAt",
+      "packagePath": ".",
+      "producedBy": "db-schema@1.1.0",
+      "signature": {
+        "hasDefault": false,
+        "nullable": false,
+        "table": "Products",
+        "type": "date"
+      },
+      "signatureHash": "sha256:3663c051a4ce73779bf0ddebf93906f0930c2880b43e661d117938ef7ababaf8"
+    },
+    {
+      "confidence": "high",
+      "contractId": "conformance:db-column:accounts.created_at",
+      "dialect": "orm-models",
+      "kind": "db-column",
+      "location": {
+        "line": 8,
+        "path": "src/drizzle.ts"
+      },
+      "name": "accounts.created_at",
+      "packagePath": ".",
+      "producedBy": "db-schema@1.1.0",
+      "signature": {
+        "hasDefault": false,
+        "nullable": true,
+        "table": "accounts",
+        "type": "timestamp"
+      },
+      "signatureHash": "sha256:e56707170100474d7d8abd1ce44eb37255bd5a0c8b60758e113def780dfd692a"
+    },
+    {
+      "confidence": "high",
+      "contractId": "conformance:db-column:accounts.email_address",
+      "dialect": "orm-models",
+      "kind": "db-column",
+      "location": {
+        "line": 7,
+        "path": "src/drizzle.ts"
+      },
+      "name": "accounts.email_address",
+      "packagePath": ".",
+      "producedBy": "db-schema@1.1.0",
+      "signature": {
+        "hasDefault": false,
+        "nullable": false,
+        "table": "accounts",
+        "type": "text"
+      },
+      "signatureHash": "sha256:b52f7d07a007bc313cf74d5ed7e8ec6d80deb5c254dcfeb862a17e86dbd852ad"
+    },
+    {
+      "confidence": "high",
+      "contractId": "conformance:db-column:accounts.id",
+      "dialect": "orm-models",
+      "kind": "db-column",
+      "location": {
+        "line": 6,
+        "path": "src/drizzle.ts"
+      },
+      "name": "accounts.id",
+      "packagePath": ".",
+      "producedBy": "db-schema@1.1.0",
+      "signature": {
+        "hasDefault": true,
+        "nullable": false,
+        "primaryKey": true,
+        "table": "accounts",
+        "type": "serial"
+      },
+      "signatureHash": "sha256:599ab466b52e68ab1611594a7b0c13b4e8bcc580b8bf188e7271c11d8d67ac0a"
+    },
+    {
+      "confidence": "high",
+      "contractId": "conformance:db-column:customers.createdAt",
+      "dialect": "orm-models",
+      "kind": "db-column",
+      "location": {
+        "line": 6,
+        "path": "src/sequelize.ts"
+      },
+      "name": "customers.createdAt",
+      "packagePath": ".",
+      "producedBy": "db-schema@1.1.0",
+      "signature": {
+        "hasDefault": false,
+        "nullable": false,
+        "table": "customers",
+        "type": "date"
+      },
+      "signatureHash": "sha256:62617f80dd57bfacdc170866922cd7dde9eee9e95196172b165f72635063d1a4"
+    },
+    {
+      "confidence": "high",
+      "contractId": "conformance:db-column:customers.email",
+      "dialect": "orm-models",
+      "kind": "db-column",
+      "location": {
+        "line": 9,
+        "path": "src/sequelize.ts"
+      },
+      "name": "customers.email",
+      "packagePath": ".",
+      "producedBy": "db-schema@1.1.0",
+      "signature": {
+        "hasDefault": false,
+        "nullable": true,
+        "table": "customers",
+        "type": "string"
+      },
+      "signatureHash": "sha256:74f260339da74bc93932b3ae1d38c66334cb308b856c4702fb487d134c18a5fb"
+    },
+    {
+      "confidence": "high",
+      "contractId": "conformance:db-column:customers.full_name",
+      "dialect": "orm-models",
+      "kind": "db-column",
+      "location": {
+        "line": 8,
+        "path": "src/sequelize.ts"
+      },
+      "name": "customers.full_name",
+      "packagePath": ".",
+      "producedBy": "db-schema@1.1.0",
+      "signature": {
+        "hasDefault": false,
+        "nullable": true,
+        "table": "customers",
+        "type": "string"
+      },
+      "signatureHash": "sha256:c9df90bcb1ec045fb4d5ee6f0f4d35d1299dec780301b484a2689f4f1a99589d"
+    },
+    {
+      "confidence": "high",
+      "contractId": "conformance:db-column:customers.id",
+      "dialect": "orm-models",
+      "kind": "db-column",
+      "location": {
+        "line": 6,
+        "path": "src/sequelize.ts"
+      },
+      "name": "customers.id",
+      "packagePath": ".",
+      "producedBy": "db-schema@1.1.0",
+      "signature": {
+        "hasDefault": true,
+        "nullable": false,
+        "primaryKey": true,
+        "table": "customers",
+        "type": "integer"
+      },
+      "signatureHash": "sha256:dfb22a3ff7a62c841381e9b991c27a1bcd556f297931c72c3f062ed1875d3895"
+    },
+    {
+      "confidence": "high",
+      "contractId": "conformance:db-column:customers.updatedAt",
+      "dialect": "orm-models",
+      "kind": "db-column",
+      "location": {
+        "line": 6,
+        "path": "src/sequelize.ts"
+      },
+      "name": "customers.updatedAt",
+      "packagePath": ".",
+      "producedBy": "db-schema@1.1.0",
+      "signature": {
+        "hasDefault": false,
+        "nullable": false,
+        "table": "customers",
+        "type": "date"
+      },
+      "signatureHash": "sha256:a7f7b2ecd7493a70baab441cb6118fd8bb3ad9fd2cc7097bd602eaa9109d27ae"
+    },
+    {
+      "confidence": "high",
+      "contractId": "conformance:db-column:invoices.account_id",
+      "dialect": "orm-models",
+      "kind": "db-column",
+      "location": {
+        "line": 13,
+        "path": "src/drizzle.ts"
+      },
+      "name": "invoices.account_id",
+      "packagePath": ".",
+      "producedBy": "db-schema@1.1.0",
+      "signature": {
+        "hasDefault": true,
+        "nullable": false,
+        "table": "invoices",
+        "type": "serial"
+      },
+      "signatureHash": "sha256:f9b787c58ffcc993f7c0350b373b4bbaa1d8db3eb5b0adccda1d037af3ebb6de"
+    },
+    {
+      "confidence": "high",
+      "contractId": "conformance:db-column:invoices.id",
+      "dialect": "orm-models",
+      "kind": "db-column",
+      "location": {
+        "line": 12,
+        "path": "src/drizzle.ts"
+      },
+      "name": "invoices.id",
+      "packagePath": ".",
+      "producedBy": "db-schema@1.1.0",
+      "signature": {
+        "hasDefault": true,
+        "nullable": false,
+        "primaryKey": true,
+        "table": "invoices",
+        "type": "serial"
+      },
+      "signatureHash": "sha256:d3d0420651799e54ae1fc03a9d3b7ab09cfed6f060f3db82ae51e40707ac0a9a"
+    },
+    {
+      "confidence": "high",
+      "contractId": "conformance:db-column:invoices.total",
+      "dialect": "orm-models",
+      "kind": "db-column",
+      "location": {
+        "line": 14,
+        "path": "src/drizzle.ts"
+      },
+      "name": "invoices.total",
+      "packagePath": ".",
+      "producedBy": "db-schema@1.1.0",
+      "signature": {
+        "hasDefault": false,
+        "nullable": true,
+        "table": "invoices",
+        "type": "text"
+      },
+      "signatureHash": "sha256:4c29996e5fd16ea95a557d5c1451382f77ebbe42b4a95d20878791bb30c407c2"
+    },
+    {
+      "confidence": "high",
+      "contractId": "conformance:db-column:members.display_name",
+      "dialect": "orm-models",
+      "kind": "db-column",
+      "location": {
+        "line": 7,
+        "path": "src/typeorm.ts"
+      },
+      "name": "members.display_name",
+      "packagePath": ".",
+      "producedBy": "db-schema@1.1.0",
+      "signature": {
+        "hasDefault": false,
+        "nullable": false,
+        "table": "members",
+        "type": "string"
+      },
+      "signatureHash": "sha256:f24f8963b0e7b5ba547c134dcb0c2262a683dab4561cd699f9ed6ea6bbf5081e"
+    },
+    {
+      "confidence": "high",
+      "contractId": "conformance:db-column:members.email",
+      "dialect": "orm-models",
+      "kind": "db-column",
+      "location": {
+        "line": 8,
+        "path": "src/typeorm.ts"
+      },
+      "name": "members.email",
+      "packagePath": ".",
+      "producedBy": "db-schema@1.1.0",
+      "signature": {
+        "hasDefault": false,
+        "nullable": false,
+        "table": "members",
+        "type": "string"
+      },
+      "signatureHash": "sha256:9aaaac0616ce50228cfbb7c7ca10b1ea9a6ed95dc26c2b20aa699df05a6c357d"
+    },
+    {
+      "confidence": "high",
+      "contractId": "conformance:db-column:members.id",
+      "dialect": "orm-models",
+      "kind": "db-column",
+      "location": {
+        "line": 6,
+        "path": "src/typeorm.ts"
+      },
+      "name": "members.id",
+      "packagePath": ".",
+      "producedBy": "db-schema@1.1.0",
+      "signature": {
+        "hasDefault": true,
+        "nullable": false,
+        "primaryKey": true,
+        "table": "members",
+        "type": "number"
+      },
+      "signatureHash": "sha256:343d2ee07b86e9ea805efe86265a6926e4b7a7684df715051aeb563046741227"
+    },
+    {
+      "confidence": "possible",
+      "contractId": "conformance:db-table:Products",
+      "dialect": "orm-models",
+      "kind": "db-table",
+      "location": {
+        "line": 14,
+        "path": "src/sequelize.ts"
+      },
+      "name": "Products",
+      "packagePath": ".",
+      "producedBy": "db-schema@1.1.0",
+      "signature": {
+        "primaryKey": [
+          "id"
+        ]
+      },
+      "signatureHash": "sha256:ef8622f4bc722edaeb8eaa9c9b86dabaeae59f3a08a32cc17e907951a84c03ab"
+    },
+    {
+      "confidence": "high",
+      "contractId": "conformance:db-table:accounts",
+      "dialect": "orm-models",
+      "kind": "db-table",
+      "location": {
+        "line": 5,
+        "path": "src/drizzle.ts"
+      },
+      "name": "accounts",
+      "packagePath": ".",
+      "producedBy": "db-schema@1.1.0",
+      "signature": {
+        "primaryKey": [
+          "id"
+        ]
+      },
+      "signatureHash": "sha256:f8ba870de94daf9c3b987d27b4fad1ea09a15db60e07af2654b9978ecc83d909"
+    },
+    {
+      "confidence": "high",
+      "contractId": "conformance:db-table:customers",
+      "dialect": "orm-models",
+      "kind": "db-table",
+      "location": {
+        "line": 6,
+        "path": "src/sequelize.ts"
+      },
+      "name": "customers",
+      "packagePath": ".",
+      "producedBy": "db-schema@1.1.0",
+      "signature": {
+        "primaryKey": [
+          "id"
+        ]
+      },
+      "signatureHash": "sha256:a1cca2afbe8ef614e93e0b1240bcd9ea34eafd29efa0efef4b6a5176a39ebdf8"
+    },
+    {
+      "confidence": "high",
+      "contractId": "conformance:db-table:invoices",
+      "dialect": "orm-models",
+      "kind": "db-table",
+      "location": {
+        "line": 11,
+        "path": "src/drizzle.ts"
+      },
+      "name": "invoices",
+      "packagePath": ".",
+      "producedBy": "db-schema@1.1.0",
+      "signature": {
+        "primaryKey": [
+          "id"
+        ]
+      },
+      "signatureHash": "sha256:2f61656999edad70211c4a9faaaf278b61ce1ba282eb3f796aaca18bc08a85fa"
+    },
+    {
+      "confidence": "high",
+      "contractId": "conformance:db-table:members",
+      "dialect": "orm-models",
+      "kind": "db-table",
+      "location": {
+        "line": 4,
+        "path": "src/typeorm.ts"
+      },
+      "name": "members",
+      "packagePath": ".",
+      "producedBy": "db-schema@1.1.0",
+      "signature": {
+        "primaryKey": [
+          "id"
+        ]
+      },
+      "signatureHash": "sha256:20a298c156b07d4a4f8ad74c5da8c17f382c7fd0bd1ae55962ef9a54bc1de41b"
+    }
+  ]
+}

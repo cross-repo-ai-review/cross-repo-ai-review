@@ -1,0 +1,169 @@
+{
+  "exposes": [
+    {
+      "kind": "package",
+      "name": "@acme/table",
+      "location": {
+        "path": "package.json",
+        "line": 2
+      },
+      "signature": {
+        "version": "4.2.0",
+        "main": "./dist/index.cjs",
+        "module": "./dist/index.js",
+        "types": "./dist/index.d.ts",
+        "exports": [
+          ".",
+          "./styles.css"
+        ],
+        "bin": [
+          "acme-table",
+          "acme-table-migrate"
+        ],
+        "peerDependencies": {
+          "react": ">=18 <20"
+        },
+        "engines": {
+          "node": ">=20"
+        }
+      },
+      "exposedVia": "npm:@acme/table",
+      "confidence": "high",
+      "dialect": "manifest",
+      "contractId": "conformance:package:@acme/table",
+      "signatureHash": "sha256:1dd00be574c6a8300a255dd5f95bee50c372e336c09359d2a76f6a0c82bfcbfd",
+      "packagePath": ".",
+      "producedBy": "npm-package@1.1.0"
+    }
+  ],
+  "consumes": [
+    {
+      "kind": "package",
+      "reference": {
+        "specifier": "@acme/tokens",
+        "name": "*"
+      },
+      "usages": [
+        {
+          "location": {
+            "path": "package.json",
+            "line": 17
+          },
+          "snippet": "\"@acme/tokens\": \"workspace:*\"",
+          "details": {
+            "group": "dependencies",
+            "range": "workspace:*",
+            "local": true
+          }
+        }
+      ],
+      "confidence": "high",
+      "evidence": "manifest",
+      "dialect": "manifest",
+      "packagePath": ".",
+      "producedBy": "npm-package@1.1.0"
+    },
+    {
+      "kind": "package",
+      "reference": {
+        "specifier": "clsx",
+        "name": "*"
+      },
+      "usages": [
+        {
+          "location": {
+            "path": "package.json",
+            "line": 16
+          },
+          "snippet": "\"clsx\": \"^2.1.0\"",
+          "details": {
+            "group": "dependencies",
+            "range": "^2.1.0",
+            "resolved": "2.1.1"
+          }
+        }
+      ],
+      "confidence": "high",
+      "evidence": "manifest",
+      "dialect": "manifest",
+      "packagePath": ".",
+      "producedBy": "npm-package@1.1.0"
+    },
+    {
+      "kind": "package",
+      "reference": {
+        "specifier": "fsevents",
+        "name": "*"
+      },
+      "usages": [
+        {
+          "location": {
+            "path": "package.json",
+            "line": 20
+          },
+          "snippet": "\"fsevents\": \"2.3.3\"",
+          "details": {
+            "group": "optionalDependencies",
+            "range": "2.3.3"
+          }
+        }
+      ],
+      "confidence": "high",
+      "evidence": "manifest",
+      "dialect": "manifest",
+      "packagePath": ".",
+      "producedBy": "npm-package@1.1.0"
+    },
+    {
+      "kind": "package",
+      "reference": {
+        "specifier": "react",
+        "name": "*"
+      },
+      "usages": [
+        {
+          "location": {
+            "path": "package.json",
+            "line": 14
+          },
+          "snippet": "\"react\": \">=18 <20\"",
+          "details": {
+            "group": "peerDependencies",
+            "range": ">=18 <20"
+          }
+        }
+      ],
+      "confidence": "high",
+      "evidence": "manifest",
+      "dialect": "manifest",
+      "packagePath": ".",
+      "producedBy": "npm-package@1.1.0"
+    },
+    {
+      "kind": "package",
+      "reference": {
+        "specifier": "vitest",
+        "name": "*"
+      },
+      "usages": [
+        {
+          "location": {
+            "path": "package.json",
+            "line": 19
+          },
+          "snippet": "\"vitest\": \"5.0.5\"",
+          "details": {
+            "group": "devDependencies",
+            "range": "5.0.5",
+            "resolved": "5.0.5"
+          }
+        }
+      ],
+      "confidence": "high",
+      "evidence": "manifest",
+      "dialect": "manifest",
+      "packagePath": ".",
+      "producedBy": "npm-package@1.1.0"
+    }
+  ]
+}

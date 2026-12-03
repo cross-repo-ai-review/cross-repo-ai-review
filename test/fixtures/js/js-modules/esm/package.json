@@ -1,0 +1,9 @@
+{
+  "name": "@acme/ui",
+  "exports": {
+    ".": { "types": "./dist/index.d.ts", "import": "./dist/index.js" },
+    "./icons": "./src/icons/index.ts",
+    "./internal/*": "./src/internal/*.ts"
+  },
+  "dependencies": { "react": "18.3.1", "clsx": "2.1.1" }
+}

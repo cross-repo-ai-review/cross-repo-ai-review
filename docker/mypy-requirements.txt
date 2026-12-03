@@ -1,0 +1,20 @@
+# mypy for the type-checks of Python consumers (decision 0010), installed into /opt/mypy of the
+# worker image with `pip install --require-hashes --only-binary=:all: --no-deps`. Pinned by version and
+# hash: each line lists the wheels of musllinux x86_64 and aarch64 for CPython 3.14. To upgrade, see
+# docs/admin/upgrading-mypy.md.
+
+mypy==2.4.1 \
+    --hash=sha256:1784648d6ec8c2b5465e3f26241b845a0b3cb4e56c993c64abe16989e7698999 \
+    --hash=sha256:ec416d5d2ae689e681f5727e328723f18d8b5dc8c903a146b7851dc5727aad8a
+ast-serialize==0.13.1 \
+    --hash=sha256:6ffb0f548a7dc126067fdfb7b2325ab5dfcdeecc29faf5e0f0461c96d6ebfa3d \
+    --hash=sha256:ca9acc67f796aa2554fa3037dccc022a4b08b38b2ad153edfac9c9bb7cb1f3c6
+librt==0.17.0 \
+    --hash=sha256:09b3638d04e8089256615b776b40d3977566ee27c1d2d3e8ef7856c406410063 \
+    --hash=sha256:28c174fc28a859189c6c4d370029a8d33e24f0147839c8ee35110d111b0b6fc1
+mypy-extensions==1.2.0 \
+    --hash=sha256:993e7a20aa5671eb41a7132cf555af30062da99729601601b9a8382b11cae768
+pathspec==1.1.1 \
+    --hash=sha256:a00ce642f577bf7f473932318056212bc4f8bfdf53128c78bbd5af0b9b20b189
+typing-extensions==4.16.0 \
+    --hash=sha256:481caa481374e813c1b176ada14e97f1f67a4539ce9cfeb3f350d78d6370c2e8

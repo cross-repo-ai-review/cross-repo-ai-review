@@ -1,0 +1,284 @@
+{
+  "exposes": [
+    {
+      "kind": "package",
+      "name": "acme-billing-service",
+      "location": {
+        "path": "pyproject.toml",
+        "line": 2
+      },
+      "signature": {
+        "version": "2.3.1",
+        "requiresPython": ">=3.10",
+        "scripts": [
+          "billing"
+        ]
+      },
+      "exposedVia": "pypi:acme-billing-service",
+      "confidence": "high",
+      "dialect": "manifest",
+      "contractId": "conformance:package:acme-billing-service",
+      "signatureHash": "sha256:3508ec8d5c77849cd1c4cd00b95230542d883152b5afd8937c3d8e49c621e9ab",
+      "packagePath": ".",
+      "producedBy": "python-package@1.0.0"
+    }
+  ],
+  "consumes": [
+    {
+      "kind": "package",
+      "reference": {
+        "specifier": "pypi:acme-core",
+        "name": "*"
+      },
+      "usages": [
+        {
+          "location": {
+            "path": "pyproject.toml",
+            "line": 8
+          },
+          "snippet": "acme-core",
+          "details": {
+            "group": "dependencies",
+            "range": "*",
+            "local": true
+          }
+        }
+      ],
+      "confidence": "high",
+      "evidence": "manifest",
+      "dialect": "manifest",
+      "packagePath": ".",
+      "producedBy": "python-package@1.0.0"
+    },
+    {
+      "kind": "package",
+      "reference": {
+        "specifier": "pypi:black",
+        "name": "*"
+      },
+      "usages": [
+        {
+          "location": {
+            "path": "requirements-dev.txt",
+            "line": 1
+          },
+          "snippet": "black",
+          "details": {
+            "group": "requirements-dev",
+            "range": "==24.10.0",
+            "resolved": "24.10.0"
+          }
+        }
+      ],
+      "confidence": "high",
+      "evidence": "manifest",
+      "dialect": "manifest",
+      "packagePath": ".",
+      "producedBy": "python-package@1.0.0"
+    },
+    {
+      "kind": "package",
+      "reference": {
+        "specifier": "pypi:celery",
+        "name": "*"
+      },
+      "usages": [
+        {
+          "location": {
+            "path": "requirements.txt",
+            "line": 6
+          },
+          "snippet": "celery",
+          "details": {
+            "group": "requirements",
+            "range": ">=5,<6"
+          }
+        }
+      ],
+      "confidence": "high",
+      "evidence": "manifest",
+      "dialect": "manifest",
+      "packagePath": ".",
+      "producedBy": "python-package@1.0.0"
+    },
+    {
+      "kind": "package",
+      "reference": {
+        "specifier": "pypi:django",
+        "name": "*"
+      },
+      "usages": [
+        {
+          "location": {
+            "path": "requirements.txt",
+            "line": 5
+          },
+          "snippet": "Django",
+          "details": {
+            "group": "requirements",
+            "range": "==5.1.4",
+            "resolved": "5.1.4"
+          }
+        }
+      ],
+      "confidence": "high",
+      "evidence": "manifest",
+      "dialect": "manifest",
+      "packagePath": ".",
+      "producedBy": "python-package@1.0.0"
+    },
+    {
+      "kind": "package",
+      "reference": {
+        "specifier": "pypi:fastapi",
+        "name": "*"
+      },
+      "usages": [
+        {
+          "location": {
+            "path": "pyproject.toml",
+            "line": 6
+          },
+          "snippet": "fastapi",
+          "details": {
+            "group": "dependencies",
+            "range": ">=0.115,<1",
+            "resolved": "0.115.6"
+          }
+        }
+      ],
+      "confidence": "high",
+      "evidence": "manifest",
+      "dialect": "manifest",
+      "packagePath": ".",
+      "producedBy": "python-package@1.0.0"
+    },
+    {
+      "kind": "package",
+      "reference": {
+        "specifier": "pypi:psycopg",
+        "name": "*"
+      },
+      "usages": [
+        {
+          "location": {
+            "path": "pyproject.toml",
+            "line": 13
+          },
+          "snippet": "psycopg",
+          "details": {
+            "group": "optional:pg",
+            "range": "==3.2.3",
+            "resolved": "3.2.3"
+          }
+        }
+      ],
+      "confidence": "high",
+      "evidence": "manifest",
+      "dialect": "manifest",
+      "packagePath": ".",
+      "producedBy": "python-package@1.0.0"
+    },
+    {
+      "kind": "package",
+      "reference": {
+        "specifier": "pypi:pytest",
+        "name": "*"
+      },
+      "usages": [
+        {
+          "location": {
+            "path": "pyproject.toml",
+            "line": 19
+          },
+          "snippet": "pytest",
+          "details": {
+            "group": "dev",
+            "range": ">=8"
+          }
+        }
+      ],
+      "confidence": "high",
+      "evidence": "manifest",
+      "dialect": "manifest",
+      "packagePath": ".",
+      "producedBy": "python-package@1.0.0"
+    },
+    {
+      "kind": "package",
+      "reference": {
+        "specifier": "pypi:requests",
+        "name": "*"
+      },
+      "usages": [
+        {
+          "location": {
+            "path": "pyproject.toml",
+            "line": 7
+          },
+          "snippet": "requests",
+          "details": {
+            "group": "dependencies",
+            "range": "~=2.32",
+            "resolved": "2.32.3"
+          }
+        }
+      ],
+      "confidence": "high",
+      "evidence": "manifest",
+      "dialect": "manifest",
+      "packagePath": ".",
+      "producedBy": "python-package@1.0.0"
+    },
+    {
+      "kind": "package",
+      "reference": {
+        "specifier": "pypi:ruff",
+        "name": "*"
+      },
+      "usages": [
+        {
+          "location": {
+            "path": "pyproject.toml",
+            "line": 20
+          },
+          "snippet": "ruff",
+          "details": {
+            "group": "lint",
+            "range": "*"
+          }
+        }
+      ],
+      "confidence": "high",
+      "evidence": "manifest",
+      "dialect": "manifest",
+      "packagePath": ".",
+      "producedBy": "python-package@1.0.0"
+    },
+    {
+      "kind": "package",
+      "reference": {
+        "specifier": "pypi:uvicorn",
+        "name": "*"
+      },
+      "usages": [
+        {
+          "location": {
+            "path": "pyproject.toml",
+            "line": 9
+          },
+          "snippet": "uvicorn",
+          "details": {
+            "group": "dependencies",
+            "range": "*"
+          }
+        }
+      ],
+      "confidence": "high",
+      "evidence": "manifest",
+      "dialect": "manifest",
+      "packagePath": ".",
+      "producedBy": "python-package@1.0.0"
+    }
+  ]
+}

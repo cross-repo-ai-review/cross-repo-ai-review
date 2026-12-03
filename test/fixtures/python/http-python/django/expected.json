@@ -1,0 +1,235 @@
+{
+  "consumes": [],
+  "exposes": [
+    {
+      "confidence": "high",
+      "contractId": "conformance:http-endpoint:ALL /health/",
+      "dialect": "django",
+      "kind": "http-endpoint",
+      "location": {
+        "line": 9,
+        "path": "shop/urls.py"
+      },
+      "name": "ALL /health/",
+      "packagePath": ".",
+      "producedBy": "http-python@1.8.0",
+      "signature": {
+        "method": "ALL",
+        "params": [],
+        "path": "/health/",
+        "responseFields": [
+          "ok"
+        ],
+        "statuses": [
+          200
+        ]
+      },
+      "signatureHash": "sha256:d7dd35ff1563a5c501df1049c37b548280c890334f1c60624ba9393a34598d94"
+    },
+    {
+      "confidence": "high",
+      "contractId": "conformance:http-endpoint:ALL /legacy/{year}/",
+      "dialect": "django",
+      "kind": "http-endpoint",
+      "location": {
+        "line": 10,
+        "path": "shop/urls.py"
+      },
+      "name": "ALL /legacy/{year}/",
+      "packagePath": ".",
+      "producedBy": "http-python@1.8.0",
+      "signature": {
+        "method": "ALL",
+        "params": [
+          "year"
+        ],
+        "path": "/legacy/{year}/",
+        "statuses": [
+          200
+        ]
+      },
+      "signatureHash": "sha256:3e18b9ba925fab2cf36e341e638c1e015f08337b47965a5b7dbfcdb09200dea3"
+    },
+    {
+      "confidence": "high",
+      "contractId": "conformance:http-endpoint:DELETE /api/products/{slug}/reviews/",
+      "dialect": "django",
+      "kind": "http-endpoint",
+      "location": {
+        "line": 10,
+        "path": "catalog/urls.py"
+      },
+      "name": "DELETE /api/products/{slug}/reviews/",
+      "packagePath": ".",
+      "producedBy": "http-python@1.8.0",
+      "signature": {
+        "method": "DELETE",
+        "params": [
+          "slug"
+        ],
+        "path": "/api/products/{slug}/reviews/"
+      },
+      "signatureHash": "sha256:01cc0a0377892bba32211e91c09181635650d0b856cd0f73eac3d0d86ac5f40d"
+    },
+    {
+      "confidence": "high",
+      "contractId": "conformance:http-endpoint:GET /api/products/",
+      "dialect": "django",
+      "kind": "http-endpoint",
+      "location": {
+        "line": 8,
+        "path": "catalog/urls.py"
+      },
+      "name": "GET /api/products/",
+      "packagePath": ".",
+      "producedBy": "http-python@1.8.0",
+      "signature": {
+        "method": "GET",
+        "params": [],
+        "path": "/api/products/",
+        "statuses": [
+          200
+        ]
+      },
+      "signatureHash": "sha256:b617e2367655b4d89fe72413a2f1fd893d9de693727394273138484c89da9b20"
+    },
+    {
+      "confidence": "high",
+      "contractId": "conformance:http-endpoint:GET /api/products/{pk}/",
+      "dialect": "django",
+      "kind": "http-endpoint",
+      "location": {
+        "line": 9,
+        "path": "catalog/urls.py"
+      },
+      "name": "GET /api/products/{pk}/",
+      "packagePath": ".",
+      "producedBy": "http-python@1.8.0",
+      "signature": {
+        "method": "GET",
+        "params": [
+          "pk"
+        ],
+        "path": "/api/products/{pk}/"
+      },
+      "signatureHash": "sha256:54d5260fb7e583d7aeaf747055f0b53004d778d0a0378180ced3c0a2d9df4fa0"
+    },
+    {
+      "confidence": "high",
+      "contractId": "conformance:http-endpoint:GET /api/products/{slug}/reviews/",
+      "dialect": "django",
+      "kind": "http-endpoint",
+      "location": {
+        "line": 10,
+        "path": "catalog/urls.py"
+      },
+      "name": "GET /api/products/{slug}/reviews/",
+      "packagePath": ".",
+      "producedBy": "http-python@1.8.0",
+      "signature": {
+        "method": "GET",
+        "params": [
+          "slug"
+        ],
+        "path": "/api/products/{slug}/reviews/",
+        "statuses": [
+          200
+        ]
+      },
+      "signatureHash": "sha256:ba6e1d6ff061e8ddf906983bf70f4c660b55c4259b23e476cfc1c2cf30a2c202"
+    },
+    {
+      "confidence": "high",
+      "contractId": "conformance:http-endpoint:GET /api/search/",
+      "dialect": "django",
+      "kind": "http-endpoint",
+      "location": {
+        "line": 12,
+        "path": "catalog/urls.py"
+      },
+      "name": "GET /api/search/",
+      "packagePath": ".",
+      "producedBy": "http-python@1.8.0",
+      "signature": {
+        "method": "GET",
+        "params": [],
+        "path": "/api/search/",
+        "statuses": [
+          200
+        ]
+      },
+      "signatureHash": "sha256:eb3aa16e6b14ef1625891ff8fec758ca333be76ca4d5fc812286ec0c7755c4bc"
+    },
+    {
+      "confidence": "high",
+      "contractId": "conformance:http-endpoint:HEAD /api/search/",
+      "dialect": "django",
+      "kind": "http-endpoint",
+      "location": {
+        "line": 12,
+        "path": "catalog/urls.py"
+      },
+      "name": "HEAD /api/search/",
+      "packagePath": ".",
+      "producedBy": "http-python@1.8.0",
+      "signature": {
+        "method": "HEAD",
+        "params": [],
+        "path": "/api/search/",
+        "statuses": [
+          200
+        ]
+      },
+      "signatureHash": "sha256:c7d2d2adfae60db832793e27c439e558eede575eb03e8dea89a3ea1565fcdb5e"
+    },
+    {
+      "confidence": "high",
+      "contractId": "conformance:http-endpoint:POST /api/orders/{order_id}/cancel/",
+      "dialect": "django",
+      "kind": "http-endpoint",
+      "location": {
+        "line": 11,
+        "path": "catalog/urls.py"
+      },
+      "name": "POST /api/orders/{order_id}/cancel/",
+      "packagePath": ".",
+      "producedBy": "http-python@1.8.0",
+      "signature": {
+        "method": "POST",
+        "params": [
+          "order_id"
+        ],
+        "path": "/api/orders/{order_id}/cancel/",
+        "responseFields": [
+          "cancelled"
+        ],
+        "statuses": [
+          200
+        ]
+      },
+      "signatureHash": "sha256:bf71ea9f21d6518004b6c57dd305b560b641acdddb2ea493cb7474f1564848fc"
+    },
+    {
+      "confidence": "high",
+      "contractId": "conformance:http-endpoint:POST /api/products/",
+      "dialect": "django",
+      "kind": "http-endpoint",
+      "location": {
+        "line": 8,
+        "path": "catalog/urls.py"
+      },
+      "name": "POST /api/products/",
+      "packagePath": ".",
+      "producedBy": "http-python@1.8.0",
+      "signature": {
+        "method": "POST",
+        "params": [],
+        "path": "/api/products/",
+        "statuses": [
+          201
+        ]
+      },
+      "signatureHash": "sha256:e72e46165a4a97a0c10b7ea72cb82cd1086ec31b6228bcc8bfcb18f820843c91"
+    }
+  ]
+}

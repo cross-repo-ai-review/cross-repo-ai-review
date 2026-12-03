@@ -1,0 +1,149 @@
+{
+  "exposes": [],
+  "consumes": [
+    {
+      "kind": "env-var",
+      "reference": {
+        "specifier": "env",
+        "name": "CATALOG_URL"
+      },
+      "usages": [
+        {
+          "location": {
+            "path": "src/config.ts",
+            "line": 1
+          },
+          "snippet": "process.env.CATALOG_URL",
+          "details": {
+            "required": true
+          }
+        }
+      ],
+      "confidence": "high",
+      "evidence": "env-read",
+      "dialect": "js-env",
+      "packagePath": ".",
+      "producedBy": "env-config@1.0.0"
+    },
+    {
+      "kind": "env-var",
+      "reference": {
+        "specifier": "env",
+        "name": "NODE_ENV"
+      },
+      "usages": [
+        {
+          "location": {
+            "path": "src/config.ts",
+            "line": 6
+          },
+          "snippet": "NODE_ENV",
+          "details": {
+            "required": true
+          }
+        }
+      ],
+      "confidence": "high",
+      "evidence": "env-read",
+      "dialect": "js-env",
+      "packagePath": ".",
+      "producedBy": "env-config@1.0.0"
+    },
+    {
+      "kind": "env-var",
+      "reference": {
+        "specifier": "env",
+        "name": "ORDERS_URL"
+      },
+      "usages": [
+        {
+          "location": {
+            "path": "src/config.ts",
+            "line": 2
+          },
+          "snippet": "process.env['ORDERS_URL']",
+          "details": {
+            "required": false
+          }
+        }
+      ],
+      "confidence": "high",
+      "evidence": "env-read",
+      "dialect": "js-env",
+      "packagePath": ".",
+      "producedBy": "env-config@1.0.0"
+    },
+    {
+      "kind": "env-var",
+      "reference": {
+        "specifier": "env",
+        "name": "PORT"
+      },
+      "usages": [
+        {
+          "location": {
+            "path": "src/config.ts",
+            "line": 4
+          },
+          "snippet": "process.env.PORT",
+          "details": {
+            "required": false
+          }
+        }
+      ],
+      "confidence": "high",
+      "evidence": "env-read",
+      "dialect": "js-env",
+      "packagePath": ".",
+      "producedBy": "env-config@1.0.0"
+    },
+    {
+      "kind": "env-var",
+      "reference": {
+        "specifier": "env",
+        "name": "SENTRY_ENV"
+      },
+      "usages": [
+        {
+          "location": {
+            "path": "src/config.ts",
+            "line": 6
+          },
+          "snippet": "SENTRY_ENV = 'dev'",
+          "details": {
+            "required": false
+          }
+        }
+      ],
+      "confidence": "high",
+      "evidence": "env-read",
+      "dialect": "js-env",
+      "packagePath": ".",
+      "producedBy": "env-config@1.0.0"
+    },
+    {
+      "kind": "env-var",
+      "reference": {
+        "specifier": "env",
+        "name": "VITE_API_BASE"
+      },
+      "usages": [
+        {
+          "location": {
+            "path": "src/config.ts",
+            "line": 3
+          },
+          "snippet": "import.meta.env.VITE_API_BASE",
+          "details": {
+            "required": true
+          }
+        }
+      ],
+      "confidence": "high",
+      "evidence": "env-read",
+      "dialect": "js-env",
+      "packagePath": ".",
+      "producedBy": "env-config@1.0.0"
+    }
+  ]
+}

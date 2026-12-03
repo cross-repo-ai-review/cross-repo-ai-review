@@ -1,0 +1,253 @@
+{
+  "consumes": [],
+  "exposes": [
+    {
+      "confidence": "high",
+      "contractId": "conformance:type:CreateUserInput",
+      "dialect": "nestjs",
+      "exposedVia": "graphql",
+      "kind": "type",
+      "location": {
+        "line": 3,
+        "path": "src/users/inputs.ts"
+      },
+      "name": "CreateUserInput",
+      "packagePath": ".",
+      "producedBy": "graphql@1.1.0",
+      "signature": {
+        "fields": [
+          {
+            "list": false,
+            "name": "age",
+            "required": false,
+            "type": "Int"
+          },
+          {
+            "list": false,
+            "name": "displayName",
+            "required": false,
+            "type": "String"
+          },
+          {
+            "list": false,
+            "name": "email",
+            "required": true,
+            "type": "String"
+          }
+        ],
+        "kind": "input"
+      },
+      "signatureHash": "sha256:2063e267834af7442f3daf61cf7f3bddff5d7b02ce63ae25837a89e4fe984ce7"
+    },
+    {
+      "confidence": "high",
+      "contractId": "conformance:type:Mutation",
+      "dialect": "nestjs",
+      "exposedVia": "graphql",
+      "kind": "type",
+      "location": {
+        "line": 17,
+        "path": "src/users/users.resolver.ts"
+      },
+      "name": "Mutation",
+      "packagePath": ".",
+      "producedBy": "graphql@1.1.0",
+      "signature": {
+        "fields": [
+          {
+            "args": [
+              {
+                "name": "input",
+                "required": true,
+                "type": "CreateUserInput!"
+              }
+            ],
+            "name": "createUser",
+            "type": "User!"
+          }
+        ],
+        "kind": "object"
+      },
+      "signatureHash": "sha256:23f0754f40758e59cc6e9bef7827a5778112d99c2591e2f865b1fe437bf781d2"
+    },
+    {
+      "confidence": "high",
+      "contractId": "conformance:type:Node",
+      "dialect": "nestjs",
+      "exposedVia": "graphql",
+      "kind": "type",
+      "location": {
+        "line": 9,
+        "path": "src/users/user.model.ts"
+      },
+      "name": "Node",
+      "packagePath": ".",
+      "producedBy": "graphql@1.1.0",
+      "signature": {
+        "fields": [
+          {
+            "name": "id",
+            "type": "ID!"
+          }
+        ],
+        "kind": "interface"
+      },
+      "signatureHash": "sha256:81fcfc6a3b0806d5e04789657650b5ca4098c86fed25aeadb80256cd7f77dc19"
+    },
+    {
+      "confidence": "high",
+      "contractId": "conformance:type:Post",
+      "dialect": "nestjs",
+      "exposedVia": "graphql",
+      "kind": "type",
+      "location": {
+        "line": 36,
+        "path": "src/users/user.model.ts"
+      },
+      "name": "Post",
+      "packagePath": ".",
+      "producedBy": "graphql@1.1.0",
+      "signature": {
+        "fields": [
+          {
+            "name": "id",
+            "type": "ID!"
+          },
+          {
+            "name": "title",
+            "type": "String!"
+          }
+        ],
+        "kind": "object"
+      },
+      "signatureHash": "sha256:3d3510b12cb32e257d3814fbb9911eecadb9b3804901c79caf60cc5939250d84"
+    },
+    {
+      "confidence": "high",
+      "contractId": "conformance:type:Query",
+      "dialect": "nestjs",
+      "exposedVia": "graphql",
+      "kind": "type",
+      "location": {
+        "line": 7,
+        "path": "src/users/users.resolver.ts"
+      },
+      "name": "Query",
+      "packagePath": ".",
+      "producedBy": "graphql@1.1.0",
+      "signature": {
+        "fields": [
+          {
+            "args": [
+              {
+                "name": "id",
+                "required": true,
+                "type": "ID!"
+              }
+            ],
+            "name": "user",
+            "type": "User"
+          },
+          {
+            "args": [
+              {
+                "name": "skip",
+                "required": false,
+                "type": "Int!"
+              },
+              {
+                "name": "take",
+                "required": true,
+                "type": "Int!"
+              }
+            ],
+            "name": "users",
+            "type": "[User!]!"
+          }
+        ],
+        "kind": "object"
+      },
+      "signatureHash": "sha256:9d9d5ab42d6590951078489f97a7256e4d749fd2bcf1da3077036252d5e8fb91"
+    },
+    {
+      "confidence": "high",
+      "contractId": "conformance:type:Role",
+      "dialect": "nestjs",
+      "exposedVia": "graphql",
+      "kind": "type",
+      "location": {
+        "line": 7,
+        "path": "src/users/user.model.ts"
+      },
+      "name": "Role",
+      "packagePath": ".",
+      "producedBy": "graphql@1.1.0",
+      "signature": {
+        "kind": "enum",
+        "values": [
+          "ADMIN",
+          "MEMBER"
+        ]
+      },
+      "signatureHash": "sha256:91e59f7847d28a65c63830082c5aa0c3c6b40246e962161dba1602d9495ad91b"
+    },
+    {
+      "confidence": "high",
+      "contractId": "conformance:type:User",
+      "dialect": "nestjs",
+      "exposedVia": "graphql",
+      "kind": "type",
+      "location": {
+        "line": 15,
+        "path": "src/users/user.model.ts"
+      },
+      "name": "User",
+      "packagePath": ".",
+      "producedBy": "graphql@1.1.0",
+      "signature": {
+        "fields": [
+          {
+            "name": "age",
+            "type": "Int!"
+          },
+          {
+            "name": "displayName",
+            "type": "String"
+          },
+          {
+            "name": "email",
+            "type": "String!"
+          },
+          {
+            "name": "id",
+            "type": "ID!"
+          },
+          {
+            "args": [
+              {
+                "name": "first",
+                "required": false,
+                "type": "Int"
+              }
+            ],
+            "name": "posts",
+            "type": "[Post!]!"
+          },
+          {
+            "name": "role",
+            "type": "Role!"
+          },
+          {
+            "name": "tags",
+            "type": "[String]!"
+          }
+        ],
+        "implements": [
+          "Node"
+        ],
+        "kind": "object"
+      },
+      "signatureHash": "sha256:f839299cec23d9baac42a7162e3d8ecdbb95eca7a72032b24ea4768ed0bec0be"
+    }
+  ]
+}

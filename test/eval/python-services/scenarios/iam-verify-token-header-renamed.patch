@@ -1,0 +1,11 @@
+diff --git a/iam/app.py b/iam/app.py
+--- a/iam/app.py
++++ b/iam/app.py
+@@ -17,6 +17,6 @@
+ 
+ @app.post("/auth/verify")
+ def verify():
+-    token = request.headers["X-Auth-Token"]
++    token = request.headers["X-Token"]
+     body = request.get_json()
+     return jsonify({"valid": check(token, body["audience"]), "subject": "ada"})

@@ -1,0 +1,273 @@
+{
+  "exposes": [
+    {
+      "kind": "api-operation",
+      "name": "health",
+      "location": {
+        "path": "src/server/root.ts",
+        "line": 8
+      },
+      "signature": {
+        "type": "query"
+      },
+      "exposedVia": "trpc",
+      "confidence": "high",
+      "dialect": "trpc",
+      "contractId": "conformance:api-operation:health",
+      "signatureHash": "sha256:5fd3cec13c21a7e27552b020b1cabbb2b0273956aedbd90ec9c085d254182785",
+      "packagePath": ".",
+      "producedBy": "trpc@1.0.0"
+    },
+    {
+      "kind": "api-operation",
+      "name": "post.byId",
+      "location": {
+        "path": "src/server/routers/post.ts",
+        "line": 5
+      },
+      "signature": {
+        "type": "query",
+        "input": {
+          "type": "string"
+        }
+      },
+      "exposedVia": "trpc",
+      "confidence": "high",
+      "dialect": "trpc",
+      "contractId": "conformance:api-operation:post.byId",
+      "signatureHash": "sha256:88e9c88b8014eeaf3e4b6927e6a6edc1ff92aacbf593b63ca2bc1137340aadfb",
+      "packagePath": ".",
+      "producedBy": "trpc@1.0.0"
+    },
+    {
+      "kind": "api-operation",
+      "name": "post.comments.list",
+      "location": {
+        "path": "src/server/routers/post.ts",
+        "line": 7
+      },
+      "signature": {
+        "type": "query",
+        "input": {
+          "type": "object",
+          "fields": [
+            {
+              "name": "postId",
+              "type": "number",
+              "optional": false
+            }
+          ]
+        }
+      },
+      "exposedVia": "trpc",
+      "confidence": "high",
+      "dialect": "trpc",
+      "contractId": "conformance:api-operation:post.comments.list",
+      "signatureHash": "sha256:fbbe304bea6fee3d6650a8820a94e6bfb2d53de3b78ce0827612450544c57e1e",
+      "packagePath": ".",
+      "producedBy": "trpc@1.0.0"
+    },
+    {
+      "kind": "api-operation",
+      "name": "user.create",
+      "location": {
+        "path": "src/server/routers/user.ts",
+        "line": 9
+      },
+      "signature": {
+        "type": "mutation",
+        "input": {
+          "type": "object",
+          "fields": [
+            {
+              "name": "age",
+              "type": "number",
+              "optional": true
+            },
+            {
+              "name": "name",
+              "type": "string",
+              "optional": false
+            },
+            {
+              "name": "role",
+              "type": "enum",
+              "optional": true
+            }
+          ]
+        }
+      },
+      "exposedVia": "trpc",
+      "confidence": "high",
+      "dialect": "trpc",
+      "contractId": "conformance:api-operation:user.create",
+      "signatureHash": "sha256:013e66756f20b7440998dec29d4e30e1be91f29d48dbf521d7bbf8729caedebf",
+      "packagePath": ".",
+      "producedBy": "trpc@1.0.0"
+    },
+    {
+      "kind": "api-operation",
+      "name": "user.get",
+      "location": {
+        "path": "src/server/routers/user.ts",
+        "line": 5
+      },
+      "signature": {
+        "type": "query",
+        "input": {
+          "type": "object",
+          "fields": [
+            {
+              "name": "id",
+              "type": "string",
+              "optional": false
+            }
+          ]
+        },
+        "output": {
+          "type": "object",
+          "fields": [
+            {
+              "name": "id",
+              "type": "string",
+              "optional": false
+            },
+            {
+              "name": "name",
+              "type": "string",
+              "optional": true
+            }
+          ]
+        }
+      },
+      "exposedVia": "trpc",
+      "confidence": "high",
+      "dialect": "trpc",
+      "contractId": "conformance:api-operation:user.get",
+      "signatureHash": "sha256:0348290edbf6a60863e858825330840bb2cbb23ab99bef5bd0e806c4f5b1324a",
+      "packagePath": ".",
+      "producedBy": "trpc@1.0.0"
+    },
+    {
+      "kind": "api-operation",
+      "name": "user.onChange",
+      "location": {
+        "path": "src/server/routers/user.ts",
+        "line": 12
+      },
+      "signature": {
+        "type": "subscription"
+      },
+      "exposedVia": "trpc",
+      "confidence": "high",
+      "dialect": "trpc",
+      "contractId": "conformance:api-operation:user.onChange",
+      "signatureHash": "sha256:a8042a864729016dce1bcdc3cdffe95c30784dc4ceb7ba0bc48bfe3a912bf230",
+      "packagePath": ".",
+      "producedBy": "trpc@1.0.0"
+    }
+  ],
+  "consumes": [
+    {
+      "kind": "api-operation",
+      "reference": {
+        "specifier": "trpc",
+        "name": "health"
+      },
+      "usages": [
+        {
+          "location": {
+            "path": "src/web/client.tsx",
+            "line": 14
+          },
+          "snippet": "client.health.query()"
+        }
+      ],
+      "confidence": "high",
+      "evidence": "trpc-call",
+      "dialect": "trpc",
+      "packagePath": ".",
+      "producedBy": "trpc@1.0.0"
+    },
+    {
+      "kind": "api-operation",
+      "reference": {
+        "specifier": "trpc",
+        "name": "post.comments.list"
+      },
+      "usages": [
+        {
+          "location": {
+            "path": "src/web/client.tsx",
+            "line": 13
+          },
+          "snippet": "client.post.comments.list.query({ postId: 1 })",
+          "details": {
+            "props": [
+              "postId"
+            ]
+          }
+        }
+      ],
+      "confidence": "high",
+      "evidence": "trpc-call",
+      "dialect": "trpc",
+      "packagePath": ".",
+      "producedBy": "trpc@1.0.0"
+    },
+    {
+      "kind": "api-operation",
+      "reference": {
+        "specifier": "trpc",
+        "name": "user.create"
+      },
+      "usages": [
+        {
+          "location": {
+            "path": "src/web/client.tsx",
+            "line": 10
+          },
+          "snippet": "trpc.user.create.useMutation()"
+        }
+      ],
+      "confidence": "high",
+      "evidence": "trpc-call",
+      "dialect": "trpc",
+      "packagePath": ".",
+      "producedBy": "trpc@1.0.0"
+    },
+    {
+      "kind": "api-operation",
+      "reference": {
+        "specifier": "trpc",
+        "name": "user.get"
+      },
+      "usages": [
+        {
+          "location": {
+            "path": "src/web/client.tsx",
+            "line": 9
+          },
+          "snippet": "trpc.user.get.useQuery({ id })",
+          "details": {
+            "props": [
+              "id"
+            ]
+          }
+        },
+        {
+          "location": {
+            "path": "src/web/client.tsx",
+            "line": 12
+          },
+          "snippet": "utils.user.get.invalidate()"
+        }
+      ],
+      "confidence": "high",
+      "evidence": "trpc-call",
+      "dialect": "trpc",
+      "packagePath": ".",
+      "producedBy": "trpc@1.0.0"
+    }
+  ]
+}

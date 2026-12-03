@@ -1,0 +1,170 @@
+{
+  "consumes": [],
+  "exposes": [
+    {
+      "confidence": "high",
+      "contractId": "conformance:http-endpoint:DELETE /v2/items/{itemId}",
+      "dialect": "fastify",
+      "kind": "http-endpoint",
+      "location": {
+        "line": 14,
+        "path": "src/app.js"
+      },
+      "name": "DELETE /v2/items/{itemId}",
+      "packagePath": ".",
+      "producedBy": "http-node@1.14.0",
+      "signature": {
+        "method": "DELETE",
+        "params": [
+          "itemId"
+        ],
+        "path": "/v2/items/{itemId}"
+      },
+      "signatureHash": "sha256:3a59514e2fc88ea60a470cc50dcb535d7b862bed49b633d7124ced087d7c35eb"
+    },
+    {
+      "confidence": "high",
+      "contractId": "conformance:http-endpoint:GET /health",
+      "dialect": "fastify",
+      "kind": "http-endpoint",
+      "location": {
+        "line": 6,
+        "path": "src/app.js"
+      },
+      "name": "GET /health",
+      "packagePath": ".",
+      "producedBy": "http-node@1.14.0",
+      "signature": {
+        "method": "GET",
+        "params": [],
+        "path": "/health",
+        "responseFields": [
+          "ok"
+        ]
+      },
+      "signatureHash": "sha256:a23f9ba36b833ab8497cfed7fadfc65a3c8eca18cd554b505ca976f052efda57"
+    },
+    {
+      "confidence": "high",
+      "contractId": "conformance:http-endpoint:GET /orders/{orderId}",
+      "dialect": "fastify",
+      "kind": "http-endpoint",
+      "location": {
+        "line": 7,
+        "path": "src/app.js"
+      },
+      "name": "GET /orders/{orderId}",
+      "packagePath": ".",
+      "producedBy": "http-node@1.14.0",
+      "signature": {
+        "method": "GET",
+        "params": [
+          "orderId"
+        ],
+        "path": "/orders/{orderId}"
+      },
+      "signatureHash": "sha256:67c767668f49bbb22ecd6bb901f8e3f4b0887a23f424eff6fc5df96422258f14"
+    },
+    {
+      "confidence": "high",
+      "contractId": "conformance:http-endpoint:GET /users",
+      "dialect": "fastify",
+      "kind": "http-endpoint",
+      "location": {
+        "line": 2,
+        "path": "src/plugins/users.js"
+      },
+      "name": "GET /users",
+      "packagePath": ".",
+      "producedBy": "http-node@1.14.0",
+      "signature": {
+        "method": "GET",
+        "params": [],
+        "path": "/users"
+      },
+      "signatureHash": "sha256:3840e979db626e547e29448ad40731ad8e3fe1aaca03f3fdc02401ceaa8312c3"
+    },
+    {
+      "confidence": "high",
+      "contractId": "conformance:http-endpoint:GET /users/{id}",
+      "dialect": "fastify",
+      "kind": "http-endpoint",
+      "location": {
+        "line": 3,
+        "path": "src/plugins/users.js"
+      },
+      "name": "GET /users/{id}",
+      "packagePath": ".",
+      "producedBy": "http-node@1.14.0",
+      "signature": {
+        "method": "GET",
+        "params": [
+          "id"
+        ],
+        "path": "/users/{id}"
+      },
+      "signatureHash": "sha256:5d08080776202f790bd17cdee1d5a6e35948bd7e8e8778b19e63005cef103b40"
+    },
+    {
+      "confidence": "high",
+      "contractId": "conformance:http-endpoint:PATCH /orders/{orderId}",
+      "dialect": "fastify",
+      "kind": "http-endpoint",
+      "location": {
+        "line": 8,
+        "path": "src/app.js"
+      },
+      "name": "PATCH /orders/{orderId}",
+      "packagePath": ".",
+      "producedBy": "http-node@1.14.0",
+      "signature": {
+        "method": "PATCH",
+        "params": [
+          "orderId"
+        ],
+        "path": "/orders/{orderId}"
+      },
+      "signatureHash": "sha256:b7c38f60c1a630afb28fde5cd0b856397b43f4ae21d0df4b1afd2e72aae529fb"
+    },
+    {
+      "confidence": "high",
+      "contractId": "conformance:http-endpoint:POST /users",
+      "dialect": "fastify",
+      "kind": "http-endpoint",
+      "location": {
+        "line": 4,
+        "path": "src/plugins/users.js"
+      },
+      "name": "POST /users",
+      "packagePath": ".",
+      "producedBy": "http-node@1.14.0",
+      "signature": {
+        "method": "POST",
+        "params": [],
+        "path": "/users"
+      },
+      "signatureHash": "sha256:e5c1556015073a7be3ac93c5ee25764e234751115d51026497dc028b0b35f70c"
+    },
+    {
+      "confidence": "high",
+      "contractId": "conformance:http-endpoint:PUT /orders/{orderId}",
+      "dialect": "fastify",
+      "kind": "http-endpoint",
+      "location": {
+        "line": 8,
+        "path": "src/app.js"
+      },
+      "name": "PUT /orders/{orderId}",
+      "packagePath": ".",
+      "producedBy": "http-node@1.14.0",
+      "signature": {
+        "method": "PUT",
+        "params": [
+          "orderId"
+        ],
+        "path": "/orders/{orderId}"
+      },
+      "signatureHash": "sha256:3ae2d8b6a75ee3b4f8cf5d240c149f7af1638f3b34a258b39709e8c83426486b"
+    }
+  ]
+}

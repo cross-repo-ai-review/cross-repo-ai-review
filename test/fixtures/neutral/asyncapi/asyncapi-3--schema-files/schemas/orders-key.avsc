@@ -1,0 +1,1 @@
+{ "type": "record", "name": "OrderKey", "fields": [{ "name": "id", "type": "string" }] }

@@ -1,0 +1,16 @@
+diff --git a/src/Multiselect.vue b/src/Multiselect.vue
+index aa8582b..0cedf96 100644
+--- a/src/Multiselect.vue
++++ b/src/Multiselect.vue
+@@ -481,11 +481,6 @@
+         required: false,
+         default: true,
+       },
+-      canClear: {
+-        type: Boolean,
+-        required: false,
+-        default: true,
+-      },
+       max: {
+         type: Number,
+         required: false,

@@ -1,0 +1,101 @@
+asyncapi: '2.6.0'
+info:
+  title: Orders
+  version: 1.0.0
+servers:
+  production:
+    url: kafka.example.com:9092
+    protocol: kafka
+  telemetry:
+    url: mqtt.example.com:8883
+    protocol: mqtts
+channels:
+  orders.created:
+    servers: [production]
+    subscribe:
+      message:
+        $ref: '#/components/messages/OrderCreated'
+  payments.completed:
+    servers: [production]
+    publish:
+      message:
+        payload:
+          type: object
+          properties:
+            orderId:
+              type: string
+  shipments.v1:
+    servers: [production]
+    subscribe:
+      message:
+        schemaFormat: 'application/vnd.apache.avro;version=1.9.0'
+        payload:
+          $ref: './schemas/shipment.avsc'
+  audit:
+    servers: [production]
+    subscribe:
+      message:
+        oneOf:
+          - $ref: '#/components/messages/AuditA'
+          - payload:
+              type: object
+              properties:
+                b:
+                  type: string
+  devices/heartbeat:
+    servers: [telemetry]
+    subscribe:
+      message:
+        payload:
+          $ref: './schemas/heartbeat.json'
+  legacy.queue:
+    servers: [broken]
+    subscribe:
+      message:
+        payload:
+          type: object
+          properties:
+            x:
+              type: string
+components:
+  messages:
+    OrderCreated:
+      payload:
+        $ref: '#/components/schemas/Order'
+    AuditA:
+      payload:
+        type: object
+        properties:
+          a:
+            type: string
+  schemas:
+    Order:
+      type: object
+      required: [id]
+      properties:
+        id:
+          type: string
+        customer:
+          type: object
+          properties:
+            name:
+              type: string
+            email:
+              type: string
+        lines:
+          type: array
+          items:
+            type: object
+            properties:
+              sku:
+                type: string
+              qty:
+                type: integer
+        meta:
+          allOf:
+            - $ref: '#/components/schemas/Meta'
+    Meta:
+      type: object
+      properties:
+        traceId:
+          type: string

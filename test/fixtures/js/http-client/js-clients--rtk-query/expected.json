@@ -1,0 +1,125 @@
+{
+  "consumes": [
+    {
+      "confidence": "high",
+      "dialect": "js-clients",
+      "evidence": "http-call",
+      "kind": "http-endpoint",
+      "packagePath": ".",
+      "producedBy": "http-client@1.10.0",
+      "reference": {
+        "name": "GET",
+        "specifier": "/api/products"
+      },
+      "usages": [
+        {
+          "details": {
+            "client": "rtk-query"
+          },
+          "location": {
+            "line": 7,
+            "path": "src/api.ts"
+          },
+          "snippet": "build.query<Product[], void>({ query: () => '/products' })"
+        }
+      ]
+    },
+    {
+      "confidence": "high",
+      "dialect": "js-clients",
+      "evidence": "http-call",
+      "kind": "http-endpoint",
+      "packagePath": ".",
+      "producedBy": "http-client@1.10.0",
+      "reference": {
+        "name": "POST",
+        "specifier": "/api/products"
+      },
+      "usages": [
+        {
+          "details": {
+            "client": "rtk-query"
+          },
+          "location": {
+            "line": 9,
+            "path": "src/api.ts"
+          },
+          "snippet": "build.mutation<Product, NewProduct>({"
+        }
+      ]
+    },
+    {
+      "confidence": "high",
+      "dialect": "js-clients",
+      "evidence": "http-call",
+      "kind": "http-endpoint",
+      "packagePath": ".",
+      "producedBy": "http-client@1.10.0",
+      "reference": {
+        "name": "GET",
+        "specifier": "/api/products/{id}"
+      },
+      "usages": [
+        {
+          "details": {
+            "client": "rtk-query"
+          },
+          "location": {
+            "line": 8,
+            "path": "src/api.ts"
+          },
+          "snippet": "build.query<Product, string>({ query: (id) => `/products/${id}` })"
+        }
+      ]
+    },
+    {
+      "confidence": "high",
+      "dialect": "js-clients",
+      "evidence": "http-call",
+      "kind": "http-endpoint",
+      "packagePath": ".",
+      "producedBy": "http-client@1.10.0",
+      "reference": {
+        "name": "PATCH",
+        "specifier": "/api/products/{id}"
+      },
+      "usages": [
+        {
+          "details": {
+            "client": "rtk-query"
+          },
+          "location": {
+            "line": 12,
+            "path": "src/api.ts"
+          },
+          "snippet": "build.mutation<Product, { id: string }>({"
+        }
+      ]
+    },
+    {
+      "confidence": "high",
+      "dialect": "js-clients",
+      "evidence": "http-call",
+      "kind": "http-endpoint",
+      "packagePath": ".",
+      "producedBy": "http-client@1.10.0",
+      "reference": {
+        "name": "GET",
+        "specifier": "/products/{productId}/reviews"
+      },
+      "usages": [
+        {
+          "details": {
+            "client": "rtk-query"
+          },
+          "location": {
+            "line": 5,
+            "path": "src/reviews.ts"
+          },
+          "snippet": "build.query<Review[], string>({ query: (productId) => `/products/${productId}/reviews` })"
+        }
+      ]
+    }
+  ],
+  "exposes": []
+}

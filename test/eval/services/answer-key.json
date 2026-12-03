@@ -1,0 +1,202 @@
+{
+  "$comment": "Backend services test set: iam-ms, catalog-ms, cart-ms and invoices on their main at the pinned commits; each scenario is the head of a scenario/* branch of the provider. The lists were made without the scanner: a read of every fetch call and SQL string in the three consumers, and of every field of a response that a consumer reads. A scenario lists the line a human says breaks. All four repos are pinned to their current main, and every scenario branch is rebased onto it, so a scenario diff compares like with like. First measurement (2026-11-21): 7 of 7 usages, 0 false positives, 2 of 7 scenarios. The shapes (status codes, headers, request fields, response fields) were then added one slice at a time and every scenario now passes: the thresholds are the level reached, so a regression fails the run. cart-ms carts/index.js:105 is where the body of POST /invoices is built, a use of that contract in another file than the request. cart-ms carts/index.js:26 and :53 are where the answers of GET /users/{id} and GET /products/{id} are read (user.fullName, product.id), in another file than the request.",
+  "title": "Backend services test set (iam-ms, catalog-ms, cart-ms, invoices)",
+  "thresholds": {
+    "minRecall": 1,
+    "maxFalsePositives": 0,
+    "knownFailingScenarios": []
+  },
+  "repos": {
+    "iam-ms": {
+      "url": "https://github.com/fisrtstep/iam-ms.git",
+      "main": "d9432172e7c937d92be3736ad640821de7f90010"
+    },
+    "catalog-ms": {
+      "url": "https://github.com/fisrtstep/catalog-ms.git",
+      "main": "8387bc3bad66ed52b0e36106426cadd780d48ac6"
+    },
+    "cart-ms": {
+      "url": "https://github.com/fisrtstep/cart-ms.git",
+      "main": "14dbaae4748db845d1bbb1d0a024ad356291921d"
+    },
+    "invoices": {
+      "url": "https://github.com/fisrtstep/invoices.git",
+      "main": "a09241bec4467764c4dc3a0d4d151d4bf1a50c43"
+    }
+  },
+  "importLines": {},
+  "usages": [
+    {
+      "consumer": "cart-ms",
+      "file": "lib/iamClient.js",
+      "line": 7,
+      "provider": "iam-ms",
+      "module": "{base}/auth/verify",
+      "export": "POST"
+    },
+    {
+      "consumer": "cart-ms",
+      "file": "lib/iamClient.js",
+      "line": 21,
+      "provider": "iam-ms",
+      "module": "{base}/users/{id}",
+      "export": "GET"
+    },
+    {
+      "consumer": "cart-ms",
+      "file": "carts/index.js",
+      "line": 26,
+      "provider": "iam-ms",
+      "module": "{base}/users/{id} response",
+      "export": "GET"
+    },
+    {
+      "consumer": "cart-ms",
+      "file": "lib/catalogClient.js",
+      "line": 7,
+      "provider": "catalog-ms",
+      "module": "{base}/products/{id}",
+      "export": "GET"
+    },
+    {
+      "consumer": "cart-ms",
+      "file": "lib/catalogClient.js",
+      "line": 15,
+      "provider": "catalog-ms",
+      "module": "{base}/products/{id}/reserve",
+      "export": "POST"
+    },
+    {
+      "consumer": "cart-ms",
+      "file": "carts/index.js",
+      "line": 53,
+      "provider": "catalog-ms",
+      "module": "{base}/products/{id} response",
+      "export": "GET"
+    },
+    {
+      "consumer": "cart-ms",
+      "file": "lib/invoicesClient.js",
+      "line": 7,
+      "provider": "invoices",
+      "module": "{base}/invoices",
+      "export": "POST"
+    },
+    {
+      "consumer": "cart-ms",
+      "file": "carts/index.js",
+      "line": 105,
+      "provider": "invoices",
+      "module": "{base}/invoices body",
+      "export": "POST"
+    },
+    {
+      "consumer": "catalog-ms",
+      "file": "lib/iamClient.js",
+      "line": 6,
+      "provider": "iam-ms",
+      "module": "{base}/auth/verify",
+      "export": "POST"
+    },
+    {
+      "consumer": "invoices",
+      "file": "billing/customerLookup.js",
+      "line": 6,
+      "provider": "iam-ms",
+      "module": "db",
+      "export": "users (email, full_name)"
+    }
+  ],
+  "scenarios": [
+    {
+      "name": "iam-rename-fullname",
+      "repo": "iam-ms",
+      "commit": "085527e2301dff949880127a7ecaa081c923d0d6",
+      "expect": "breaks",
+      "sites": [
+        {
+          "consumer": "cart-ms",
+          "file": "carts/index.js",
+          "line": 26
+        }
+      ]
+    },
+    {
+      "name": "iam-rename-full-name-column",
+      "repo": "iam-ms",
+      "commit": "7679f963a193c1bba0df807c91f2e165575458e9",
+      "expect": "breaks",
+      "sites": [
+        {
+          "consumer": "invoices",
+          "file": "billing/customerLookup.js",
+          "line": 6
+        }
+      ]
+    },
+    {
+      "name": "catalog-price-object",
+      "repo": "catalog-ms",
+      "commit": "c4528d85f8e553ce7255af4952187915d85b1355",
+      "expect": "breaks",
+      "sites": [
+        {
+          "consumer": "cart-ms",
+          "file": "carts/index.js",
+          "line": 56
+        },
+        {
+          "consumer": "cart-ms",
+          "file": "carts/index.js",
+          "line": 57
+        }
+      ]
+    },
+    {
+      "name": "catalog-reserve-422",
+      "repo": "catalog-ms",
+      "commit": "c0135ea87e64f7c3cf3f8dbd55403acc963611a1",
+      "expect": "at-risk",
+      "sites": [
+        {
+          "consumer": "cart-ms",
+          "file": "lib/catalogClient.js",
+          "line": 21
+        }
+      ]
+    },
+    {
+      "name": "invoices-unit-price-cents",
+      "repo": "invoices",
+      "commit": "cae4d30c5b46ab3a295fdf6f13ecf241cf72639f",
+      "expect": "breaks",
+      "sites": [
+        {
+          "consumer": "cart-ms",
+          "file": "carts/index.js",
+          "line": 108
+        }
+      ]
+    },
+    {
+      "name": "invoices-rename-internal-key-header",
+      "repo": "invoices",
+      "commit": "ee719dadda1c5dd7b62cf6bd4aa724fc582e8552",
+      "expect": "breaks",
+      "sites": [
+        {
+          "consumer": "cart-ms",
+          "file": "lib/invoicesClient.js",
+          "line": 9
+        }
+      ]
+    },
+    {
+      "name": "catalog-additive-safe",
+      "repo": "catalog-ms",
+      "commit": "d93aa434f362960e181c08594e46122d1d723088",
+      "expect": "safe",
+      "sites": []
+    }
+  ]
+}

@@ -1,0 +1,137 @@
+{
+  "consumes": [
+    {
+      "confidence": "high",
+      "dialect": "asyncapi-2",
+      "evidence": "event-subscription",
+      "kind": "event",
+      "packagePath": ".",
+      "producedBy": "asyncapi@1.1.0",
+      "reference": {
+        "name": "payments.completed",
+        "specifier": "kafka"
+      },
+      "usages": [
+        {
+          "location": {
+            "line": 21,
+            "path": "asyncapi.yaml"
+          }
+        }
+      ]
+    }
+  ],
+  "exposes": [
+    {
+      "confidence": "high",
+      "contractId": "conformance:event:kafka%3Aaudit",
+      "dialect": "asyncapi-2",
+      "exposedVia": "event:kafka",
+      "kind": "event",
+      "location": {
+        "line": 37,
+        "path": "asyncapi.yaml"
+      },
+      "name": "kafka:audit",
+      "packagePath": ".",
+      "producedBy": "asyncapi@1.1.0",
+      "signature": {
+        "family": "kafka",
+        "payload": {
+          "fields": [
+            "a",
+            "b"
+          ]
+        }
+      },
+      "signatureHash": "sha256:ed8be31dc559965027eb60da0c92ddd4c8a5d430a4086825f9e7fe83caefa9cf"
+    },
+    {
+      "confidence": "high",
+      "contractId": "conformance:event:kafka%3Aorders.created",
+      "dialect": "asyncapi-2",
+      "exposedVia": "event:kafka",
+      "kind": "event",
+      "location": {
+        "line": 16,
+        "path": "asyncapi.yaml"
+      },
+      "name": "kafka:orders.created",
+      "packagePath": ".",
+      "producedBy": "asyncapi@1.1.0",
+      "signature": {
+        "family": "kafka",
+        "payload": {
+          "fields": [
+            "customer",
+            "customer.email",
+            "customer.name",
+            "id",
+            "lines",
+            "lines[].qty",
+            "lines[].sku",
+            "meta",
+            "meta.traceId"
+          ]
+        }
+      },
+      "signatureHash": "sha256:3fdac38cacd550d2e1774f541d845961b09a8e04df3d5ce8a70291980d8cc79f"
+    },
+    {
+      "confidence": "high",
+      "contractId": "conformance:event:kafka%3Ashipments.v1",
+      "dialect": "asyncapi-2",
+      "exposedVia": "event:kafka",
+      "kind": "event",
+      "location": {
+        "line": 30,
+        "path": "asyncapi.yaml"
+      },
+      "name": "kafka:shipments.v1",
+      "packagePath": ".",
+      "producedBy": "asyncapi@1.1.0",
+      "signature": {
+        "family": "kafka",
+        "payload": {
+          "fields": [
+            "address",
+            "address.city",
+            "address.zip",
+            "id",
+            "note",
+            "parcels",
+            "parcels[].to",
+            "parcels[].to.city",
+            "parcels[].to.zip",
+            "parcels[].weight"
+          ]
+        }
+      },
+      "signatureHash": "sha256:a7836e3dac605de8aedb17322fc837b3f3ee48b5cd9668a7a36460801f942c7f"
+    },
+    {
+      "confidence": "high",
+      "contractId": "conformance:event:mqtt%3Adevices/heartbeat",
+      "dialect": "asyncapi-2",
+      "exposedVia": "event:mqtt",
+      "kind": "event",
+      "location": {
+        "line": 48,
+        "path": "asyncapi.yaml"
+      },
+      "name": "mqtt:devices/heartbeat",
+      "packagePath": ".",
+      "producedBy": "asyncapi@1.1.0",
+      "signature": {
+        "family": "mqtt",
+        "payload": {
+          "fields": [
+            "battery",
+            "deviceId"
+          ]
+        }
+      },
+      "signatureHash": "sha256:5d60fc4ab7652ecabf9125895a17fc76d411d4b35ebc8beb8a6f15b36a65e1cf"
+    }
+  ]
+}

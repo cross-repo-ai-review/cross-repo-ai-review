@@ -1,0 +1,101 @@
+{
+  "consumes": [
+    {
+      "confidence": "high",
+      "dialect": "js-clients",
+      "evidence": "http-call",
+      "kind": "http-endpoint",
+      "packagePath": ".",
+      "producedBy": "http-client@1.10.0",
+      "reference": {
+        "name": "GET",
+        "specifier": "/api/invoices/{id}"
+      },
+      "usages": [
+        {
+          "details": {
+            "client": "swr"
+          },
+          "location": {
+            "line": 9,
+            "path": "src/hooks.ts"
+          },
+          "snippet": "useSWR([`/api/invoices/${id}`, id], fetcher)"
+        }
+      ]
+    },
+    {
+      "confidence": "high",
+      "dialect": "js-clients",
+      "evidence": "http-call",
+      "kind": "http-endpoint",
+      "packagePath": ".",
+      "producedBy": "http-client@1.10.0",
+      "reference": {
+        "name": "POST",
+        "specifier": "/api/invoices/{id}/pay"
+      },
+      "usages": [
+        {
+          "details": {
+            "client": "fetch"
+          },
+          "location": {
+            "line": 22,
+            "path": "src/hooks.ts"
+          },
+          "snippet": "fetch(`/api/invoices/${id}/pay`, { method: 'POST' })"
+        }
+      ]
+    },
+    {
+      "confidence": "high",
+      "dialect": "js-clients",
+      "evidence": "http-call",
+      "kind": "http-endpoint",
+      "packagePath": ".",
+      "producedBy": "http-client@1.10.0",
+      "reference": {
+        "name": "GET",
+        "specifier": "/api/profile"
+      },
+      "usages": [
+        {
+          "details": {
+            "client": "swr"
+          },
+          "location": {
+            "line": 5,
+            "path": "src/hooks.ts"
+          },
+          "snippet": "useSWR('/api/profile', fetcher)"
+        }
+      ]
+    },
+    {
+      "confidence": "high",
+      "dialect": "js-clients",
+      "evidence": "http-call",
+      "kind": "http-endpoint",
+      "packagePath": ".",
+      "producedBy": "http-client@1.10.0",
+      "reference": {
+        "name": "GET",
+        "specifier": "/api/stats"
+      },
+      "usages": [
+        {
+          "details": {
+            "client": "fetch"
+          },
+          "location": {
+            "line": 15,
+            "path": "src/hooks.ts"
+          },
+          "snippet": "fetch('/api/stats')"
+        }
+      ]
+    }
+  ],
+  "exposes": []
+}

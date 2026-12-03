@@ -1,0 +1,109 @@
+{
+  "exposes": [
+    {
+      "kind": "http-endpoint",
+      "name": "GET /health",
+      "location": {
+        "path": "app.py",
+        "line": 30
+      },
+      "signature": {
+        "method": "GET",
+        "path": "/health",
+        "params": [],
+        "statuses": [
+          200
+        ]
+      },
+      "confidence": "high",
+      "dialect": "flask",
+      "contractId": "conformance:http-endpoint:GET /health",
+      "signatureHash": "sha256:8596e70675074c5d8a93de06b04ecae757fefde2cf30ef969be5d4e9bab56fad",
+      "packagePath": ".",
+      "producedBy": "http-python@1.8.0"
+    },
+    {
+      "kind": "http-endpoint",
+      "name": "GET /orders",
+      "location": {
+        "path": "app.py",
+        "line": 20
+      },
+      "signature": {
+        "method": "GET",
+        "path": "/orders",
+        "params": [],
+        "statuses": [
+          200
+        ],
+        "responseFields": [
+          "[].id",
+          "[].total"
+        ]
+      },
+      "confidence": "high",
+      "dialect": "flask",
+      "contractId": "conformance:http-endpoint:GET /orders",
+      "signatureHash": "sha256:1feb5ae8e136140f4a2a69d067cf8af62a1f309f2e5dee2204b5dc30fec5162b",
+      "packagePath": ".",
+      "producedBy": "http-python@1.8.0"
+    },
+    {
+      "kind": "http-endpoint",
+      "name": "GET /orders/{order_id}",
+      "location": {
+        "path": "app.py",
+        "line": 12
+      },
+      "signature": {
+        "method": "GET",
+        "path": "/orders/{order_id}",
+        "params": [
+          "order_id"
+        ],
+        "statuses": [
+          200,
+          404
+        ],
+        "responseFields": [
+          "id",
+          "owner",
+          "owner.name"
+        ]
+      },
+      "confidence": "high",
+      "dialect": "flask",
+      "contractId": "conformance:http-endpoint:GET /orders/{order_id}",
+      "signatureHash": "sha256:76bd4a31c9033eb700376fca275ef23ac49b1bc8b557f2217bd5220e05520339",
+      "packagePath": ".",
+      "producedBy": "http-python@1.8.0"
+    },
+    {
+      "kind": "http-endpoint",
+      "name": "POST /orders",
+      "location": {
+        "path": "app.py",
+        "line": 25
+      },
+      "signature": {
+        "method": "POST",
+        "path": "/orders",
+        "params": [],
+        "statuses": [
+          201
+        ],
+        "responseFields": [
+          "id",
+          "status"
+        ]
+      },
+      "confidence": "high",
+      "dialect": "flask",
+      "contractId": "conformance:http-endpoint:POST /orders",
+      "signatureHash": "sha256:66e86a6b6ee1a1f66d1ac0e4c9fa2f29f13cc34e6ef2775c5bd3a60f585797b5",
+      "packagePath": ".",
+      "producedBy": "http-python@1.8.0"
+    }
+  ],
+  "consumes": []
+}

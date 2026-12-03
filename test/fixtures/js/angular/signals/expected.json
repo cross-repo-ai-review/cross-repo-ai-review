@@ -1,0 +1,65 @@
+{
+  "consumes": [],
+  "exposes": [
+    {
+      "confidence": "high",
+      "contractId": "conformance:component:ButtonComponent",
+      "dialect": "signals",
+      "exposedVia": "package:@acme/ng-signals",
+      "kind": "component",
+      "location": {
+        "line": 3,
+        "path": "src/button.component.ts"
+      },
+      "name": "ButtonComponent",
+      "packagePath": ".",
+      "producedBy": "angular@1.1.0",
+      "signature": {
+        "emits": [
+          {
+            "name": "dismissed"
+          },
+          {
+            "name": "pressed",
+            "payload": "MouseEvent"
+          },
+          {
+            "name": "valueChange",
+            "payload": "number"
+          }
+        ],
+        "props": [
+          {
+            "name": "label",
+            "required": true,
+            "type": "string"
+          },
+          {
+            "default": "'sm'",
+            "name": "size",
+            "required": false,
+            "type": "'sm' | 'lg'"
+          },
+          {
+            "default": "0",
+            "name": "value",
+            "required": false,
+            "type": "number"
+          },
+          {
+            "default": "'primary'",
+            "name": "variant",
+            "required": false
+          }
+        ],
+        "selector": "acme-button",
+        "slots": [
+          {
+            "name": "default"
+          }
+        ]
+      },
+      "signatureHash": "sha256:53e8d8d7d4e8b6d373d217b7c5cd05ed0b02c75a978b8d6fd1ae035349c69507"
+    }
+  ]
+}

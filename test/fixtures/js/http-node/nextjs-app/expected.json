@@ -1,0 +1,104 @@
+{
+  "consumes": [],
+  "exposes": [
+    {
+      "confidence": "high",
+      "contractId": "conformance:http-endpoint:DELETE /api/users/{userId}",
+      "dialect": "nextjs-app",
+      "kind": "http-endpoint",
+      "location": {
+        "line": 9,
+        "path": "app/api/users/[userId]/route.ts"
+      },
+      "name": "DELETE /api/users/{userId}",
+      "packagePath": ".",
+      "producedBy": "http-node@1.14.0",
+      "signature": {
+        "method": "DELETE",
+        "params": [
+          "userId"
+        ],
+        "path": "/api/users/{userId}"
+      },
+      "signatureHash": "sha256:b105fab634811a1cdaf8686512a6e696fc365a65711404278f1093425a9cde50"
+    },
+    {
+      "confidence": "high",
+      "contractId": "conformance:http-endpoint:GET /api/users",
+      "dialect": "nextjs-app",
+      "kind": "http-endpoint",
+      "location": {
+        "line": 3,
+        "path": "app/api/users/route.ts"
+      },
+      "name": "GET /api/users",
+      "packagePath": ".",
+      "producedBy": "http-node@1.14.0",
+      "signature": {
+        "method": "GET",
+        "params": [],
+        "path": "/api/users"
+      },
+      "signatureHash": "sha256:95637dd9c10ca4eb81cdcfec974a1a50e3ab7ef3ee7be1c74453205cbc650034"
+    },
+    {
+      "confidence": "high",
+      "contractId": "conformance:http-endpoint:GET /api/users/{userId}",
+      "dialect": "nextjs-app",
+      "kind": "http-endpoint",
+      "location": {
+        "line": 3,
+        "path": "app/api/users/[userId]/route.ts"
+      },
+      "name": "GET /api/users/{userId}",
+      "packagePath": ".",
+      "producedBy": "http-node@1.14.0",
+      "signature": {
+        "method": "GET",
+        "params": [
+          "userId"
+        ],
+        "path": "/api/users/{userId}"
+      },
+      "signatureHash": "sha256:b4ac40657a8a800fb626d2e2650a856be86bc680763d7ddb967637749fef6ff9"
+    },
+    {
+      "confidence": "high",
+      "contractId": "conformance:http-endpoint:GET /cart",
+      "dialect": "nextjs-app",
+      "kind": "http-endpoint",
+      "location": {
+        "line": 1,
+        "path": "app/(shop)/cart/route.ts"
+      },
+      "name": "GET /cart",
+      "packagePath": ".",
+      "producedBy": "http-node@1.14.0",
+      "signature": {
+        "method": "GET",
+        "params": [],
+        "path": "/cart"
+      },
+      "signatureHash": "sha256:caea0097d0a2e44bb5a5f9e1eb5d9343d2c7605f0df4f3eb07383e13a14b2357"
+    },
+    {
+      "confidence": "high",
+      "contractId": "conformance:http-endpoint:POST /api/users",
+      "dialect": "nextjs-app",
+      "kind": "http-endpoint",
+      "location": {
+        "line": 7,
+        "path": "app/api/users/route.ts"
+      },
+      "name": "POST /api/users",
+      "packagePath": ".",
+      "producedBy": "http-node@1.14.0",
+      "signature": {
+        "method": "POST",
+        "params": [],
+        "path": "/api/users"
+      },
+      "signatureHash": "sha256:366ca8c6d987b425fb0c05a0ace6fd29935903ef0ae0e799a9cae902c5dfa347"
+    }
+  ]
+}

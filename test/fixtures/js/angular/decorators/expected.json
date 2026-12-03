@@ -1,0 +1,64 @@
+{
+  "consumes": [],
+  "exposes": [
+    {
+      "confidence": "high",
+      "contractId": "conformance:component:TabsComponent",
+      "dialect": "decorators",
+      "exposedVia": "package:@acme/legacy-ng",
+      "kind": "component",
+      "location": {
+        "line": 3,
+        "path": "src/tabs.component.ts"
+      },
+      "name": "TabsComponent",
+      "packagePath": ".",
+      "producedBy": "angular@1.1.0",
+      "signature": {
+        "emits": [
+          {
+            "name": "changed",
+            "payload": "string"
+          },
+          {
+            "name": "closed"
+          }
+        ],
+        "props": [
+          {
+            "name": "active",
+            "required": false,
+            "type": "string"
+          },
+          {
+            "default": "'top'",
+            "name": "dir",
+            "required": false,
+            "type": "'top' | 'bottom'"
+          },
+          {
+            "default": "''",
+            "name": "id",
+            "required": true,
+            "type": "string"
+          },
+          {
+            "name": "label",
+            "required": false,
+            "type": "string"
+          }
+        ],
+        "selector": "acme-tabs",
+        "slots": [
+          {
+            "name": "default"
+          },
+          {
+            "name": "tab"
+          }
+        ]
+      },
+      "signatureHash": "sha256:09197d2ceb89bdead1884f2220b1934ed8502473809aa4f4171d6caf8a025402"
+    }
+  ]
+}

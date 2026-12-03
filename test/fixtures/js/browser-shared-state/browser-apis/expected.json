@@ -1,0 +1,448 @@
+{
+  "exposes": [
+    {
+      "kind": "browser-state",
+      "name": "channel:orders",
+      "location": {
+        "path": "src/shell.ts",
+        "line": 16
+      },
+      "signature": {
+        "family": "channel",
+        "fields": [
+          "orderId",
+          "status"
+        ]
+      },
+      "exposedVia": "browser:channel",
+      "confidence": "high",
+      "dialect": "browser-apis",
+      "contractId": "conformance:browser-state:channel%3Aorders",
+      "signatureHash": "sha256:e26b4dca17fabbbd8f101f8357d5b411f2dbf886e4620aa852611376223ddde3",
+      "packagePath": ".",
+      "producedBy": "browser-shared-state@1.1.0"
+    },
+    {
+      "kind": "browser-state",
+      "name": "event:cart:updated",
+      "location": {
+        "path": "src/shell.ts",
+        "line": 12
+      },
+      "signature": {
+        "family": "event",
+        "fields": [
+          "count",
+          "total"
+        ]
+      },
+      "exposedVia": "browser:event",
+      "confidence": "high",
+      "dialect": "browser-apis",
+      "contractId": "conformance:browser-state:event%3Acart%3Aupdated",
+      "signatureHash": "sha256:74c1b70b6a0876c88b69b962af2b993d4ef4099aec5e1c8e4c778cc6fa0c2bb9",
+      "packagePath": ".",
+      "producedBy": "browser-shared-state@1.1.0"
+    },
+    {
+      "kind": "browser-state",
+      "name": "event:shell:ready",
+      "location": {
+        "path": "src/shell.ts",
+        "line": 13
+      },
+      "signature": {
+        "family": "event"
+      },
+      "exposedVia": "browser:event",
+      "confidence": "high",
+      "dialect": "browser-apis",
+      "contractId": "conformance:browser-state:event%3Ashell%3Aready",
+      "signatureHash": "sha256:40198e03c9c6206a2eb039c4cde6117826eb06fe13b8fc946eed48cc026d2964",
+      "packagePath": ".",
+      "producedBy": "browser-shared-state@1.1.0"
+    },
+    {
+      "kind": "browser-state",
+      "name": "localStorage:cart.v2",
+      "location": {
+        "path": "src/shell.ts",
+        "line": 8
+      },
+      "signature": {
+        "family": "localStorage",
+        "fields": [
+          "items",
+          "total"
+        ]
+      },
+      "exposedVia": "browser:localStorage",
+      "confidence": "high",
+      "dialect": "browser-apis",
+      "contractId": "conformance:browser-state:localStorage%3Acart.v2",
+      "signatureHash": "sha256:1c9e44feabbe89fb30eaf0815681a3874838ccfc6f9ca936f6c90cc0a997e437",
+      "packagePath": ".",
+      "producedBy": "browser-shared-state@1.1.0"
+    },
+    {
+      "kind": "browser-state",
+      "name": "localStorage:lastVisit",
+      "location": {
+        "path": "src/shell.ts",
+        "line": 10
+      },
+      "signature": {
+        "family": "localStorage"
+      },
+      "exposedVia": "browser:localStorage",
+      "confidence": "high",
+      "dialect": "browser-apis",
+      "contractId": "conformance:browser-state:localStorage%3AlastVisit",
+      "signatureHash": "sha256:b3ad44d929d4125be83fe379fc9cc2e80c8dc39d0ce4802883f7936d5272ce32",
+      "packagePath": ".",
+      "producedBy": "browser-shared-state@1.1.0"
+    },
+    {
+      "kind": "browser-state",
+      "name": "message:resize",
+      "location": {
+        "path": "src/shell.ts",
+        "line": 17
+      },
+      "signature": {
+        "family": "message",
+        "fields": [
+          "height",
+          "width"
+        ]
+      },
+      "exposedVia": "browser:message",
+      "confidence": "high",
+      "dialect": "browser-apis",
+      "contractId": "conformance:browser-state:message%3Aresize",
+      "signatureHash": "sha256:052d06c363d74c8e5b3bd189f74e2c4b100568666f00be7617c041f894ab5d40",
+      "packagePath": ".",
+      "producedBy": "browser-shared-state@1.1.0"
+    },
+    {
+      "kind": "browser-state",
+      "name": "sessionStorage:auth.token",
+      "location": {
+        "path": "src/shell.ts",
+        "line": 9
+      },
+      "signature": {
+        "family": "sessionStorage"
+      },
+      "exposedVia": "browser:sessionStorage",
+      "confidence": "high",
+      "dialect": "browser-apis",
+      "contractId": "conformance:browser-state:sessionStorage%3Aauth.token",
+      "signatureHash": "sha256:b0909c51c9b9987a986d46e2f415c5a77ad5ea4defdc525ee0ae307c2336e44c",
+      "packagePath": ".",
+      "producedBy": "browser-shared-state@1.1.0"
+    },
+    {
+      "kind": "browser-state",
+      "name": "window:__SHELL__",
+      "location": {
+        "path": "src/shell.ts",
+        "line": 5
+      },
+      "signature": {
+        "family": "window",
+        "fields": [
+          "version"
+        ]
+      },
+      "exposedVia": "browser:window",
+      "confidence": "high",
+      "dialect": "browser-apis",
+      "contractId": "conformance:browser-state:window%3A__SHELL__",
+      "signatureHash": "sha256:590b2fd99d8be27e9517c4d9693520a3b8ee564a565d57d6526053dfc44d5c45",
+      "packagePath": ".",
+      "producedBy": "browser-shared-state@1.1.0"
+    },
+    {
+      "kind": "browser-state",
+      "name": "window:appConfig",
+      "location": {
+        "path": "src/shell.ts",
+        "line": 4
+      },
+      "signature": {
+        "family": "window",
+        "fields": [
+          "apiUrl",
+          "features",
+          "theme"
+        ]
+      },
+      "exposedVia": "browser:window",
+      "confidence": "high",
+      "dialect": "browser-apis",
+      "contractId": "conformance:browser-state:window%3AappConfig",
+      "signatureHash": "sha256:a2a372a5ae2897e0e73073911c528f43058f218c99fc3b5828ac843b57c95b36",
+      "packagePath": ".",
+      "producedBy": "browser-shared-state@1.1.0"
+    }
+  ],
+  "consumes": [
+    {
+      "kind": "browser-state",
+      "reference": {
+        "specifier": "channel",
+        "name": "orders"
+      },
+      "usages": [
+        {
+          "location": {
+            "path": "src/remote.ts",
+            "line": 29
+          },
+          "snippet": "orders.onmessage = () => {}"
+        }
+      ],
+      "confidence": "high",
+      "evidence": "browser-state-use",
+      "dialect": "browser-apis",
+      "packagePath": ".",
+      "producedBy": "browser-shared-state@1.1.0"
+    },
+    {
+      "kind": "browser-state",
+      "reference": {
+        "specifier": "event",
+        "name": "cart:updated"
+      },
+      "usages": [
+        {
+          "location": {
+            "path": "src/remote.ts",
+            "line": 13
+          },
+          "snippet": "window.addEventListener('cart:updated', (e: CustomEvent) => {",
+          "details": {
+            "fieldsRead": [
+              "count",
+              "total"
+            ]
+          }
+        }
+      ],
+      "confidence": "high",
+      "evidence": "browser-state-use",
+      "dialect": "browser-apis",
+      "packagePath": ".",
+      "producedBy": "browser-shared-state@1.1.0"
+    },
+    {
+      "kind": "browser-state",
+      "reference": {
+        "specifier": "event",
+        "name": "shell:ready"
+      },
+      "usages": [
+        {
+          "location": {
+            "path": "src/remote.ts",
+            "line": 17
+          },
+          "snippet": "window.addEventListener('shell:ready', onReady)"
+        }
+      ],
+      "confidence": "high",
+      "evidence": "browser-state-use",
+      "dialect": "browser-apis",
+      "packagePath": ".",
+      "producedBy": "browser-shared-state@1.1.0"
+    },
+    {
+      "kind": "browser-state",
+      "reference": {
+        "specifier": "localStorage",
+        "name": "cart.v2"
+      },
+      "usages": [
+        {
+          "location": {
+            "path": "src/remote.ts",
+            "line": 7
+          },
+          "snippet": "window.localStorage.getItem('cart.v2')"
+        },
+        {
+          "location": {
+            "path": "src/remote.ts",
+            "line": 9
+          },
+          "snippet": "localStorage.getItem('cart.v2')"
+        },
+        {
+          "location": {
+            "path": "src/remote.ts",
+            "line": 20
+          },
+          "snippet": "e.key === 'cart.v2'"
+        }
+      ],
+      "confidence": "high",
+      "evidence": "browser-state-use",
+      "dialect": "browser-apis",
+      "packagePath": ".",
+      "producedBy": "browser-shared-state@1.1.0"
+    },
+    {
+      "kind": "browser-state",
+      "reference": {
+        "specifier": "localStorage",
+        "name": "lastVisit"
+      },
+      "usages": [
+        {
+          "location": {
+            "path": "src/remote.ts",
+            "line": 10
+          },
+          "snippet": "localStorage.removeItem('lastVisit')"
+        }
+      ],
+      "confidence": "high",
+      "evidence": "browser-state-use",
+      "dialect": "browser-apis",
+      "packagePath": ".",
+      "producedBy": "browser-shared-state@1.1.0"
+    },
+    {
+      "kind": "browser-state",
+      "reference": {
+        "specifier": "message",
+        "name": "close"
+      },
+      "usages": [
+        {
+          "location": {
+            "path": "src/remote.ts",
+            "line": 25
+          },
+          "snippet": "case 'close':"
+        }
+      ],
+      "confidence": "high",
+      "evidence": "browser-state-use",
+      "dialect": "browser-apis",
+      "packagePath": ".",
+      "producedBy": "browser-shared-state@1.1.0"
+    },
+    {
+      "kind": "browser-state",
+      "reference": {
+        "specifier": "message",
+        "name": "resize"
+      },
+      "usages": [
+        {
+          "location": {
+            "path": "src/remote.ts",
+            "line": 23
+          },
+          "snippet": "e.data.type === 'resize'"
+        }
+      ],
+      "confidence": "high",
+      "evidence": "browser-state-use",
+      "dialect": "browser-apis",
+      "packagePath": ".",
+      "producedBy": "browser-shared-state@1.1.0"
+    },
+    {
+      "kind": "browser-state",
+      "reference": {
+        "specifier": "sessionStorage",
+        "name": "auth.token"
+      },
+      "usages": [
+        {
+          "location": {
+            "path": "src/remote.ts",
+            "line": 11
+          },
+          "snippet": "sessionStorage.getItem('auth.token')"
+        }
+      ],
+      "confidence": "high",
+      "evidence": "browser-state-use",
+      "dialect": "browser-apis",
+      "packagePath": ".",
+      "producedBy": "browser-shared-state@1.1.0"
+    },
+    {
+      "kind": "browser-state",
+      "reference": {
+        "specifier": "window",
+        "name": "appConfig"
+      },
+      "usages": [
+        {
+          "location": {
+            "path": "src/remote.ts",
+            "line": 4
+          },
+          "snippet": "window.appConfig",
+          "details": {
+            "fieldsRead": [
+              "theme"
+            ]
+          }
+        },
+        {
+          "location": {
+            "path": "src/remote.ts",
+            "line": 5
+          },
+          "snippet": "window.appConfig",
+          "details": {
+            "fieldsRead": [
+              "features",
+              "features.beta",
+              "features.beta.enabled"
+            ]
+          }
+        },
+        {
+          "location": {
+            "path": "src/remote.ts",
+            "line": 6
+          },
+          "snippet": "window.appConfig"
+        }
+      ],
+      "confidence": "high",
+      "evidence": "browser-state-use",
+      "dialect": "browser-apis",
+      "packagePath": ".",
+      "producedBy": "browser-shared-state@1.1.0"
+    },
+    {
+      "kind": "browser-state",
+      "reference": {
+        "specifier": "window",
+        "name": "unknownGlobal"
+      },
+      "usages": [
+        {
+          "location": {
+            "path": "src/remote.ts",
+            "line": 7
+          },
+          "snippet": "window.unknownGlobal"
+        }
+      ],
+      "confidence": "high",
+      "evidence": "browser-state-use",
+      "dialect": "browser-apis",
+      "packagePath": ".",
+      "producedBy": "browser-shared-state@1.1.0"
+    }
+  ]
+}

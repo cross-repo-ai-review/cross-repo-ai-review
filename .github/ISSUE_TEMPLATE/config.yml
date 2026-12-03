@@ -1,0 +1,11 @@
+blank_issues_enabled: false
+contact_links:
+  - name: Report a security vulnerability (private)
+    url: https://github.com/cross-repo-ai-review/cross-repo-ai-review/security/advisories/new
+    about: Do not open a public issue for a vulnerability. This form is visible only to the maintainers.
+  - name: Ask a question or share an idea
+    url: https://github.com/cross-repo-ai-review/cross-repo-ai-review/discussions
+    about: For help with setup, how things work, and open-ended ideas.
+  - name: Report a Code of Conduct concern (private)
+    url: https://github.com/cross-repo-ai-review/cross-repo-ai-review/security/advisories/new
+    about: Use the same private form and start the title with "Conduct report". See CODE_OF_CONDUCT.md.

@@ -1,0 +1,125 @@
+{
+  "consumes": [],
+  "exposes": [
+    {
+      "confidence": "high",
+      "contractId": "conformance:http-endpoint:DELETE /api/v1/products/{productId}",
+      "dialect": "nestjs",
+      "kind": "http-endpoint",
+      "location": {
+        "line": 26,
+        "path": "src/products.controller.ts"
+      },
+      "name": "DELETE /api/v1/products/{productId}",
+      "packagePath": ".",
+      "producedBy": "http-node@1.14.0",
+      "signature": {
+        "method": "DELETE",
+        "params": [
+          "productId"
+        ],
+        "path": "/api/v1/products/{productId}"
+      },
+      "signatureHash": "sha256:be5809a5189594031f4f2e9c38ff7b3626a08d4e75ad822c64c5384975a32080"
+    },
+    {
+      "confidence": "high",
+      "contractId": "conformance:http-endpoint:GET /api/health",
+      "dialect": "nestjs",
+      "kind": "http-endpoint",
+      "location": {
+        "line": 5,
+        "path": "src/health.controller.ts"
+      },
+      "name": "GET /api/health",
+      "packagePath": ".",
+      "producedBy": "http-node@1.14.0",
+      "signature": {
+        "method": "GET",
+        "params": [],
+        "path": "/api/health"
+      },
+      "signatureHash": "sha256:485520d9eeb69f3971ae376964d568cd7716a1f44acbab2c84c51f16261606c8"
+    },
+    {
+      "confidence": "high",
+      "contractId": "conformance:http-endpoint:GET /api/v1/products",
+      "dialect": "nestjs",
+      "kind": "http-endpoint",
+      "location": {
+        "line": 5,
+        "path": "src/products.controller.ts"
+      },
+      "name": "GET /api/v1/products",
+      "packagePath": ".",
+      "producedBy": "http-node@1.14.0",
+      "signature": {
+        "method": "GET",
+        "params": [],
+        "path": "/api/v1/products"
+      },
+      "signatureHash": "sha256:7860751822a23f57055f8ef5da24990771f10aecec5119096e49355110661b9e"
+    },
+    {
+      "confidence": "high",
+      "contractId": "conformance:http-endpoint:GET /api/v1/products/{productId}",
+      "dialect": "nestjs",
+      "kind": "http-endpoint",
+      "location": {
+        "line": 10,
+        "path": "src/products.controller.ts"
+      },
+      "name": "GET /api/v1/products/{productId}",
+      "packagePath": ".",
+      "producedBy": "http-node@1.14.0",
+      "signature": {
+        "method": "GET",
+        "params": [
+          "productId"
+        ],
+        "path": "/api/v1/products/{productId}"
+      },
+      "signatureHash": "sha256:b8e298496349436f277bf9df4472eb1882cb3220aff4c3ae710f28819fe9370e"
+    },
+    {
+      "confidence": "high",
+      "contractId": "conformance:http-endpoint:POST /api/v1/products",
+      "dialect": "nestjs",
+      "kind": "http-endpoint",
+      "location": {
+        "line": 15,
+        "path": "src/products.controller.ts"
+      },
+      "name": "POST /api/v1/products",
+      "packagePath": ".",
+      "producedBy": "http-node@1.14.0",
+      "signature": {
+        "method": "POST",
+        "params": [],
+        "path": "/api/v1/products"
+      },
+      "signatureHash": "sha256:e8f51eac03897557f3742ac3d2cf01dc05c14f55887a98138108f862485cd635"
+    },
+    {
+      "confidence": "high",
+      "contractId": "conformance:http-endpoint:PUT /api/v2/products/{productId}",
+      "dialect": "nestjs",
+      "kind": "http-endpoint",
+      "location": {
+        "line": 20,
+        "path": "src/products.controller.ts"
+      },
+      "name": "PUT /api/v2/products/{productId}",
+      "packagePath": ".",
+      "producedBy": "http-node@1.14.0",
+      "signature": {
+        "method": "PUT",
+        "params": [
+          "productId"
+        ],
+        "path": "/api/v2/products/{productId}"
+      },
+      "signatureHash": "sha256:9915f7b0fb2b64d537f3616afa67116ae4e4da27534addbd06407c3b71f8fb40"
+    }
+  ]
+}

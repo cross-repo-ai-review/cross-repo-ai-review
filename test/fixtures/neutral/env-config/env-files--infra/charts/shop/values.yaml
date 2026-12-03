@@ -1,0 +1,17 @@
+replicaCount: 2
+image:
+  tag: v1
+env:
+  CATALOG_URL: http://catalog:3000
+  LOG_LEVEL: info
+api:
+  env:
+    PORT: 8080
+  extraEnvVars:
+    - name: ORDERS_URL
+      value: http://orders:4000
+    - name: API_TOKEN
+      valueFrom:
+        secretKeyRef:
+          name: s
+          key: t

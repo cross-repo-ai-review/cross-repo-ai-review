@@ -1,0 +1,85 @@
+{
+  "consumes": [],
+  "exposes": [
+    {
+      "confidence": "high",
+      "contractId": "conformance:http-endpoint:DELETE /api/items/{itemId}",
+      "dialect": "sveltekit",
+      "kind": "http-endpoint",
+      "location": {
+        "line": 5,
+        "path": "src/routes/api/items/[itemId]/+server.ts"
+      },
+      "name": "DELETE /api/items/{itemId}",
+      "packagePath": ".",
+      "producedBy": "http-node@1.14.0",
+      "signature": {
+        "method": "DELETE",
+        "params": [
+          "itemId"
+        ],
+        "path": "/api/items/{itemId}"
+      },
+      "signatureHash": "sha256:c64ca779c07a6258bd888252927ee3a0c9a1cbb724158447c1a63b9d2e5ffd40"
+    },
+    {
+      "confidence": "high",
+      "contractId": "conformance:http-endpoint:GET /api/items",
+      "dialect": "sveltekit",
+      "kind": "http-endpoint",
+      "location": {
+        "line": 2,
+        "path": "src/routes/api/items/+server.ts"
+      },
+      "name": "GET /api/items",
+      "packagePath": ".",
+      "producedBy": "http-node@1.14.0",
+      "signature": {
+        "method": "GET",
+        "params": [],
+        "path": "/api/items"
+      },
+      "signatureHash": "sha256:6abdd0f9205e7dc98ae467f7836673279bea6e0600021358ec48ce5268126b49"
+    },
+    {
+      "confidence": "high",
+      "contractId": "conformance:http-endpoint:GET /api/items/{itemId}",
+      "dialect": "sveltekit",
+      "kind": "http-endpoint",
+      "location": {
+        "line": 2,
+        "path": "src/routes/api/items/[itemId]/+server.ts"
+      },
+      "name": "GET /api/items/{itemId}",
+      "packagePath": ".",
+      "producedBy": "http-node@1.14.0",
+      "signature": {
+        "method": "GET",
+        "params": [
+          "itemId"
+        ],
+        "path": "/api/items/{itemId}"
+      },
+      "signatureHash": "sha256:d069d30cf7f8fcd3aa85753427c9ead7fd837a4924aa19659122c92788e18b57"
+    },
+    {
+      "confidence": "high",
+      "contractId": "conformance:http-endpoint:POST /api/items",
+      "dialect": "sveltekit",
+      "kind": "http-endpoint",
+      "location": {
+        "line": 3,
+        "path": "src/routes/api/items/+server.ts"
+      },
+      "name": "POST /api/items",
+      "packagePath": ".",
+      "producedBy": "http-node@1.14.0",
+      "signature": {
+        "method": "POST",
+        "params": [],
+        "path": "/api/items"
+      },
+      "signatureHash": "sha256:49396ffe7789f4d606a8f6462ea973303a6b8f0143c750418eba49dfb17d440b"
+    }
+  ]
+}

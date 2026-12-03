@@ -1,0 +1,273 @@
+{
+  "consumes": [],
+  "exposes": [
+    {
+      "confidence": "high",
+      "contractId": "conformance:type:CreateUserInput",
+      "dialect": "strawberry",
+      "exposedVia": "graphql",
+      "kind": "type",
+      "location": {
+        "line": 42,
+        "path": "app/schema.py"
+      },
+      "name": "CreateUserInput",
+      "packagePath": ".",
+      "producedBy": "graphql@1.0.0",
+      "signature": {
+        "fields": [
+          {
+            "list": false,
+            "name": "displayName",
+            "required": false,
+            "type": "String"
+          },
+          {
+            "list": false,
+            "name": "email",
+            "required": true,
+            "type": "String"
+          },
+          {
+            "list": false,
+            "name": "role",
+            "required": false,
+            "type": "Role"
+          }
+        ],
+        "kind": "input"
+      },
+      "signatureHash": "sha256:325c5ca71f7a534fb428d31845fee68f269aff87041ca02b1145d8f12099b78d"
+    },
+    {
+      "confidence": "high",
+      "contractId": "conformance:type:Member",
+      "dialect": "strawberry",
+      "exposedVia": "graphql",
+      "kind": "type",
+      "location": {
+        "line": 26,
+        "path": "app/schema.py"
+      },
+      "name": "Member",
+      "packagePath": ".",
+      "producedBy": "graphql@1.0.0",
+      "signature": {
+        "fields": [
+          {
+            "name": "displayName",
+            "type": "String"
+          },
+          {
+            "name": "email",
+            "type": "String!"
+          },
+          {
+            "name": "id",
+            "type": "ID!"
+          },
+          {
+            "args": [
+              {
+                "name": "first",
+                "required": false,
+                "type": "Int!"
+              }
+            ],
+            "name": "posts",
+            "type": "[Post!]!"
+          },
+          {
+            "name": "role",
+            "type": "Role!"
+          },
+          {
+            "name": "tags",
+            "type": "[String]!"
+          }
+        ],
+        "implements": [
+          "Node"
+        ],
+        "kind": "object"
+      },
+      "signatureHash": "sha256:7c1485b99c733f8e5376537dc2c287f54f3b1af30dac32692c21aefddf80fc66"
+    },
+    {
+      "confidence": "high",
+      "contractId": "conformance:type:Mutation",
+      "dialect": "strawberry",
+      "exposedVia": "graphql",
+      "kind": "type",
+      "location": {
+        "line": 60,
+        "path": "app/schema.py"
+      },
+      "name": "Mutation",
+      "packagePath": ".",
+      "producedBy": "graphql@1.0.0",
+      "signature": {
+        "fields": [
+          {
+            "args": [
+              {
+                "name": "input",
+                "required": true,
+                "type": "CreateUserInput!"
+              }
+            ],
+            "name": "createUser",
+            "type": "Member!"
+          }
+        ],
+        "kind": "object"
+      },
+      "signatureHash": "sha256:5a39afff9cb8d2de2cd4b6e7a6b03c6e0c152f89345ac884d8731ec3a79f3845"
+    },
+    {
+      "confidence": "high",
+      "contractId": "conformance:type:Node",
+      "dialect": "strawberry",
+      "exposedVia": "graphql",
+      "kind": "type",
+      "location": {
+        "line": 15,
+        "path": "app/schema.py"
+      },
+      "name": "Node",
+      "packagePath": ".",
+      "producedBy": "graphql@1.0.0",
+      "signature": {
+        "fields": [
+          {
+            "name": "id",
+            "type": "ID!"
+          }
+        ],
+        "kind": "interface"
+      },
+      "signatureHash": "sha256:81fcfc6a3b0806d5e04789657650b5ca4098c86fed25aeadb80256cd7f77dc19"
+    },
+    {
+      "confidence": "high",
+      "contractId": "conformance:type:Post",
+      "dialect": "strawberry",
+      "exposedVia": "graphql",
+      "kind": "type",
+      "location": {
+        "line": 20,
+        "path": "app/schema.py"
+      },
+      "name": "Post",
+      "packagePath": ".",
+      "producedBy": "graphql@1.0.0",
+      "signature": {
+        "fields": [
+          {
+            "name": "body",
+            "type": "String"
+          },
+          {
+            "name": "id",
+            "type": "ID!"
+          },
+          {
+            "name": "title",
+            "type": "String!"
+          }
+        ],
+        "implements": [
+          "Node"
+        ],
+        "kind": "object"
+      },
+      "signatureHash": "sha256:881e22c74e18ee9d6484334c1f030ceb87a62b399778ae393e8986d14c3550c1"
+    },
+    {
+      "confidence": "high",
+      "contractId": "conformance:type:Query",
+      "dialect": "strawberry",
+      "exposedVia": "graphql",
+      "kind": "type",
+      "location": {
+        "line": 49,
+        "path": "app/schema.py"
+      },
+      "name": "Query",
+      "packagePath": ".",
+      "producedBy": "graphql@1.0.0",
+      "signature": {
+        "fields": [
+          {
+            "args": [
+              {
+                "name": "phrase",
+                "required": true,
+                "type": "String!"
+              }
+            ],
+            "name": "search",
+            "type": "[SearchResult!]!"
+          },
+          {
+            "args": [
+              {
+                "name": "id",
+                "required": true,
+                "type": "ID!"
+              }
+            ],
+            "name": "user",
+            "type": "Member"
+          }
+        ],
+        "kind": "object"
+      },
+      "signatureHash": "sha256:1fa65059b59c492c731ea1da6ac92efb4cb165a5971649aa0ca3a421e7807ec2"
+    },
+    {
+      "confidence": "high",
+      "contractId": "conformance:type:Role",
+      "dialect": "strawberry",
+      "exposedVia": "graphql",
+      "kind": "type",
+      "location": {
+        "line": 9,
+        "path": "app/schema.py"
+      },
+      "name": "Role",
+      "packagePath": ".",
+      "producedBy": "graphql@1.0.0",
+      "signature": {
+        "kind": "enum",
+        "values": [
+          "ADMIN",
+          "MEMBER"
+        ]
+      },
+      "signatureHash": "sha256:91e59f7847d28a65c63830082c5aa0c3c6b40246e962161dba1602d9495ad91b"
+    },
+    {
+      "confidence": "high",
+      "contractId": "conformance:type:SearchResult",
+      "dialect": "strawberry",
+      "exposedVia": "graphql",
+      "kind": "type",
+      "location": {
+        "line": 38,
+        "path": "app/schema.py"
+      },
+      "name": "SearchResult",
+      "packagePath": ".",
+      "producedBy": "graphql@1.0.0",
+      "signature": {
+        "kind": "union",
+        "members": [
+          "Member",
+          "Post"
+        ]
+      },
+      "signatureHash": "sha256:29b8c76558b646f5c8d74429e0141cbae5b64959433800be52361c03896001f8"
+    }
+  ]
+}

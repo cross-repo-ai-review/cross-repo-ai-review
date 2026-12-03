@@ -1,0 +1,61 @@
+name: Security
+
+# Known-vulnerability scans of the dependencies and of the container image. They run on a schedule
+# too, because a new advisory can appear for code that did not change. They are kept out of ci.yml so
+# that a fresh advisory in a package we do not touch cannot block an unrelated pull request.
+# Code scanning (CodeQL) is not here yet: on a private repository it needs GitHub Advanced Security.
+# Add it when the repository moves to its organisation or becomes public.
+on:
+  push:
+    branches: [main]
+  pull_request:
+    paths:
+      - package.json
+      - pnpm-lock.yaml
+      - pnpm-workspace.yaml
+      - Dockerfile
+      - .github/workflows/security.yml
+  schedule:
+    # Not on the hour: GitHub drops scheduled runs at the busiest minutes.
+    - cron: '41 5 * * 1'
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: security-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  dependencies:
+    name: Dependency audit
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7
+      - uses: pnpm/action-setup@73e46992e05b19abd31f2f3c20e0e7370d762115 # v6
+      - uses: actions/setup-node@949feb2413d6458794dcd2491c4babbbce0c15c1 # v7
+        with:
+          node-version-file: .nvmrc
+          cache: pnpm
+      - run: pnpm install --frozen-lockfile --ignore-scripts
+      # Production dependencies only: they are what ships. Development tools are reviewed through
+      # Dependabot.
+      - run: pnpm audit --prod --audit-level high
+
+  image:
+    name: Container image scan
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7
+      - run: docker build --tag cross-repo-ai-review:scan .
+      - uses: aquasecurity/trivy-action@ed142fd0673e97e23eac54620cfb913e5ce36c25 # v0.36.0
+        with:
+          image-ref: cross-repo-ai-review:scan
+          severity: HIGH,CRITICAL
+          # A vulnerability with no fix yet cannot be acted on; the weekly run reports it once it can.
+          ignore-unfixed: true
+          exit-code: '1'
+          format: table

@@ -1,0 +1,12 @@
+diff --git a/app/models.py b/app/models.py
+--- a/app/models.py
++++ b/app/models.py
+@@ -4,7 +4,7 @@
+ 
+ 
+ class Owner(BaseModel):
+-    name: str
++    display_name: str
+     email: Optional[str] = None
+ 
+ 

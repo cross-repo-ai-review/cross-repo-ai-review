@@ -1,0 +1,7 @@
+{
+  "type": "object",
+  "properties": {
+    "deviceId": { "type": "string" },
+    "battery": { "type": "number" }
+  }
+}

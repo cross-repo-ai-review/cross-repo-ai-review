@@ -1,0 +1,127 @@
+{
+  "exposes": [
+    {
+      "kind": "type",
+      "name": "Product",
+      "location": {
+        "path": "src/server.ts",
+        "line": 4
+      },
+      "signature": {
+        "kind": "object",
+        "fields": [
+          {
+            "name": "id",
+            "type": "ID!"
+          },
+          {
+            "name": "name",
+            "type": "String!"
+          },
+          {
+            "name": "price",
+            "type": "Float",
+            "args": [
+              {
+                "name": "currency",
+                "type": "String",
+                "required": false
+              }
+            ]
+          }
+        ]
+      },
+      "exposedVia": "graphql",
+      "confidence": "high",
+      "dialect": "gql-tags",
+      "contractId": "conformance:type:Product",
+      "signatureHash": "sha256:3180bf05e4fb3f3b4b61e30f1543c5a5d939393af496276dc1df1560776b8da9",
+      "packagePath": ".",
+      "producedBy": "graphql@1.1.0"
+    },
+    {
+      "kind": "type",
+      "name": "Query",
+      "location": {
+        "path": "src/server.ts",
+        "line": 10
+      },
+      "signature": {
+        "kind": "object",
+        "fields": [
+          {
+            "name": "product",
+            "type": "Product",
+            "args": [
+              {
+                "name": "id",
+                "type": "ID!",
+                "required": true
+              }
+            ]
+          }
+        ]
+      },
+      "exposedVia": "graphql",
+      "confidence": "high",
+      "dialect": "gql-tags",
+      "contractId": "conformance:type:Query",
+      "signatureHash": "sha256:882ddd87226a392398df36bea64518a089bd12e579f3528543c62af0758d5bc2",
+      "packagePath": ".",
+      "producedBy": "graphql@1.1.0"
+    }
+  ],
+  "consumes": [
+    {
+      "kind": "type",
+      "reference": {
+        "specifier": "graphql",
+        "name": "Query"
+      },
+      "usages": [
+        {
+          "location": {
+            "path": "src/client.ts",
+            "line": 5
+          },
+          "details": {
+            "fieldsRead": [
+              "product",
+              "product.id",
+              "product.name"
+            ]
+          }
+        },
+        {
+          "location": {
+            "path": "src/client.ts",
+            "line": 14
+          },
+          "details": {
+            "fieldsRead": [
+              "products",
+              "products.price"
+            ]
+          }
+        },
+        {
+          "location": {
+            "path": "src/client.ts",
+            "line": 23
+          },
+          "details": {
+            "fieldsRead": [
+              "viewer",
+              "viewer.login"
+            ]
+          }
+        }
+      ],
+      "confidence": "high",
+      "evidence": "graphql-operation",
+      "dialect": "gql-tags",
+      "packagePath": ".",
+      "producedBy": "graphql@1.1.0"
+    }
+  ]
+}

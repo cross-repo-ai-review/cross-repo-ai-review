@@ -1,0 +1,569 @@
+{
+  "exposes": [
+    {
+      "kind": "class",
+      "name": "Card",
+      "location": {
+        "path": "src/card.tsx",
+        "line": 1
+      },
+      "signature": {
+        "constructor": [
+          {
+            "name": "title",
+            "type": "string"
+          },
+          {
+            "name": "secret",
+            "type": "string"
+          }
+        ],
+        "members": [
+          {
+            "name": "render",
+            "kind": "method",
+            "params": []
+          },
+          {
+            "name": "of",
+            "kind": "method",
+            "static": true,
+            "params": [
+              {
+                "name": "title",
+                "type": "string"
+              }
+            ]
+          }
+        ]
+      },
+      "exposedVia": "package:@acme/ui",
+      "confidence": "possible",
+      "dialect": "esm",
+      "contractId": "conformance:class:Card",
+      "signatureHash": "sha256:32ee5d74f376abdd5b7a8f6e4c418e994397c461c318be7bcbbcd4bf0e299421",
+      "packagePath": ".",
+      "producedBy": "js-modules@1.4.0"
+    },
+    {
+      "kind": "function",
+      "name": "./icons#Star",
+      "location": {
+        "path": "src/icons/index.ts",
+        "line": 1
+      },
+      "signature": {
+        "params": []
+      },
+      "exposedVia": "package:@acme/ui/icons",
+      "confidence": "high",
+      "dialect": "esm",
+      "contractId": "conformance:function:./icons#Star",
+      "signatureHash": "sha256:63c8576cb918fa452518af2dc7b1a3e3c0e7f2aacc76867792e264eb548c1768",
+      "packagePath": ".",
+      "producedBy": "js-modules@1.4.0"
+    },
+    {
+      "kind": "function",
+      "name": "Button",
+      "location": {
+        "path": "src/button.tsx",
+        "line": 10
+      },
+      "signature": {
+        "params": [
+          {
+            "name": "{ variant = 'primary', children, ...rest }",
+            "fields": [
+              "variant",
+              "children"
+            ],
+            "acceptsMoreFields": true,
+            "type": "ButtonProps"
+          }
+        ]
+      },
+      "exposedVia": "package:@acme/ui",
+      "confidence": "possible",
+      "dialect": "esm",
+      "contractId": "conformance:function:Button",
+      "signatureHash": "sha256:dbd04ac70ac1bed58d1bff68749dcfac3a499fabb1de4ad437f73a65587a6d4b",
+      "packagePath": ".",
+      "producedBy": "js-modules@1.4.0"
+    },
+    {
+      "kind": "function",
+      "name": "stream",
+      "location": {
+        "path": "src/hooks.ts",
+        "line": 3
+      },
+      "signature": {
+        "params": [
+          {
+            "name": "url",
+            "type": "string"
+          }
+        ],
+        "async": true,
+        "generator": true
+      },
+      "exposedVia": "package:@acme/ui",
+      "confidence": "possible",
+      "dialect": "esm",
+      "contractId": "conformance:function:stream",
+      "signatureHash": "sha256:5df39c6bc4675c35ee2c93bfa1529dbf01bd2f655975174b4db2f5c6a6d18f18",
+      "packagePath": ".",
+      "producedBy": "js-modules@1.4.0"
+    },
+    {
+      "kind": "function",
+      "name": "useToggle",
+      "location": {
+        "path": "src/hooks.ts",
+        "line": 1
+      },
+      "signature": {
+        "params": [
+          {
+            "name": "initial",
+            "optional": true,
+            "default": "false"
+          }
+        ],
+        "returns": "[boolean, () => void]"
+      },
+      "exposedVia": "package:@acme/ui",
+      "confidence": "possible",
+      "dialect": "esm",
+      "contractId": "conformance:function:useToggle",
+      "signatureHash": "sha256:48839f5025ad4683eacf2ed52d5e4748cc27d041e60f49a5283f64961ff52aa7",
+      "packagePath": ".",
+      "producedBy": "js-modules@1.4.0"
+    },
+    {
+      "kind": "type",
+      "name": "ButtonProps",
+      "location": {
+        "path": "src/button.tsx",
+        "line": 4
+      },
+      "signature": {
+        "members": [
+          {
+            "name": "variant",
+            "optional": true,
+            "type": "'primary' | 'ghost'"
+          },
+          {
+            "name": "children",
+            "type": "ReactNode"
+          },
+          {
+            "name": "onClick",
+            "type": "onClick(): void"
+          }
+        ]
+      },
+      "exposedVia": "package:@acme/ui",
+      "confidence": "possible",
+      "dialect": "esm",
+      "contractId": "conformance:type:ButtonProps",
+      "signatureHash": "sha256:486cf55d0823450a80a0baddbbd0bc7e156c397631abf0015166accec2f2de9f",
+      "packagePath": ".",
+      "producedBy": "js-modules@1.4.0"
+    },
+    {
+      "kind": "type",
+      "name": "Theme",
+      "location": {
+        "path": "src/theme.ts",
+        "line": 1
+      },
+      "signature": {
+        "members": [
+          {
+            "name": "mode",
+            "type": "'light' | 'dark'"
+          },
+          {
+            "name": "accent",
+            "optional": true,
+            "type": "string"
+          }
+        ]
+      },
+      "exposedVia": "package:@acme/ui",
+      "confidence": "possible",
+      "dialect": "esm",
+      "contractId": "conformance:type:Theme",
+      "signatureHash": "sha256:935b0eb1c28f92ebc9ddcb1f26699e5d3ee9a31929399aa02ee3f9d33acea7a8",
+      "packagePath": ".",
+      "producedBy": "js-modules@1.4.0"
+    },
+    {
+      "kind": "value",
+      "name": "IconButton",
+      "location": {
+        "path": "src/button.tsx",
+        "line": 14
+      },
+      "signature": {},
+      "exposedVia": "package:@acme/ui",
+      "confidence": "possible",
+      "dialect": "esm",
+      "contractId": "conformance:value:IconButton",
+      "signatureHash": "sha256:75fabf73239b45a3d8fbf01d6de9d359a3897ace350b84e1a13c030da95ab533",
+      "packagePath": ".",
+      "producedBy": "js-modules@1.4.0"
+    },
+    {
+      "kind": "value",
+      "name": "Size",
+      "location": {
+        "path": "src/index.ts",
+        "line": 6
+      },
+      "signature": {
+        "members": [
+          "Small",
+          "Large"
+        ]
+      },
+      "exposedVia": "package:@acme/ui",
+      "confidence": "possible",
+      "dialect": "esm",
+      "contractId": "conformance:value:Size",
+      "signatureHash": "sha256:1a1c569cd995d8eebd4753c5b4ce43ec3bd102d33cb208a8e05cccc54c5499df",
+      "packagePath": ".",
+      "producedBy": "js-modules@1.4.0"
+    },
+    {
+      "kind": "value",
+      "name": "VERSION",
+      "location": {
+        "path": "src/index.ts",
+        "line": 5
+      },
+      "signature": {},
+      "exposedVia": "package:@acme/ui",
+      "confidence": "possible",
+      "dialect": "esm",
+      "contractId": "conformance:value:VERSION",
+      "signatureHash": "sha256:d082849e7ee42136470beee75e0609cc4181a6f1d811e0b213ee4639073e67a7",
+      "packagePath": ".",
+      "producedBy": "js-modules@1.4.0"
+    },
+    {
+      "kind": "value",
+      "name": "clsx",
+      "location": {
+        "path": "src/index.ts",
+        "line": 4
+      },
+      "signature": {
+        "from": "clsx"
+      },
+      "exposedVia": "package:@acme/ui",
+      "confidence": "possible",
+      "dialect": "esm",
+      "contractId": "conformance:value:clsx",
+      "signatureHash": "sha256:cc5e5ed4ffccd8737b44a3dd62ed5c6a6d443ea987a78459d875a5565ce1bcbe",
+      "packagePath": ".",
+      "producedBy": "js-modules@1.4.0"
+    }
+  ],
+  "consumes": [
+    {
+      "kind": "class",
+      "reference": {
+        "specifier": "some-lib",
+        "name": "Client"
+      },
+      "usages": [
+        {
+          "location": {
+            "path": "src/consumer.tsx",
+            "line": 9
+          },
+          "snippet": "new Lib.Client();"
+        }
+      ],
+      "confidence": "high",
+      "evidence": "static-import",
+      "dialect": "esm",
+      "packagePath": ".",
+      "producedBy": "js-modules@1.4.0"
+    },
+    {
+      "kind": "component",
+      "reference": {
+        "specifier": "other-lib",
+        "name": "Widget"
+      },
+      "usages": [
+        {
+          "location": {
+            "path": "src/consumer.tsx",
+            "line": 2
+          },
+          "snippet": "import Default, { named as renamed, Widget } from 'other-lib';",
+          "details": {
+            "importStatement": true
+          }
+        },
+        {
+          "location": {
+            "path": "src/consumer.tsx",
+            "line": 10
+          },
+          "snippet": "const view = <Widget size={1} />;"
+        }
+      ],
+      "confidence": "high",
+      "evidence": "static-import",
+      "dialect": "esm",
+      "packagePath": ".",
+      "producedBy": "js-modules@1.4.0"
+    },
+    {
+      "kind": "function",
+      "reference": {
+        "specifier": "other-lib",
+        "name": "named"
+      },
+      "usages": [
+        {
+          "location": {
+            "path": "src/consumer.tsx",
+            "line": 2
+          },
+          "snippet": "import Default, { named as renamed, Widget } from 'other-lib';",
+          "details": {
+            "importStatement": true
+          }
+        },
+        {
+          "location": {
+            "path": "src/consumer.tsx",
+            "line": 8
+          },
+          "snippet": "renamed();"
+        }
+      ],
+      "confidence": "high",
+      "evidence": "static-import",
+      "dialect": "esm",
+      "packagePath": ".",
+      "producedBy": "js-modules@1.4.0"
+    },
+    {
+      "kind": "function",
+      "reference": {
+        "specifier": "react",
+        "name": "forwardRef"
+      },
+      "usages": [
+        {
+          "location": {
+            "path": "src/button.tsx",
+            "line": 1
+          },
+          "snippet": "import { forwardRef } from 'react';",
+          "details": {
+            "importStatement": true
+          }
+        },
+        {
+          "location": {
+            "path": "src/button.tsx",
+            "line": 14
+          },
+          "snippet": "export const IconButton = forwardRef(function IconButton(props, ref) {"
+        }
+      ],
+      "confidence": "high",
+      "evidence": "static-import",
+      "dialect": "esm",
+      "packagePath": ".",
+      "producedBy": "js-modules@1.4.0"
+    },
+    {
+      "kind": "function",
+      "reference": {
+        "specifier": "some-lib",
+        "name": "helper"
+      },
+      "usages": [
+        {
+          "location": {
+            "path": "src/consumer.tsx",
+            "line": 11
+          },
+          "snippet": "Lib.helper();"
+        }
+      ],
+      "confidence": "high",
+      "evidence": "static-import",
+      "dialect": "esm",
+      "packagePath": ".",
+      "producedBy": "js-modules@1.4.0"
+    },
+    {
+      "kind": "type",
+      "reference": {
+        "specifier": "config-lib",
+        "name": "Config"
+      },
+      "usages": [
+        {
+          "location": {
+            "path": "src/consumer.tsx",
+            "line": 3
+          },
+          "snippet": "import type { Config } from 'config-lib';",
+          "details": {
+            "importStatement": true
+          }
+        },
+        {
+          "location": {
+            "path": "src/consumer.tsx",
+            "line": 6
+          },
+          "snippet": "export function demo(config: Config) {"
+        }
+      ],
+      "confidence": "high",
+      "evidence": "static-import",
+      "dialect": "esm",
+      "packagePath": ".",
+      "producedBy": "js-modules@1.4.0"
+    },
+    {
+      "kind": "type",
+      "reference": {
+        "specifier": "react",
+        "name": "ReactNode"
+      },
+      "usages": [
+        {
+          "location": {
+            "path": "src/button.tsx",
+            "line": 2
+          },
+          "snippet": "import type { ReactNode } from 'react';",
+          "details": {
+            "importStatement": true
+          }
+        },
+        {
+          "location": {
+            "path": "src/button.tsx",
+            "line": 6
+          },
+          "snippet": "children: ReactNode;"
+        }
+      ],
+      "confidence": "high",
+      "evidence": "static-import",
+      "dialect": "esm",
+      "packagePath": ".",
+      "producedBy": "js-modules@1.4.0"
+    },
+    {
+      "kind": "value",
+      "reference": {
+        "specifier": "clsx",
+        "name": "clsx"
+      },
+      "usages": [
+        {
+          "location": {
+            "path": "src/index.ts",
+            "line": 4
+          },
+          "snippet": "export { clsx } from 'clsx';"
+        }
+      ],
+      "confidence": "high",
+      "evidence": "re-export",
+      "dialect": "esm",
+      "packagePath": ".",
+      "producedBy": "js-modules@1.4.0"
+    },
+    {
+      "kind": "value",
+      "reference": {
+        "specifier": "other-lib",
+        "name": "default"
+      },
+      "usages": [
+        {
+          "location": {
+            "path": "src/consumer.tsx",
+            "line": 2
+          },
+          "snippet": "import Default, { named as renamed, Widget } from 'other-lib';",
+          "details": {
+            "importStatement": true
+          }
+        },
+        {
+          "location": {
+            "path": "src/consumer.tsx",
+            "line": 12
+          },
+          "snippet": "return [Default, local, view, import('remote/Module').then((m) => m.Page)];"
+        }
+      ],
+      "confidence": "high",
+      "evidence": "static-import",
+      "dialect": "esm",
+      "packagePath": ".",
+      "producedBy": "js-modules@1.4.0"
+    },
+    {
+      "kind": "value",
+      "reference": {
+        "specifier": "remote/Module",
+        "name": "Page"
+      },
+      "usages": [
+        {
+          "location": {
+            "path": "src/consumer.tsx",
+            "line": 12
+          },
+          "snippet": "return [Default, local, view, import('remote/Module').then((m) => m.Page)];"
+        }
+      ],
+      "confidence": "high",
+      "evidence": "dynamic-import",
+      "dialect": "esm",
+      "packagePath": ".",
+      "producedBy": "js-modules@1.4.0"
+    },
+    {
+      "kind": "value",
+      "reference": {
+        "specifier": "side-effect-lib",
+        "name": "*"
+      },
+      "usages": [
+        {
+          "location": {
+            "path": "src/consumer.tsx",
+            "line": 4
+          },
+          "snippet": "import 'side-effect-lib';"
+        }
+      ],
+      "confidence": "high",
+      "evidence": "static-import",
+      "dialect": "esm",
+      "packagePath": ".",
+      "producedBy": "js-modules@1.4.0"
+    }
+  ]
+}

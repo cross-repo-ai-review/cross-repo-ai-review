@@ -1,0 +1,22 @@
+diff --git a/src/Multiselect.vue b/src/Multiselect.vue
+index aa8582b..1456bc6 100644
+--- a/src/Multiselect.vue
++++ b/src/Multiselect.vue
+@@ -148,7 +148,7 @@
+       </slot>
+ 
+       <!-- Clear -->
+-      <slot v-if="hasSelected && !disabled && canClear && !busy" name="clear" :clear="clear">
++      <template v-if="hasSelected && !disabled && canClear && !busy">
+         <span
+           aria-hidden="true"
+           tabindex="0"
+@@ -159,7 +159,7 @@
+           @click="clear"
+           @keyup.enter="clear"
+         ><span :class="classList.clearIcon"></span></span>
+-      </slot>
++      </template>
+ 
+       <!-- Caret -->
+       <slot v-if="caret && showOptions" name="caret" :handle-caret-click="handleCaretClick" :is-open="isOpen">

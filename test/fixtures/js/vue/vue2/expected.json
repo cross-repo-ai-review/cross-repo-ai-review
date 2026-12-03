@@ -1,0 +1,143 @@
+{
+  "consumes": [
+    {
+      "confidence": "high",
+      "dialect": "vue2",
+      "evidence": "template-usage",
+      "kind": "component",
+      "packagePath": ".",
+      "producedBy": "vue@1.2.0",
+      "reference": {
+        "name": "DataTable",
+        "specifier": "grid-lib"
+      },
+      "usages": [
+        {
+          "details": {
+            "events": [
+              "input",
+              "row-click",
+              "rowClick",
+              "update:columns"
+            ],
+            "props": [
+              "columns",
+              "pageSize",
+              "value"
+            ],
+            "slotProps": {
+              "cell": [
+                "index",
+                "row"
+              ]
+            },
+            "slots": [
+              "cell",
+              "footer"
+            ]
+          },
+          "location": {
+            "line": 11,
+            "path": "src/App.vue"
+          },
+          "snippet": "<data-grid v-model=\"rows\" :columns.sync=\"cols\" :page-size=\"20\" @row-click=\"pick\" @scroll.native=\"onScroll\">"
+        }
+      ]
+    }
+  ],
+  "exposes": [
+    {
+      "confidence": "high",
+      "contractId": "conformance:component:Badge",
+      "dialect": "vue2",
+      "exposedVia": "package:@acme/legacy-ui",
+      "kind": "component",
+      "location": {
+        "line": 4,
+        "path": "src/Badge.vue"
+      },
+      "name": "Badge",
+      "packagePath": ".",
+      "producedBy": "vue@1.2.0",
+      "signature": {
+        "props": [
+          {
+            "name": "count",
+            "required": false
+          },
+          {
+            "name": "tone",
+            "required": false
+          }
+        ],
+        "slots": [
+          {
+            "name": "default"
+          }
+        ]
+      },
+      "signatureHash": "sha256:45898649faa960d867e87ad24988500abe783bcf2e603dac5b3d1355282353ce"
+    },
+    {
+      "confidence": "high",
+      "contractId": "conformance:component:Tabs",
+      "dialect": "vue2",
+      "exposedVia": "package:@acme/legacy-ui",
+      "kind": "component",
+      "location": {
+        "line": 2,
+        "path": "src/Tabs.vue"
+      },
+      "name": "Tabs",
+      "packagePath": ".",
+      "producedBy": "vue@1.2.0",
+      "signature": {
+        "emits": [
+          {
+            "name": "change"
+          },
+          {
+            "name": "input"
+          }
+        ],
+        "props": [
+          {
+            "default": "'top'",
+            "name": "direction",
+            "required": false,
+            "type": "String"
+          },
+          {
+            "name": "lazy",
+            "required": false,
+            "type": "Boolean"
+          },
+          {
+            "name": "value",
+            "required": true,
+            "type": "String"
+          }
+        ],
+        "slots": [
+          {
+            "name": "default",
+            "props": [
+              {
+                "name": "lazy"
+              }
+            ]
+          },
+          {
+            "name": "tab",
+            "props": [
+              {
+                "name": "active"
+              }
+            ]
+          }
+        ]
+      },
+      "signatureHash": "sha256:5f0605866e20a4225bc8d576e77352529b8355942ff5d4530711a9ee4af96819"
+    }
+  ]
+}

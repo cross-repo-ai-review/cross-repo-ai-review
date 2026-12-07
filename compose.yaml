@@ -114,7 +114,7 @@ services:
 
   # A one-node replica set, so transactions behave as in production (3 nodes there).
   mongo:
-    image: mongo:8.0@sha256:b9924c330a8bbc5800fe9c69f04a84e221eca7b28fd049a0354147d9908fa142
+    image: mongo:8.3@sha256:a387ca714af4a646dc05ae2006998315875726f93be45fe83be5f7076b636afa
     command: [--replSet, rs0, --bind_ip_all]
     ports:
       - 127.0.0.1:${MONGO_HOST_PORT:-27017}:27017

@@ -13,6 +13,9 @@
 # - A release must be three days old before a pull request is opened, so it clears pnpm's
 #   minimum release age (a one-day wait) and the first bad patch is usually pulled by then.
 # Security updates are separate from these schedules and are not affected by them.
+# PAUSED until after the next release: every ecosystem has open-pull-requests-limit: 0, so no
+# version-update pull requests open. Security updates are not affected. To resume, restore the
+# limit of 5 on each ecosystem.
 version: 2
 updates:
   - package-ecosystem: npm # also reads pnpm-lock.yaml
@@ -20,7 +23,7 @@ updates:
     schedule:
       interval: weekly
       day: monday
-    open-pull-requests-limit: 5
+    open-pull-requests-limit: 0
     cooldown:
       default-days: 3
     commit-message:
@@ -47,7 +50,7 @@ updates:
     schedule:
       interval: weekly
       day: monday
-    open-pull-requests-limit: 5
+    open-pull-requests-limit: 0
     commit-message:
       prefix: 'ci(deps)'
     groups:
@@ -56,6 +59,7 @@ updates:
 
   - package-ecosystem: docker # base image digests in the Dockerfile
     directory: /
+    open-pull-requests-limit: 0
     schedule:
       interval: weekly
       day: monday
@@ -68,6 +72,7 @@ updates:
 
   - package-ecosystem: docker-compose # mongo and redis digests in compose.yaml
     directory: /
+    open-pull-requests-limit: 0
     schedule:
       interval: weekly
       day: monday

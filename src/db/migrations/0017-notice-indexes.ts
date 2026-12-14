@@ -11,6 +11,6 @@ export const noticeIndexes: Migration = {
   async up(db: Db) {
     await db
       .collection(COLLECTIONS.noticeLog)
-      .createIndex({ at: 1 }, { expireAfterSeconds: 30 * 24 * 3600 });
+      .createIndex({ at: 1 }, { expireAfterSeconds: 30 * 24 * 3600 }, {});
   },
 };

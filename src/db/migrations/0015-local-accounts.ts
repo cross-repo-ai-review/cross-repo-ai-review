@@ -12,10 +12,10 @@ import type { Migration } from './index.js';
 export const localAccounts: Migration = {
   id: '0015-local-accounts',
   async up(db: Db) {
-    await db.collection(COLLECTIONS.users).createIndex({ username: 1 }, { unique: true });
+    await db.collection(COLLECTIONS.users).createIndex({ username: 1 }, { unique: true }, {});
     const attempts = db.collection(COLLECTIONS.authAttempts);
-    await attempts.createIndex({ kind: 1, key: 1 }, { unique: true });
-    await attempts.createIndex({ expiresAt: 1 }, { expireAfterSeconds: 0 });
+    await attempts.createIndex({ kind: 1, key: 1 }, { unique: true }, {});
+    await attempts.createIndex({ expiresAt: 1 }, { expireAfterSeconds: 0 }, {});
 
     const sessions = db.collection(COLLECTIONS.sessions);
     await sessions.deleteMany({ username: { $exists: false } });

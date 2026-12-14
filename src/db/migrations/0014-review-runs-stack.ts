@@ -8,6 +8,6 @@ export const reviewRunsStack: Migration = {
   async up(db: Db) {
     await db
       .collection(COLLECTIONS.reviewRuns)
-      .createIndex({ repo: 1, headRef: 1, createdAt: -1 }, { sparse: true });
+      .createIndex({ repo: 1, headRef: 1, createdAt: -1 }, { sparse: true }, {});
   },
 };

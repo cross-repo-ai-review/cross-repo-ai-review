@@ -4,3 +4,12 @@ allowBuilds:
   # An optional native speed-up for BullMQ's serialiser; it falls back to JavaScript without it.
   msgpackr-extract: false
   simple-git-hooks: true
+
+# Security advisories in the dev tooling only (ESLint and typescript-eslint pull these in; nothing
+# here is in the production image). cross-spawn 7.1.0 fixes a Windows command injection;
+# minimatch 11.0.8 fixes two advisories (escape output, globparts amplification).
+overrides:
+  cross-spawn: ^7.1.0
+  minimatch: ^11.0.8
+  # mongodb-memory-server (tests only) pins an older driver than the app's.
+  mongodb: 7.9.0

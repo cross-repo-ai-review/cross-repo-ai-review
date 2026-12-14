@@ -251,7 +251,7 @@ describe('reverse index buckets', () => {
       for (const m of MIGRATIONS.slice(0, 3)) await m.up(old);
       await old
         .collection(COLLECTIONS.reverseIndex)
-        .createIndex({ contractId: 1 }, { unique: true });
+        .createIndex({ contractId: 1 }, { unique: true }, {});
       await old.collection(COLLECTIONS.reverseIndex).insertOne({
         schemaVersion: 1,
         contractId: BUTTON,

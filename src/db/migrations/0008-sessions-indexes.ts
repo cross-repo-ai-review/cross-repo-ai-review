@@ -15,10 +15,10 @@ export const sessionsIndexes: Migration = {
   id: '0008-sessions-indexes',
   async up(db: Db) {
     const sessions = db.collection(COLLECTIONS.sessions);
-    await sessions.createIndex({ tokenHash: 1 }, { unique: true });
-    await sessions.createIndex({ expiresAt: 1 }, { expireAfterSeconds: 0 });
+    await sessions.createIndex({ tokenHash: 1 }, { unique: true }, {});
+    await sessions.createIndex({ expiresAt: 1 }, { expireAfterSeconds: 0 }, {});
     const requests = db.collection(LEGACY_AUTH_REQUESTS);
-    await requests.createIndex({ stateHash: 1 }, { unique: true });
-    await requests.createIndex({ expiresAt: 1 }, { expireAfterSeconds: 0 });
+    await requests.createIndex({ stateHash: 1 }, { unique: true }, {});
+    await requests.createIndex({ expiresAt: 1 }, { expireAfterSeconds: 0 }, {});
   },
 };

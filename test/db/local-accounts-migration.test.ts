@@ -41,7 +41,7 @@ describe('migration to local accounts', () => {
     await db.collection('auth_requests').insertOne({ stateHash: 'x' });
     await db
       .collection('sessions')
-      .createIndex({ emailKey: 1, role: 1 }, { name: 'emailKey_1_role_1' });
+      .createIndex({ emailKey: 1, role: 1 }, { name: 'emailKey_1_role_1' }, {});
     await db.collection('sessions').insertMany([
       { tokenHash: 'a'.repeat(64), sub: 'idp-user-1', email: 'alice@acme.com', role: 'admin' },
       { tokenHash: 'b'.repeat(64), sub: 'idp-user-2', role: 'viewer' },

@@ -6,6 +6,6 @@ import type { Migration } from './index.js';
 export const providersIndex: Migration = {
   id: '0012-providers-index',
   async up(db: Db) {
-    await db.collection(COLLECTIONS.providers).createIndex({ name: 1 }, { unique: true });
+    await db.collection(COLLECTIONS.providers).createIndex({ name: 1 }, { unique: true }, {});
   },
 };

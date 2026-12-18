@@ -25,6 +25,6 @@ export const reverseIndexBuckets: Migration = {
 
     const indexes = await index.indexes();
     if (indexes.some((i) => i.name === 'contractId_1')) await index.dropIndex('contractId_1');
-    await index.createIndex({ contractId: 1, consumerRepo: 1 }, { unique: true });
+    await index.createIndex({ contractId: 1, consumerRepo: 1 }, { unique: true }, {});
   },
 };

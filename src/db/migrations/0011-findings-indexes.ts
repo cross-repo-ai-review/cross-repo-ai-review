@@ -7,7 +7,11 @@ export const findingsIndexes: Migration = {
   id: '0011-findings-indexes',
   async up(db: Db) {
     const findings = db.collection(COLLECTIONS.findings);
-    await findings.createIndex({ repo: 1, pr: 1, headSha: 1, fingerprint: 1 }, { unique: true });
+    await findings.createIndex(
+      { repo: 1, pr: 1, headSha: 1, fingerprint: 1 },
+      { unique: true },
+      {},
+    );
     await findings.createIndex({ repo: 1, pr: 1, fingerprint: 1, createdAt: -1 });
   },
 };

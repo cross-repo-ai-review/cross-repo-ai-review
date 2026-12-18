@@ -11,7 +11,7 @@ export const nameIndexIndexes: Migration = {
   id: '0018-name-index',
   async up(db: Db) {
     const names = db.collection(COLLECTIONS.nameIndex);
-    await names.createIndex({ repoId: 1, version: 1, token: 1 }, { unique: true });
+    await names.createIndex({ repoId: 1, version: 1, token: 1 }, { unique: true }, {});
     await names.createIndex({ token: 1, repoId: 1, version: 1 });
   },
 };

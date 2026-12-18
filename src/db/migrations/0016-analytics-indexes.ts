@@ -12,7 +12,7 @@ export const analyticsIndexes: Migration = {
   async up(db: Db) {
     const findings = db.collection(COLLECTIONS.findings);
     await findings.createIndex({ createdAt: 1 });
-    await findings.createIndex({ outcomeAt: 1 }, { sparse: true });
+    await findings.createIndex({ outcomeAt: 1 }, { sparse: true }, {});
     const daily = db.collection(COLLECTIONS.analyticsDaily);
     await daily.createIndex(
       {
@@ -26,10 +26,12 @@ export const analyticsIndexes: Migration = {
         outcome: 1,
       },
       { unique: true, partialFilterExpression: { date: { $exists: true } } },
+      {},
     );
     await daily.createIndex(
       { repo: 1, date: 1 },
       { partialFilterExpression: { date: { $exists: true } } },
+      {},
     );
   },
 };

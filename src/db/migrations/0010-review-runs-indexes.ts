@@ -7,7 +7,7 @@ export const reviewRunsIndexes: Migration = {
   id: '0010-review-runs-indexes',
   async up(db: Db) {
     const runs = db.collection(COLLECTIONS.reviewRuns);
-    await runs.createIndex({ repo: 1, pr: 1, headSha: 1 }, { unique: true });
+    await runs.createIndex({ repo: 1, pr: 1, headSha: 1 }, { unique: true }, {});
     await runs.createIndex({ repo: 1, pr: 1, status: 1 });
   },
 };

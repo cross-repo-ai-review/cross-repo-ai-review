@@ -6,6 +6,6 @@ import type { Migration } from './index.js';
 export const brainsIndex: Migration = {
   id: '0002-brains-index',
   async up(db: Db) {
-    await db.collection(COLLECTIONS.brains).createIndex({ repoId: 1 }, { unique: true });
+    await db.collection(COLLECTIONS.brains).createIndex({ repoId: 1 }, { unique: true }, {});
   },
 };

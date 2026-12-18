@@ -11,6 +11,6 @@ export const brainEntriesIndex: Migration = {
   async up(db: Db) {
     await db
       .collection(COLLECTIONS.brainEntries)
-      .createIndex({ repoId: 1, version: 1, writeId: 1, section: 1, seq: 1 }, { unique: true });
+      .createIndex({ repoId: 1, version: 1, writeId: 1, section: 1, seq: 1 }, { unique: true }, {});
   },
 };

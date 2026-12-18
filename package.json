@@ -80,7 +80,7 @@
     "nodemailer": "10.4.0",
     "pino": "10.4.0",
     "pino-http": "11.0.0",
-    "semver": "7.8.5",
+    "semver": "7.8.6",
     "smol-toml": "1.9.1",
     "svelte": "5.57.2",
     "typescript": "6.0.3",
